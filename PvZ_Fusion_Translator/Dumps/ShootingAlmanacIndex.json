@@ -1,6 +1,6 @@
 {
     "schemaVersion": 4,
-    "sourceHash": "41FC5D29EBC42E7CA62BAE83678E8CEE1ECD88208D3E5FFE0DA31C3EDE1856E4",
+    "sourceHash": "1BCFBF3EB4F7E2FB86DDFED76C93E710D2C3D60CE2B549EFCACD0685DA62FBE5",
     "roots": [
         "Peashooter",
         "WallNut",
@@ -12,6 +12,7 @@
         "Squash",
         "HypnoShroom",
         "Jalapeno",
+        "Magnetshroom",
         "ThreePeater",
         "Caltrop",
         "Cactus",
@@ -120,6 +121,24 @@
                     "arguments": [
                         "WallNut",
                         "MagnetNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "MachineNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "DoomNut"
                     ],
                     "maxCount": 0,
                     "descriptionOverride": ""
@@ -397,6 +416,21 @@
             ]
         },
         {
+            "plant": "Magnetshroom",
+            "configType": "GameLevel.RogueShooting.Magnetshroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Magnetshroom",
+                        "CherryMagnet"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
             "plant": "Cabbagepult",
             "configType": "GameLevel.RogueShooting.Cabbagepult",
             "buffs": [
@@ -531,6 +565,15 @@
                     "arguments": [
                         "Firecracker",
                         "BambooDragon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Firecracker",
+                        "FearlessCattail"
                     ],
                     "maxCount": 0,
                     "descriptionOverride": ""
@@ -774,6 +817,40 @@
                     "arguments": [],
                     "maxCount": 0,
                     "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "FearlessCattail",
+            "configType": "GameLevel.RogueShooting.FearlessCattail",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "FearlessCattail"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "FearlessCattail"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FearlessCattail+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FearlessCattail+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "质变-微型核弹：无畏级导弹获得大幅强化，命中后额外释放1次超级爆炸"
                 }
             ]
         },
@@ -1382,6 +1459,12 @@
                     "arguments": [],
                     "maxCount": 0,
                     "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbage+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "质变-定点轰炸：太阳神的陨星始终砸向鼠标指向的僵尸所在地，陨星的对单伤害x2，对群伤害x6"
                 }
             ]
         },
@@ -1510,6 +1593,40 @@
                     "arguments": [],
                     "maxCount": 0,
                     "descriptionOverride": "Black holes will attract zombies with less than 50% max HP"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateMagnet",
+            "configType": "GameLevel.RogueShooting.UltimateMagnet",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateMagnet"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateMagnet"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMagnet+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMagnet+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "质变-万磁王：无论僵尸是否带有铁器，每次吸引都能从僵尸处获取铁器"
                 }
             ]
         },
@@ -2228,6 +2345,21 @@
             ]
         },
         {
+            "plant": "MachineNut",
+            "configType": "GameLevel.RogueShooting.MachineNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "MachineNut",
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
             "plant": "GoldCabbage",
             "configType": "GameLevel.RogueShooting.GoldCabbage",
             "buffs": [
@@ -2322,6 +2454,40 @@
             ]
         },
         {
+            "plant": "SuperMachineNut",
+            "configType": "GameLevel.RogueShooting.SuperMachineNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperMachineNut+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperMachineNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "质变-连环爆炸：大型超级机械坚果爆炸后会分裂成多个小爆炸子弹"
+                }
+            ]
+        },
+        {
             "plant": "IronPuff",
             "configType": "GameLevel.RogueShooting.IronPuff",
             "buffs": [
@@ -2345,6 +2511,21 @@
                     "arguments": [
                         "BigGatling",
                         "UltimateBigGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CherryMagnet",
+            "configType": "GameLevel.RogueShooting.CherryMagnet",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CherryMagnet",
+                        "UltimateMagnet"
                     ],
                     "maxCount": 0,
                     "descriptionOverride": ""
@@ -2503,6 +2684,21 @@
                     "arguments": [
                         "SuperSpruce",
                         "UltimateSpruce"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "DoomNut",
+            "configType": "GameLevel.RogueShooting.DoomNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "DoomNut",
+                        "BigDoomNut"
                     ],
                     "maxCount": 0,
                     "descriptionOverride": ""
@@ -2833,6 +3029,60 @@
                     "descriptionOverride": "Zombies that spawn will be cursed with 3 stacks of Decryption Magic. Every wave, the zombie with the highest HP will gain 100 stacks of Decryption. Each stack increases the damage a zombie takes by 100%, and when a zombie cursed with Decryption dies their stacks will be spread to nearby zombies."
                 }
             ]
+        },
+        {
+            "plant": "BigDoomNut",
+            "configType": "GameLevel.RogueShooting.BigDoomNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+InfoBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SpawnStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+MindStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+RealityStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+PowerStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+TimeStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SoulStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
         }
     ],
     "portraits": [
@@ -2891,6 +3141,10 @@
         {
             "plant": "StarFruit",
             "resourcePath": "Plants/Starfruit/Starfruitpreview"
+        },
+        {
+            "plant": "Magnetshroom",
+            "resourcePath": "Plants/Magnetshroom/Magnetshroompreview"
         },
         {
             "plant": "Cabbagepult",
@@ -2963,6 +3217,10 @@
         {
             "plant": "BlackHoleTorch",
             "resourcePath": "Plants/_Mixer/ThreeTorch/GoldThreeTorch/BlackHoleTorch/BlackHoleTorchpreview"
+        },
+        {
+            "plant": "FearlessCattail",
+            "resourcePath": "Plants/CattailPlant/FearlessCattail/FearlessCattailPreview"
         },
         {
             "plant": "HypnoEmperor",
@@ -3055,6 +3313,10 @@
         {
             "plant": "UltimateCorn",
             "resourcePath": "Plants/Cornpult/UltimateCorn/UltimateCornpreview"
+        },
+        {
+            "plant": "UltimateMagnet",
+            "resourcePath": "Plants/Magnetshroom/UltimateMagnet/UltimateMagnetpreview"
         },
         {
             "plant": "UltimateBigSniper",
@@ -3189,6 +3451,10 @@
             "resourcePath": "Plants/Melonpult/SuperMelon/SuperMelonpreview"
         },
         {
+            "plant": "MachineNut",
+            "resourcePath": "Plants/WallNut/MachineNut/MachineNutpreview"
+        },
+        {
             "plant": "GoldCabbage",
             "resourcePath": "Plants/Cabbagepult/MoneyCabbage/GoldCabbagepreview"
         },
@@ -3209,12 +3475,20 @@
             "resourcePath": "Plants/Melonpult/FireMelon/FireMelonpreview"
         },
         {
+            "plant": "SuperMachineNut",
+            "resourcePath": "Plants/WallNut/MachineNut/SuperMachineNutpreview"
+        },
+        {
             "plant": "IronPuff",
             "resourcePath": "Plants/SmallPuff/IronPuff/IronPuffpreview"
         },
         {
             "plant": "BigGatling",
             "resourcePath": "Plants/GatlingPea/BigGatlingPea/BigGatlingPeapreview"
+        },
+        {
+            "plant": "CherryMagnet",
+            "resourcePath": "Plants/Magnetshroom/CherryMagnet/CherryMagnetpreview"
         },
         {
             "plant": "FireSniper",
@@ -3251,6 +3525,10 @@
         {
             "plant": "SuperSpruce",
             "resourcePath": "Plants/SpruceShooter/SuperSpruce/SuperSprucepreview"
+        },
+        {
+            "plant": "DoomNut",
+            "resourcePath": "Plants/WallNut/DoomNut/DoomNutpreview"
         },
         {
             "plant": "ThreeMine",
@@ -3307,6 +3585,10 @@
         {
             "plant": "EndPumpiner",
             "resourcePath": "Plants/Pumpkin/Pumpiner/EnderPumpiner/EndPumpinerpreview"
+        },
+        {
+            "plant": "BigDoomNut",
+            "resourcePath": "Plants/Travel/BigDoomNut/BigDoomNutpreview"
         }
     ],
     "entries": [
@@ -3351,7 +3633,7 @@
             "category": "Other",
             "title": "保护",
             "description": "全体植物获得5000护盾，复活后依然生效\n普通品质基准，实际效果随品质及当前构筑变化。",
-            "condition": "抽取概率受幸运影响。\n僵尸类型不是豌豆僵尸或随机僵尸时生效。",
+            "condition": "抽取概率受幸运影响。\n僵尸类型不是豌豆僵尸时生效。",
             "quality": "Default",
             "relatedPlant": "",
             "showPlantBuffs": false,
@@ -3363,7 +3645,7 @@
             "category": "Other",
             "title": "保护",
             "description": "全体植物获得50000护盾，复活后依然生效\n普通品质基准，实际效果随品质及当前构筑变化。",
-            "condition": "抽取概率受幸运影响。\n僵尸类型为豌豆僵尸或随机僵尸时生效。",
+            "condition": "抽取概率受幸运影响。\n僵尸类型为豌豆僵尸时生效。",
             "quality": "Default",
             "relatedPlant": "",
             "showPlantBuffs": false,
@@ -3424,6 +3706,18 @@
             "title": "护盾保护",
             "description": "持有护盾的植物每秒回复0.1%护盾量的生命值，并立即获得6000护盾",
             "condition": "抽取概率受幸运影响。\n尚未获得“护盾保护”时可出现。",
+            "quality": "silver",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:三叉戟保护:0",
+            "category": "Other",
+            "title": "三叉戟保护",
+            "description": "三叉戟的伤害降低至50",
+            "condition": "抽取概率受幸运影响。\n尚未获得“叉子保护”时可出现。",
             "quality": "silver",
             "relatedPlant": "",
             "showPlantBuffs": false,
@@ -4208,6 +4502,102 @@
             "relatedPlant": "",
             "showPlantBuffs": false,
             "group": "铁卫",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_慎行1",
+            "category": "Tactics",
+            "title": "规矩-慎行",
+            "description": "每一波僵尸刷新时，不会刷新在第1路",
+            "condition": "尚未获得本组战术时可出现。尚未获得此级词条。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_慎行2",
+            "category": "Tactics",
+            "title": "规矩-慎行",
+            "description": "每一波僵尸刷新时，不会刷新在第5路",
+            "condition": "已获得本组前 1 级词条后可出现。尚未获得此级词条。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_慎行3",
+            "category": "Tactics",
+            "title": "规矩-慎行",
+            "description": "每一波僵尸刷新时，不会刷新在第2路",
+            "condition": "已获得本组前 2 级词条后可出现。尚未获得此级词条。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_慎行Max",
+            "category": "Tactics",
+            "title": "慎行-此路不通",
+            "description": "每一波僵尸刷新时，僵尸只会刷新在第3路\n非boss类僵尸出现在第3路以外会被瞬间抹除",
+            "condition": "已获得本组前 3 级词条后可出现。尚未获得此级词条。需在图鉴消耗300诸神币购买本战术满阶后才可出现。",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_系统1",
+            "category": "Tactics",
+            "title": "护航-系统",
+            "description": "检测到主角光环，是否开启系统？",
+            "condition": "尚未获得本组战术时可出现。尚未获得此级词条。\n诸神进化无尽模式禁用。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_系统2",
+            "category": "Tactics",
+            "title": "护航-系统",
+            "description": "检测系统经验值已达上限，是否系统等级突破？",
+            "condition": "已获得本组前 1 级词条后可出现。尚未获得此级词条。\n诸神进化无尽模式禁用。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_系统3",
+            "category": "Tactics",
+            "title": "护航-系统",
+            "description": "检测到系统被僵王博士入侵了，立即将你的幸运设置为-250",
+            "condition": "已获得本组前 2 级词条后可出现。尚未获得此级词条。\n诸神进化无尽模式禁用。",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_系统Max",
+            "category": "Tactics",
+            "title": "系统-我来当策划",
+            "description": "检测到系统崩溃，是否重启系统？",
+            "condition": "已获得本组前 3 级词条后可出现。尚未获得此级词条。需在图鉴消耗300诸神币购买本战术满阶后才可出现。\n诸神进化无尽模式禁用。",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
             "tier": 4
         },
         {
