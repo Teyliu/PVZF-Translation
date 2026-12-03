@@ -11,32 +11,32 @@ Accessible via the bottom-right corner of the main menu. Currently, the "Daytime
 
 2. New Plants
 - Basic Fusions:
-  - Hypno-Spikeweed
-  - Squash-Flower Pot
-  - Doom-Spikeweed
-  - Umbrella-Spikeweed
-  - Silver Spikeweed
-  - Gold Spikeweed
-  - Sun-producing Threepeater
-  - Tri-Magnet-shroom
-  - Three-way Puff-shroom
-  - Silver Threepeater
-  - Gold Threepeater
-  - Hypno-Threepeater
-  - Starfruit-Threepeater
-  - Floating Threepeater
-  - Three-way Chomper
-  - Three-way Sea-shroom
-  - Luminous Squash.
+  - Hypno-Spikeweed (Hypno-shroom + Spikeweed)
+  - Squash-Flower Pot (Squash + Flower Pot)
+  - Doom-Spikeweed (Doom-shroom + Spikeweed)
+  - Umbrella-Spikeweed (Umbrella Leaf + Spikeweed)
+  - Silver Spikeweed (Spikeweed + Marigold)
+  - Gold Spikeweed (Silver Spikeweed + Gold Bean)
+  - Sun-producing Threepeater (Threepeater + Sunflower)
+  - Tri-Magnet-shroom (Magnet-shroom + Threepeater)
+  - Three-way Puff-shroom (Puff-shroom(s) + Threepeater)
+  - Silver Threepeater (Threepeater + Marigold)
+  - Gold Threepeater (Silver Threepeater + Gold Bean)
+  - Hypno-Threepeater (Hypno-shroom + Threepeater)
+  - Starfruit-Threepeater (Starfruit + Threepeater)
+  - Floating Threepeater (Threepeater + Blover)
+  - Three-way Chomper (Chomper + Threepeater)
+  - Three-way Sea-shroom (Sea-shroom + Threepeater)
+  - Luminous Squash (Squash + Plantern)
 - Odyssey Fusions:
   - Common Odyssey:
-    - Titan Doom-nut
-    - Titan Doom-Spikeweed.
+    - Titan Doom-nut (Doom-nut + Doom-nut)
+    - Titan Doom-Spikeweed (Titan Doom-nut + Spikeweed) (Subspecies of Titan Doom-nut)
 
 3. New Zombies
 - Standard Zombies:
   - Dolphin Gargantuar
-  - Buckethead Pole-Vaulting Zombie.
+  - Buckethead Pole-Vaulting Zombie
 - Extra Zombies:
   - Zombie Dolphin
   - Roadie Zomboni
