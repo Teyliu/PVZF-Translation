@@ -4,8 +4,74 @@ The only valid source of this translation is from this community: <color=#64DD17
 Stay away from other sources like <color=#8B0000>pvzfusion.net</color> or <color=#8B0000>pvzfusion.pro</color> as they redistribute our work without permission.
 If you'd like to change the language of the translation, make sure to check out the "Languages" menu in the bottom right of this menu.
 Please visit our community for future updates and support.
+<align=center><size=130%>Plants VS. Zombies: Fusion - Update 4.2 Changelog (Check out the 4.1 Changelog below this one!)</size></align>
+
+1. New Adventure: Parallel Universe
+Accessible via the bottom-right corner of the main menu. Currently, the "Daytime" levels are available. Progress through levels to unlock recipes, items, and abilities. This mode is entirely separate from the original game mode; the abilities of plants and zombies differ here.
+
+2. New Plants
+- Basic Fusions:
+  - Hypno-Spikeweed
+  - Squash-Flower Pot
+  - Doom-Spikeweed
+  - Umbrella-Spikeweed
+  - Silver Spikeweed
+  - Gold Spikeweed
+  - Sun-producing Threepeater
+  - Tri-Magnet-shroom
+  - Three-way Puff-shroom
+  - Silver Threepeater
+  - Gold Threepeater
+  - Hypno-Threepeater
+  - Starfruit-Threepeater
+  - Floating Threepeater
+  - Three-way Chomper
+  - Three-way Sea-shroom
+  - Luminous Squash.
+- Odyssey Fusions:
+  - Common Odyssey:
+    - Titan Doom-nut
+    - Titan Doom-Spikeweed.
+
+3. New Zombies
+- Standard Zombies:
+  - Dolphin Gargantuar
+  - Buckethead Pole-Vaulting Zombie.
+- Extra Zombies:
+  - Zombie Dolphin
+  - Roadie Zomboni
+
+4. Level Updates
+- The Gods: Evolution Added a diamond modifier for Helios Cabbage; added evolution paths for Tesla Magnet, Giga-nut, and Dreadnought Cattail.
+- Melon Ninja: Evolutionj: Slicing watermelons deals damage to zombies; choose modifiers to gain buffs.
+- The Gods: Evolution: It Takes Two: You can record your gameplay actions and choose to have them played back to assist you in future matches.
+- Tetris: Clear Nuts quickly to earn enough points to pass the level.
+
+5. Balance Adjustments
+- Squash Pumpkin: Added three types of "Mini-Squash."
+- Nugget, Icicle, and Pea-shroom series: Attack interval adjusted to 1.5 seconds.
+- Jalapeno Pot: Attack speed bonus changed to an attack damage bonus.
+- Gold/Silver Pots and Gold/Silver Kernel-pults: Now produce more appropriate currency types.
+- Gatling Cherrybomber and its variants: The modifier that triples all cherry damage has been moved to the general modifier pool. It's new modifier Grants an Attack bonus.
+- Thornminator: Adds 4x damage against aerial targets; basic attacks now have a chance to re-trigger it's ultimate attack. The modifier that deals damage when a zombie unfreezes has be moved to the general modifier pool and reworked. It's new modifier provides a Speed ​​bonus and an increased chance to Charm aerial targets.
+- Shroomageddeon: One of it's modifiers has been reworked to: Grants a Speed ​​bonus when affected by a "Doom-shroom Explosion."
+- Laser Pumpkin: The armor-reduction effect from drones has been moved to it's second modifier; the damage multiplier has been changed to an Attack multiplier. It's first modifier now reduces the drone production interval by half. It can now share "Multi-functional Squash" trait effects with its subspecies.
+- Blast Pumpkin: It's modifier now allows drones to carry "Half-Ripe Cherries."
+- Pumpkativator: It's modifier ensures that the Charge level never drops below Level 2.
+- Michael Jackson BOSS: Several new skills added.
+
+6. Other Optimizations
+- Gods: Evolution: Players can now select enemy spawn paths and Bosses, and plants now gain a brief period of invulnerability upon revival.
+- Spike Spreader now receives an Attack compensation bonus when placed on water lanes.
+- Classic Tower Defense: Evolution: Defensive Plants, Squashes and Spikeweed-type plants can now be planted on the paths.
+
+7. Fixed Bugs:
+- Fixed a bug where the deathrattles (on-death effects) of Cherry Potato Mine and Chili Potato Mine failed to trigger.
+- Fixed a bug causing vehicle-type zombies to behave erratically (glitching/jittering) during lag.
+- Fixed a bug where "Exploding Cherries" used by zombies could damage targets through obstacles ("hitting through walls").
 
 <align=center><size=130%>Plants VS. Zombies: Fusion - Update 4.1 Changelog</size></align>
+
 1. Odyssey: Evolved OVERHAULED
 - Earn points by clearing rounds; use these points to purchase plants, upgrade, or refresh the shop.
 - Synthesize plants or upgrade the shop to obtain higher-quality cards.
