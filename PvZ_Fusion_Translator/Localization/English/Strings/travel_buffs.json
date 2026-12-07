@@ -138,11 +138,11 @@
         },
         "34": {
             "name": "Magnetic Resonance",
-            "desc": "Omni Pumpkin: On entry, grants all connected Magnetic Plants a Shield equal to 30 × number of Magnetic Plants | Quasar: On entry, resets and grants them an Attack buff of 0.5% × number of Magnetic Plants instead"
+            "desc": "Omni Pumpkin , Laser Pumpkin & Blast Pumpkin: On entry, grants all connected Magnetic Plants a Shield equal to 30 × number of Magnetic Plants | Quasar: On entry, resets and grants them an Attack buff of 0.5% × number of Magnetic Plants instead"
         },
         "35": {
             "name": "Dual Polarity",
-            "desc": "Omni Pumpkin & Quasar: Now counts twice towards the number of Magnetic Plants"
+            "desc": "Omni Pumpkin , Quasar , Laser Pumpkin & Blast Pumpkin: Now counts twice towards the number of Magnetic Plants"
         },
         "36": {
             "name": "Explosive Breath",
@@ -1000,7 +1000,7 @@
         },
         "2": {
             "name": "Megaton Blast",
-            "desc": "Gatling Cherrybomber: Explosive cherries from plants ×3 damage"
+            "desc": "Gatling Cherrybomber & Cherrybomber Drone: Attack damage +200%"
         },
         "3": {
             "name": "Rapid Reload",
@@ -1008,11 +1008,11 @@
         },
         "4": {
             "name": "Absolute Zero",
-            "desc": "Doominator: Attack speed ×3; Thornminator attack damage ×3; Iceclaw Zombie attack damage ×3"
+            "desc": "Doominator: Attack speed ×3 | Thornminator: attack damage ×3 | Iceclaw Zombies: attack damage ×3"
         },
         "5": {
             "name": "Thermal Shock",
-            "desc": "Doominator: Zombies will take 30% of their current health as damage when unfrozen"
+            "desc": "Doominator: Gains 20% attack speed for every second that it's attacking, at a maximum of 200%. The buff is cleared after not attacking for 5s | Thornminator: Attack speed ×2. And the chance to hypnotize air units is 1% at minimum."
         },
         "6": {
             "name": "Efficiency",
@@ -1036,7 +1036,7 @@
         },
         "11": {
             "name": "Volatile Barrier",
-            "desc": "Shroomageddon: Becomes immune to damage, but dies instantly after blocking too many hits | Atomheart Plantern: Attack damage ×3"
+            "desc": "Shroomageddon: Gains 10% attack speed for 10s when affected by a Doom-shroom explosion, at a maximum of 300% | Atomheart Plantern: Attack damage ×3"
         },
         "12": {
             "name": "Perfect Pitch",
@@ -1088,11 +1088,11 @@
         },
         "24": {
             "name": "Trinity Strike",
-            "desc": "Laser & Blast Pumpkin: Wingmen Amount 1 → 3"
+            "desc": "Laser Pumpkin & Blast Pumpkin: Wingmen Amount 1 → 3 | Laser Pumpkin: Laser Drone generates twice as fast"
         },
         "25": {
             "name": "Air Supremacy",
-            "desc": "Laser Pumpkin: Wingmen and Drone DMG ×3"
+            "desc": "Laser Pumpkin: Wingmen and Drone DMG ×3, Zombies hit by the Wingmen lose 200 of their DR value. | Blast Pumpkin: Wingmen now attaches a half-ripe cherry to a random non-attached zombie in explosion range"
         },
         "26": {
             "name": "Overcharge",
@@ -1188,7 +1188,7 @@
         },
         "49": {
             "name": "Energy Discharge",
-            "desc": "Photon Splitter: Boosts Transfer efficiency by 50%, and by 250% if target's energy < 1000 | Axion Orbiter: Now fires 2 extra projectiles each attack"
+            "desc": "Photon Splitter: Transfer efficiency increases to ×1.5, and by ×4 if target's energy < 1000 | Axion Orbiter: Now fires 2 extra projectiles each attack"
         },
         "50": {
             "name": "Battle Tempo",
