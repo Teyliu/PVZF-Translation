@@ -200,6 +200,14 @@
             "name": "Capacity",
             "desc": "Gravi-nut: Now attracts 30 projectiles before attacking"
         },
+        "50": {
+            "name": "超质量体",
+            "desc": "◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果"
+        },
+        "51": {
+            "name": "余烬之灵",
+            "desc": "<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长"
+        },
         "1000": {
             "name": "Quick Hands",
             "desc": "Gloves' cooldown is reduced by 10s (No CD for the plant Glove), and can now move Mini-bosses"
@@ -295,6 +303,18 @@
         "1023": {
             "name": "Fast Points",
             "desc": "Get a 2.2x point multiplier, but this is decreased by 0.1x(round number) each round. E.g : Round 9 -> 1.3x multiplier"
+        },
+        "1024": {
+            "name": "力大砖飞",
+            "desc": "植物方的爆炸樱桃伤害增加2倍"
+        },
+        "1025": {
+            "name": "菌脉相生",
+            "desc": "大喷菇或曾哥类植物攻击时，使全场同种植物获得持续10秒的3%伤害加成，可叠加"
+        },
+        "1026": {
+            "name": "三尺之寒",
+            "desc": "僵尸解除冻结时受到10%韧性的伤害；每累计被叠加20点冻结值，受到0.1%韧性的伤害"
         },
         "2000": {
             "name": "Doomsday",
@@ -598,7 +618,7 @@
         },
         "12001": {
             "name": "Ascend: Burst",
-            "desc": "Its ultimate move now releases 4 extra Jalapeno effects, each of them doing 50 instances of damage, each instance of damage doing damage equal to 100x of Apeacalypse Minigun's attack power to a random zombie in range."
+            "desc": "Each time Apeacalypse Minigun releases the Ultimate's Frostflames, deals 50 instances of damage to a random zombie in range, each instance of damage equal to 100x of Apeacalypse Minigun's attack power."
         },
         "12002": {
             "name": "Ascend: True Aim",
@@ -610,7 +630,7 @@
         },
         "12004": {
             "name": "Ascend: Doom",
-            "desc": "When Doom Chomper attacks, it will trigger a Doom explosion regardless of if it swallows a zombie or not. If it swallows a zombie, it will trigger two Doom explosions"
+            "desc": "When Doom Chomper attacks, regardless of if it swallows a zombie or not, will trigger an additional Doom explosion"
         },
         "12005": {
             "name": "Ascend: Oblivion",
@@ -646,7 +666,7 @@
         },
         "12013": {
             "name": "Ascend: Density",
-            "desc": "Buckshot Commando shoots even larger, stronger projectiles during Ultimate Moves"
+            "desc": "Buckshot Commando's Ultimate now shoots even larger projectiles that pierces 9 targets before exploding into a large amount of regular projectiles"
         },
         "12014": {
             "name": "Ascend: Hemorrhage",
@@ -674,7 +694,7 @@
         },
         "12020": {
             "name": "Ascend: Total Eruption",
-            "desc": "Kaledera Eruptor's targeting range is +1 lane above and below, and fires at all targets simultaneously (if the number of targets is less than the max scatter count, the leftover shots are evenly distributed among the targets) | Projectile flight time reduced by 50%"
+            "desc": "Kaledera Eruptor's targeting range is +1 lane above and below, projectile flight time reduced by 50%, and fires at all targets simultaneously (at least 1 projectile for every target) | if the number of targets is less than the max scatter count, the leftover shots are evenly distributed among the targets"
         },
         "12021": {
             "name": "Ascend: Swordsmanship",
@@ -724,6 +744,22 @@
             "name": "Ascend: Summoner",
             "desc": "After each devour, Cherrizilla summons a column of hypnotized Cherrizilla zombies."
         },
+        "12033": {
+            "name": "质变-连环爆炸",
+            "desc": "大型超级机械坚果爆炸后会分裂成多个小爆炸子弹"
+        },
+        "12034": {
+            "name": "质变-万磁王",
+            "desc": "无论僵尸是否带有铁器，每次吸引都能从僵尸处获取铁器"
+        },
+        "12035": {
+            "name": "质变-定点轰炸",
+            "desc": "太阳神的陨星始终砸向鼠标指向的僵尸所在地，陨星的对单伤害x2，对群伤害x6"
+        },
+        "12036": {
+            "name": "质变-微型核弹",
+            "desc": "无畏级导弹获得大幅强化，命中后额外释放1次超级爆炸"
+        },
         "13000": {
             "name": "Blast Protection",
             "desc": "Damage from Zombie Jack-in-the-Box explosions is reduced to 1000"
@@ -732,221 +768,257 @@
             "name": "Enchanted Shield",
             "desc": "Plants with Shield recover HP equal to 0.1% of their Shield every second"
         },
-        "13002": {
+		"13002": {
+			"name": "三叉戟保护"
+			"desc": "Zombie tridents have their damage reduced to 50"
+		},
+        "13100": {
             "name": "Voodoo Dummy",
             "desc": "Summons a Dummy Zombie on the lawn which distributes 60% of the damage it takes among all zombies; can be moved with the Zombie Glove; cannot transfer damage dealt by Hypnotized Zombies"
         },
-        "13003": {
+        "13101": {
             "name": "Voodoo Dummy - A",
             "desc": "The Dummy Zombie now distributes 100% of the damage it takes among all zombies"
         },
-        "13004": {
+        "13102": {
             "name": "Voodoo Dummy - B",
             "desc": "Summons an additional Dummy Zombie"
         },
-        "13005": {
+        "13103": {
             "name": "Voodoo Dummy - X",
             "desc": "When the Dummy Zombie takes damage, it also deals 100% of that damage to the zombie with the highest HP on the lawn"
         },
-        "13006": {
+        "13104": {
             "name": "Solar Blast",
             "desc": "Summons a Solar Reactor that periodically damages all zombies on the lawn"
         },
-        "13007": {
+        "13105": {
             "name": "Solar Blast - A",
             "desc": "Reduces the Solar Reactor's attack CD by 50%"
         },
-        "13008": {
+        "13106": {
             "name": "Solar Blast - B",
             "desc": "Increases the Solar Reactor's damage by 100%"
         },
-        "13009": {
+        "13107": {
             "name": "Solar Blast - X",
             "desc": "The Solar Reactor additionally calls down a Helios Meteor whenever it attacks"
         },
-        "13010": {
+        "13108": {
             "name": "Warhammer",
             "desc": "Reduces the Mallet's damage, but reduces its CD to 3s"
         },
-        "13011": {
+        "13109": {
             "name": "Warhammer - A",
             "desc": "Greatly increases the effective range of the Mallet's attack"
         },
-        "13012": {
+        "13110": {
             "name": "Warhammer - B",
             "desc": "Further reduces the Mallet's CD"
         },
-        "13013": {
+        "13111": {
             "name": "Warhammer - X",
             "desc": "When the Mallet hits a zombie, summons a large hammer at its location that continuously damages zombies before disappearing after a while"
         },
-        "13014": {
+        "13112": {
             "name": "G-fish Bomber",
             "desc": "A Skyglider Mecha will fight for you"
         },
-        "13015": {
+        "13113": {
             "name": "G-fish Bomber - A",
             "desc": "Number of attacks required for Skyglider Mecha to fire a Barrage -1"
         },
-        "13016": {
+        "13114": {
             "name": "G-fish Bomber - B",
             "desc": "Reduces Skyglider Mecha's attack CD"
         },
-        "13017": {
+        "13115": {
             "name": "G-fish Bomber - X",
             "desc": "Barrage shells from Skyglider Mecha can keep splitting while airborne"
         },
-        "13018": {
+        "13116": {
             "name": "Moonlight Veil",
             "desc": "Summons a Lunar Reactor that periodically restores HP to all plants on the lawn"
         },
-        "13019": {
+        "13117": {
             "name": "Moonlight Veil - A",
             "desc": "Greatly increases the amount of HP restored by the Lunar Reactor"
         },
-        "13020": {
+        "13118": {
             "name": "Moonlight Veil - B",
             "desc": "Grants all plants on the lawn a 1000-HP shield whenever the Lunar Reactor activates"
         },
-        "13021": {
+        "13119": {
             "name": "Moonlight Veil - X",
             "desc": "Whenever the Lunar Reactor activates, moonlight descends upon every plant on the lawn, which instantly kills regular Zombies within a 3x3 area and makes plants invincible for a short time"
         },
-        "13022": {
+        "13120": {
             "name": "Iron Curtain",
             "desc": "Reduces damage taken by all plants by 20%"
         },
-        "13023": {
+        "13121": {
             "name": "Iron Curtain - A",
             "desc": "Reduces damage taken by all plants by 40%"
         },
-        "13024": {
+        "13122": {
             "name": "Iron Curtain - B",
             "desc": "Reduces damage taken by all plants by 60%"
         },
-        "13025": {
+        "13123": {
             "name": "Iron Curtain - X",
             "desc": "Reduces damage taken by all plants by 90%; whenever a plant loses HP, it fires a pea projectile from its position with damage equal to its max HP | If the zombie has the Counterstrike Modifier, effect is changed to reducing damage taken by 99%"
         },
-        "13026": {
+        "13124": {
             "name": "Luck • Loan",
             "desc": "Gain one Modifier draw at 500 Luck, then lose 25 Luck"
         },
-        "13027": {
+        "13125": {
             "name": "Luck • Loan - A",
             "desc": "Gain one Modifier draw at 1000 Luck, then lose 50 Luck"
         },
-        "13028": {
+        "13126": {
             "name": "Luck • Loan - B",
             "desc": "Gain one Modifier draw at 1500 Luck, then lose 75 Luck"
         },
-        "13029": {
+        "13127": {
             "name": "Luck • Loan - X",
-            "desc": "Set your Luck to 250 immediately and Rerolls to 5, triple your Luck cap, and permanently prevent you from selecting Luck Modifiers and [Resourcefulness]\nEach Modifier draw grants 25 Luck, plus an additional amount equal to 20% of your current Luck (up to 100); choosing Bronze, Silver, Gold/Random, or Diamond/Prismatic/Curse costs 20/40/60/100 Luck respectively; each reroll costs 50 Luck"
+            "desc": "Gains 250 Luck, 5 Rerolls and triple your Luck cap immediately, but permanently prevent you from selecting Luck Modifiers and [Resourcefulness]\nEach Modifier draw grants 25 Luck, plus an additional amount equal to 20% of your current Luck (up to 100); choosing Bronze, Silver, Gold/Random, or Diamond/Prismatic/Curse costs 20/40/60/100 Luck respectively; each reroll costs 50 Luck"
         },
-        "13030": {
+        "13128": {
             "name": "Luck • Bounty",
             "desc": "Immediately spawns a wave of zombies with 2× HP and speed; defeating all of them grants a Modifier draw at 500 Luck"
         },
-        "13031": {
+        "13129": {
             "name": "Luck • Bounty - A",
             "desc": "Immediately spawns a wave of zombies with 3× HP and speed; defeating all of them grants a Modifier draw at 1000 Luck"
         },
-        "13032": {
+        "13130": {
             "name": "Luck • Bounty - B",
             "desc": "Immediately spawns a wave of zombies with 4× HP and speed; defeating all of them grants a Modifier draw at 1500 Luck"
         },
-        "13033": {
+        "13131": {
             "name": "Luck • Bounty - X",
             "desc": "Immediately doubles your current Luck and Luck cap (if your Luck is negative, its absolute value is taken before doubling, e.g.: -50 Luck → 100)"
         },
-        "13034": {
+        "13132": {
             "name": "Infernal Combustion",
             "desc": "Clicking anywhere releases an Infernal Combustion at the clicked location, with a 10s CD, or 1 second if it kills a zombie"
         },
-        "13035": {
+        "13133": {
             "name": "Infernal Combustion - A",
             "desc": "Increases Infernal Combustion damage by 100%"
         },
-        "13036": {
+        "13134": {
             "name": "Infernal Combustion - B",
             "desc": "Decreases Infernal Combustion CD and CD on kill by 50%"
         },
-        "13037": {
+        "13135": {
             "name": "Infernal Combustion - X",
             "desc": "Infernal Combustion can now damage plants; killing a plant triggers Jalapeno effects on all lanes and refreshes the CD; damage increases based on the total number of Modifiers the plant has"
         },
-        "13038": {
+        "13136": {
             "name": "Prism Fighter",
             "desc": "Gains a Mecha Fighter that continuously locks onto and attacks the leftmost zombie"
         },
-        "13039": {
+        "13137": {
             "name": "Prism Fighter - A",
             "desc": "Increases the number of refractions of Mecha Fighter's attack by 1"
         },
-        "13040": {
+        "13138": {
             "name": "Prism Fighter - B",
             "desc": "Increases the number of refractions of Mecha Fighter's attack by 2"
         },
-        "13041": {
+        "13139": {
             "name": "Prism Fighter - X",
             "desc": "Mecha Figher's Prism attacks gain infinite pierce, and refractions can hit the same target repeatedly"
         },
-        "13042": {
+        "13140": {
             "name": "Lightning Storm",
             "desc": "Summons Lightning Bolts to fight for you, periodically damaging zombies on the lawn"
         },
-        "13043": {
+        "13141": {
             "name": "Lightning Storm - A",
             "desc": "Increases Lightning Bolt duration by 100%"
         },
-        "13044": {
+        "13142": {
             "name": "Lightning Storm - B",
             "desc": "Increases Lightning Bolt attack frequency by 100%"
         },
-        "13045": {
+        "13143": {
             "name": "Lightning Storm - X",
             "desc": "The Lightning Bolts now attack continuously without interruption"
         },
-        "13046": {
+        "13144": {
             "name": "Omnipotence",
-            "desc": "Increase Luck by 25, overall attack damage by 10%, 1 reroll, and respawn timer reduction by 10%"
+            "desc": "Increase Luck by 25;\noverall attack damage by 10%;\n1 reroll;\nand respawn timer reduction by 10%"
         },
-        "13047": {
+        "13145": {
             "name": "Omnipotence - A",
-            "desc": "Increase Luck by 50, overall attack damage by 20%, 2 rerolls, and respawn timer reduction by 20%"
+            "desc": "Increase Luck by 50;\noverall attack damage by 20%;\n2 rerolls;\nand respawn timer reduction by 20%"
         },
-        "13048": {
+        "13146": {
             "name": "Omnipotence - B",
-            "desc": "Increase Luck by 75, overall attack damage by 10%, 3 rerolls, and respawn timer reduction by 30%"
+            "desc": "Increase Luck by 75;\noverall attack damage by 10%;\n3 rerolls;\nand respawn timer reduction by 30%"
         },
-        "13049": {
+        "13147": {
             "name": "Omnipotence - X",
             "desc": "All plants on the lawn receive 500% bonus HP, 300% independent bonus attack damage, 200% bonus attack speed, 60% crit chance and 150% crit damage"
         },
-        "13050": {
+        "13148": {
             "name": "Vanguard",
             "desc": "Plants deal an additional 30% damage while they are in the rightmost 4 columns."
         },
-        "13051": {
+        "13149": {
             "name": "Vanguard - A",
             "desc": "Plants deal an additional 100% damage while they are in the rightmost 4 columns."
         },
-        "13052": {
+        "13150": {
             "name": "Vanguard - B",
             "desc": "Immediately gain the Anti-crush and [Blast Protection] modifiers. All plants gain 25000 shield."
         },
-        "13053": {
+        "13151": {
             "name": "Vanguard - X",
             "desc": "When plants deal damage within 3 tiles, they restore HP and shield (up to a cap)."
         },
+        "13152": {
+            "name": "规矩-慎行",
+            "desc": "每一波僵尸刷新时，不会刷新在1路"
+        },
+        "13153": {
+            "name": "规矩-慎行",
+            "desc": "每一波僵尸刷新时，不会刷新在5路"
+        },
+        "13154": {
+            "name": "规矩-慎行",
+            "desc": "每一波僵尸刷新时，不会刷新在3路"
+        },
+        "13155": {
+            "name": "慎行-此路不通",
+            "desc": "每一波僵尸刷新时，僵尸只会刷新在第3路\n非boss类僵尸出现在第3路以外会被瞬间抹除"
+        },
+        "13156": {
+            "name": "护航-系统",
+            "desc": "检测到主角光环，是否开启系统？"
+        },
+        "13157": {
+            "name": "护航-系统",
+            "desc": "检测系统经验值已达上限，是否突破系统等级？"
+        },
+        "13158": {
+            "name": "护航-系统",
+            "desc": "检测到系统被僵王博士入侵了，立即将你的幸运设置为-250"
+        },
+        "13159": {
+            "name": "系统-我来当策划",
+            "desc": "检测到系统崩溃，是否重启系统？"
+        },
         "14000": {
             "name": "No Pains No Gains",
-            "desc": "Kill all of your plants, and halve the independent damage and speed buffs for all your plants;\nThe same will happen after 20 waves, but this time the buffs are doubled"
+            "desc": "Kill all of your plants, and halve the independent damage and speed buffs for all your plants; The same will happen after 20 waves, but this time the buffs are doubled"
         },
         "14001": {
             "name": "All or Nothing",
-            "desc": "If your Luck is below 75, immediately set it to 75. When not protected by the pity system, Silver and Golden modifiers are downgraded to Bronze quality, while Diamond ones are upgraded to Prismatic quality"
+            "desc": "If your Luck is below 75, immediately increase it to 75.\nWhen not protected by the pity system, Silver and Golden modifiers are downgraded to Bronze quality, while Diamond ones are upgraded to Prismatic quality"
         },
         "14002": {
             "name": "High Grounds",
@@ -1068,7 +1140,7 @@
         },
         "19": {
             "name": "Ceaseless Rhythm",
-            "desc": "Charmatron: Attack Interval → 1s, Charge Level will not drop below 2 and can be fed metal to reach Charge Level 3 for 5 mins | Pumpkaptivator: Charge Level 3 unlocked"
+            "desc": "Charmatron: Attack Interval → 1s, Charge Level will not drop below 2 and can be fed metal to reach Charge Level 3 for 5 mins | Pumpkaptivator: Charge Level 3 unlocked and Charge Level will not drop below 2"
         },
         "20": {
             "name": "Heavy Ordinance",
@@ -1626,7 +1698,7 @@
         },
         "10004": {
             "name": "Crisis of Nemesis",
-            "desc": "Mini-bosses will randomly appear during flag waves starting from wave 50"
+            "desc": "A random mini-boss will appear during flag waves starting from wave 50"
         },
         "10005": {
             "name": "Disgrace Period",
@@ -1682,7 +1754,7 @@
         },
         "10018": {
             "name": "Counterstrike",
-            "desc": "When zombies take damage, they spawn a zombie-side curse projectile with damage equal to 50% of the zombie's attack power (at least 100) against the plants; this can trigger at most 10 times every 0.02s"
+            "desc": "When zombies take damage, they spawn a zombie-side curse projectile with damage equal to 15% of the zombie's attack power (at least 100) against the plants; this can trigger at most 10 times every 0.02s"
         },
         "10019": {
             "name": "Lackey Comeback",
@@ -1694,7 +1766,7 @@
         },
         "10021": {
             "name": "Extreme Sport",
-            "desc": "As the current round progresses, extra dangerous Bungee Zombies have an increasing chance to appear"
+            "desc": "As the current round progresses, Bungee Zombies that randomly drops other zombies have an increasing chance to appear"
         },
         "10022": {
             "name": "Lucky Loan",
@@ -1726,7 +1798,7 @@
         },
         "10029": {
             "name": "Chaos Touch",
-            "desc": "Your plants are moved to random locations every 5th wave"
+            "desc": "Your plants are moved to random locations every 5 zombie waves"
         },
         "10030": {
             "name": "Escalating Apocalypse",
@@ -1746,11 +1818,11 @@
         },
         "10034": {
             "name": "Little but Nimble",
-            "desc": "Non-boss zombies have 30% less max HP and size, but are 100% faster"
+            "desc": "Non-boss zombies have 30% less max HP and size, but are 200% faster"
         },
         "10035": {
             "name": "Bloated Zombies",
-            "desc": "Non-boss zombies have 60% more max HP and size, but their speed is reduced by 60%"
+            "desc": "Non-boss zombies have 60% more max HP and size, but their speed is reduced by 50%"
         },
         "10036": {
             "name": "Cheap Aesthetics",
@@ -1766,7 +1838,7 @@
         },
         "10039": {
             "name": "Power in Number",
-            "desc": "For 0/1/2/3/4/5/6 plants on the field, zombies receive 50%/60%/70%/80%/90%/100%/105% damage respectively"
+            "desc": "For 0/1/2/3/4/5/6+ plants on the field, zombies receive 50%/60%/70%/80%/90%/100%/105% damage respectively"
         },
         "10040": {
             "name": "Silver Lining",

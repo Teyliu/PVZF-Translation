@@ -805,6 +805,24 @@
             "info": "<size=36>Summons Squash Zombies based on the number of plants crushed.\n\n<color=black>Toughness: </color><color=#4B0082>1500</color>\n<color=black>Traits: </color><color=#4B0082>When she encounters a plant, her head detaches from her body and crushes all non-flying plants in the tile. She then summons Squash Zombies in that tile equal to the number of Plants there (up to 3) and dies. If there are 3 or more Plants, she also summons one Spicy Squash Zombie. If she fails to squash any plant, she revives at full HP.</color>"
         },
         {
+            "theZombieType": 134,
+            "name": "Giga Dolphin-nut Zombie",
+            "introduce": "<align=left><size=36><color=black>His rigorous workouts gave the Giga Dolphin-nut Zombie a robust physique, but also left him with a pointy head. Although he insists it's to reduce wind resistance, the other zombies unanimously agree it's just because he wasn't fully evolved when he crawled out of the sea.</color>",
+            "info": "<size=36>Weaving back and forth across the field to cause disruption, his footwork becomes even more disruptive now that he's in top form.\n\n<color=black>Damage: </color><color=#4B0082>100</color>\n<color=black>Toughness: </color><color=#4B0082>3000+12000 (Type 1)</color>\n<color=black>Movement Speed: </color><color=#4B0082>Fast</color>\n<color=black>Traits: </color><color=#4B0082> Immune to stuns & knockbacks. Reverses direction upon reaching the first column or the edge of the lawn. Applies drenched to bitten plants. While having 2/3 of Type 1 armor's toughness, ignores plants.</color>"
+        },
+        {
+            "theZombieType": 135,
+            "name": "Cherrizilla Zombie",
+            "introduce": "<align=left><size=36><color=black>After being blocked by Cherrizilla for a long time, the zombies finally decided to cultivate a powerhouse of their own. Although the final product of this experiment wasn't completely controllable, it was successful enough. After all, he literally eats everything... Oh god, who let him out?!</color>",
+            "info": "<size=36>It constantly strengthens its physique through tearing and biting.\n\n<color=black>Damage: </color><color=#4B0082>1000/1.5s (chomping)</color>\n<color=black>Toughness: </color><color=#4B0082>2200</color>\n<color=black>Movement Speed: </color><color=#4B0082>Slow</color>\n<color=black>Traits: </color><color=#4B0082> Immune to knockbacks. Deals damage in a 1.5 tile range in front. Heals for [10× bite damage (aka 10×50)] and spits out an explosive cherry afterwards. For the first 132 chomps, additionally restores Toughness for the same amount as bite damage(50).</color>"
+		},
+        {
+            "theZombieType": 136,
+            "name": "铁桶撑杆僵尸",
+            "introduce": "<color=#3D1400>铁桶撑杆僵尸在僵尸运动会上取得了超越世界记录的成绩，他使用更长更坚韧的撑杆、更加专业的头部护具，终于越过了过去一直被认为无法越过的高坚果。也许未来，高坚果也会长出更高大的身躯来抵挡他，但是铁桶撑杆僵尸不在乎，挑战极限正是他的追求。\n</color>",
+            "info": "手中的长杆使他连高墙也能跨越。\n\n<color=#3D1400>韧性：</color><color=red>720+1100<sup>[一类]</sup></color>\n<color=#3D1400>移速：</color><color=red>中等，跳跃后变为极慢</color>\n<color=#3D1400>特点：</color><color=red>越过遇到的首个植物（不会被高大植物阻挡），然后失去撑杆</color>"
+        },
+        {
             "theZombieType": 200,
             "name": "Sharkmarine",
             "introduce": "<align=left><size=36><color=black>\"An excellent diver should not only be able to dive but also drive a super submarine!\" declared Sharkmarine Zombie as he increased the submarine's horsepower by one gear.</color>",
@@ -1423,16 +1441,22 @@
             "info": "<color=red>Descending amid the storm, the raging waves of the trident shall plunge everything into the abyss.</color>\n\n<color=black>Toughness: </color>90000\n<color=black>Traits:</color>\n<color=black>•</color> Boss. Immune to freeze, stuns, and knockbacks.\n<color=black>•</color> Switches between channeling & casting lightning:\n\t<color=black>•</color> Channeling: throws his giant trident at a random plant. Then summons 2 Giga Trident-nut Captain Zombies on every lane. After 9 seconds, retrieves his giant trident and gains electric charge.\n\t<color=black>•</color> Casting: 50% chance to guide the electicity to a random plant, dealing 120 × 12 damage. Otherwise, turns into a ball of lightning and zaps around the lawn. frying any plants in the way.</color>"
         },
         {
-            "theZombieType": 134,
-            "name": "Giga Dolphin-nut Zombie",
-            "introduce": "<align=left><size=36><color=black>His rigorous workouts gave the Giga Dolphin-nut Zombie a robust physique, but also left him with a pointy head. Although he insists it's to reduce wind resistance, the other zombies unanimously agree it's just because he wasn't fully evolved when he crawled out of the sea.</color>",
-            "info": "<size=36>Weaving back and forth across the field to cause disruption, his footwork becomes even more disruptive now that he's in top form.\n\n<color=black>Damage: </color><color=#4B0082>100</color>\n<color=black>Toughness: </color><color=#4B0082>3000+12000 (Type 1)</color>\n<color=black>Movement Speed: </color><color=#4B0082>Fast</color>\n<color=black>Traits: </color><color=#4B0082> Immune to stuns & knockbacks. Reverses direction upon reaching the first column or the edge of the lawn. Applies drenched to bitten plants. While having 2/3 of Type 1 armor's toughness, ignores plants.</color>"
+            "theZombieType": 340,
+            "name": "舞装花车",
+            "introduce": "<color=#3D1400>舞王僵尸将他辛苦赚来的周边商品版税投入到研发高科技自动驾驶冰车中，打算让它们在自己的巡演中作伴。然而，粉丝们常会质疑：一台既不能吃人脑，甚至连人也无法驾驶的冰车到底有什么用呢？不过，至少它们还能充当不错的便携式音箱。\n</color>",
+            "info": "无人驾驶的游行表演车。\n\n<color=#3D1400>韧性：</color><color=red>300000</color>\n<color=#3D1400>移速：</color><color=red>中等偏快</color>\n<color=#3D1400>特性：</color><color=red>碾压</color>\n<color=#3D1400>特点：</color><color=red>免疫击退、寒冷、冻结、定身、换行。不会触发小推车和游戏失败。血量高于1/3时，受到扎胎效果时变为1/3倍韧性的伤害</color>"
+        }
+		{
+			"theZombieType": 400,
+            "name": "海豚巨人僵尸",
+            "introduce": "<color=#3D1400>“看来学生已经青出于蓝，超过老师了！”海豚骑士感叹道——此时，他的宠物海豚体型已长到他本人的近三倍大！海豚骑士因此感到有些被冷落，但心地善良的海豚想出了一个法子，让海豚骑士依然能发挥作用。\n</color>",
+            "info": "与海豚骑士“共同出击”，重伤后海豚还会掩护自身撤退。\n\n<color=#3D1400>韧性：</color><color=red>3000</color>\n<color=#3D1400>特性：</color><color=red>巨型</color>\n<color=#3D1400>特点：</color><color=red>本体半血后扔出韧性600的僵尸海豚，随后掉转方向无视植物前进，在右侧离场后，取得新的僵尸海豚并恢复至满状态重新入场。因魅惑而离场不会触发该效果</color>\n<color=#3D1400>僵尸海豚：</color><color=red>不会移动，免疫击退。为半径1格内的植物施加潮湿状态</color>"
         },
-        {
-            "theZombieType": 135,
-            "name": "Cherrizilla Zombie",
-            "introduce": "<align=left><size=36><color=black>After being blocked by Cherrizilla for a long time, the zombies finally decided to cultivate a powerhouse of their own. Although the final product of this experiment wasn't completely controllable, it was successful enough. After all, he literally eats everything... Oh god, who let him out?!</color>",
-            "info": "<size=36>It constantly strengthens its physique through tearing and biting.\n\n<color=black>Damage: </color><color=#4B0082>1000/1.5s (chomping)</color>\n<color=black>Toughness: </color><color=#4B0082>2200</color>\n<color=black>Movement Speed: </color><color=#4B0082>Slow</color>\n<color=black>Traits: </color><color=#4B0082> Immune to knockbacks. Deals damage in a 1.5 tile range in front. Heals for [10× bite damage (aka 10×50)] and spits out an explosive cherry afterwards. For the first 132 chomps, additionally restores Toughness for the same amount as bite damage(50).</color>"
-		}
+		{
+			"theZombieType": 401,
+            "name": "僵尸海豚",
+            "introduce": "<color=#3D1400>\n</color>",
+            "info": "被投到地里无法挣脱，但潮湿的气息证明其仍存活。\n\n<color=#3D1400>韧性：</color><color=red>600</color>\n<color=#3D1400>移速：</color><color=red>不会移动</color>\n<color=#3D1400>特点：</color><color=red>免疫击退。为半径1格内的植物施加潮湿状态</color>"
+        }
     ]
 }
