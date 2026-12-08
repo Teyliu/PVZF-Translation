@@ -768,10 +768,10 @@
             "name": "Enchanted Shield",
             "desc": "Plants with Shield recover HP equal to 0.1% of their Shield every second"
         },
-		"13002": {
-			"name": "三叉戟保护"
-			"desc": "Zombie tridents have their damage reduced to 50"
-		},
+        "13002": {
+            "name": "三叉戟保护",
+            "desc": "Zombie tridents have their damage reduced to 50"
+        },
         "13100": {
             "name": "Voodoo Dummy",
             "desc": "Summons a Dummy Zombie on the lawn which distributes 60% of the damage it takes among all zombies; can be moved with the Zombie Glove; cannot transfer damage dealt by Hypnotized Zombies"

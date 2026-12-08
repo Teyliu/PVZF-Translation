@@ -1511,7 +1511,7 @@
             "introduce": "<color=#3D1400>“成长是一种修行，需要在毁灭中磨练，才能壮大身躯……”泰坦毁灭地刺如是说道，但是大家都知道，他长这么长只是因为他刚刚生吞了一个超长长蛋挞。\n</color>",
             "info": "自动填坑并增长体型与力量，用以承载巨型保龄驻场输出。\n<color=blue>泰坦毁灭坚果亚种</color>\n\n<color=#3D1400>使用条件：</color><color=red>旅行模式抽取词条</color>\n<color=#3D1400>转换配方：</color><color=red>坚果←→地刺</color>\n<color=#3D1400>韧性：</color><color=red>64000，限伤4000</color>\n<color=#3D1400>伤害：</color><color=red>320/1秒</color>\n<color=#3D1400>特性：</color><color=red>低矮，可种裸地</color>\n<color=#3D1400>特点：①</color><color=red>攻击会施加余烬状态</color>\n<color=#3D1400>②</color><color=red>扎胎时，释放毁灭菇效果，伤害为攻击力的60倍</color>\n<color=#3D1400>③</color><color=red>不会被坑洞产生摧毁，在场时立即填平坑洞。每当填平坑洞或[可控核聚变]词条阻止坑洞产生时，场上成长度最低的泰坦毁灭地刺获得1次成长</color>\n<color=#3D1400>④</color><color=red>每次成长获得8000护盾。前200次成长，每次永久增加1点空间和15%攻击力</color>\n<color=#3D1400>⑤</color><color=red>初始拥有100点空间。剩余空间不小于占用时，截停接触的滚动坚果植物。点击可以释放截停物</color>\n<color=red>泰坦毁灭坚果和巨型坚果的占用为[100+成长值]；阳光、火焰帝果召唤物的占用初始为80，随其体型减速增长</color>\n<color=#3D1400>⑥</color><color=red>截停期间：截停物仍可伤害接触目标，但攻击力永久÷10，不可叠除。自身不会主动攻击，而是为截停物承伤，并使其伤害增加[2%攻击力]</color>\n<color=#3D1400>词条1：</color><color=red>超质量体：伤害翻倍，受伤减半</color>\n<color=#3D1400>词条2：</color><color=red>余烬之灵：解锁配方。本行有余烬状态的僵尸死亡时，有5%概率获得1次成长</color>",
             "cost": ""
-        }
+        },
         {
             "seedType": 1000,
             "name": "Solar-shooter",
