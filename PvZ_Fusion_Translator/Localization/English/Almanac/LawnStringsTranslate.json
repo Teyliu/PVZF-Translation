@@ -4946,42 +4946,42 @@
             "seedType": 1490,
             "name": "Scrap-pult",
             "introduce": "<align=left><size=36><color=black>Scrap-pult is obsessed with the celesta. Determined to appreciate this art even on the battlefield. He specially wrapped the keys in cabbages. Playing gorgeous movements with the clashing sound of metal. Zombies lucky enough to hear it say that the melody shoots straight through their skulls.</color>",
-            "info": "<size=36>Cabbages bounce while zombie helmets clang.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Damage: </color><color=#8B0000>160/3s</color>\n<color=black>Special: </color><color=#8B0000> Metal plant. Projectiles can bounce one more time for each time it hits a zombie with metallic Type 1 Armor.</color>",
+            "info": "<size=36>Cabbages bounce while zombie helmets clang!\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Damage: </color><color=#8B0000>160/3s</color>\n<color=black>Special: </color><color=#8B0000> Metal plant. Projectiles can bounce one more time for each time it hits a zombie with metallic Type 1 Armor.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Bucket > Cabbage Morph</color>"
         },
         {
             "seedType": 1491,
             "name": "Chrono-pult",
             "introduce": "<align=left><size=36><color=black>\"To understand the multi-layered and overlapping nature of space-time. You first have to understand the structure of a cabbage. There are many similarities between them.\" introduced Chrono-pult. \"Interstellar? You’d better go discuss that with Portal-pult. I’m not too fond of wormholes.\"</color>",
-            "info": "<size=36>Quickly throw cabbages to apply Chronoshift, but it will briefly overload if it attacks too fast.\n\n<color=black>Special: </color><color=#8B0000> Metal plant. Attacks deal no damage but apply Chronoshift. Has the same effect as Chrono Pea. projectile can bounce one more time if it applies chronoshift to 2 zombies. After 16 attacks, needs to rest for 10 seconds</color>",
+            "info": "<size=36>Chrono-pult quickly throw cabbages to apply Chronoshift, but it will briefly overload if it attacks too fast.\n\n<color=black>Special: </color><color=#8B0000> Metal plant. Attacks deal no damage but apply Chronoshift. Has the same effect as Chrono Pea. Projectiles can bounce one more time if it applies chronoshift to 2 zombies. After 16 attacks, needs to rest for 10 seconds</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Chrono Core > Cabbage Morph</color>"
         },
         {
             "seedType": 1492,
             "name": "Balloon-shroom",
             "introduce": "<align=left><size=36><color=black>Due to its sincere friendship with Fume-spreader, Balloon-shroom natrually became the very first player of <i>Bad Fungi</i>. \"I'm very satisfied with the gaming experience!\" After playing, Balloon-shroom shared its thoughts, \"Though I still don't quite understand why I had to hang outside the cockpit.\"</color>",
-            "info": "<size=36>Emits fumes to strike flying enemies while also dropping rains of spores to pepper the ground.\n\n<color=black>Damage: </color><color=#8B0000>40/1.5s</color>\n<color=black>Special: </color><color=#8B0000> Flying plant. Fumes only hit aerial zombies. Each attack also drops 12 spores that deal 10 damage across their attack range, hitting non-aerial zombies below.</color>",
+            "info": "<size=36>Balloon-shroom emits fumes to strike flying enemies while also dropping rains of spores to pepper the ground.\n\n<color=black>Damage: </color><color=#8B0000>40/1.5s</color>\n<color=black>Special: </color><color=#8B0000> Flying plant. Fumes only hit aerial zombies. Each attack also drops 12 spores that deal 10 damage across their attack range, hitting non-aerial zombies below.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Fume-Shroom + Blover</color>"
         },
         {
             "seedType": 1493,
             "name": "Fume Pot",
             "introduce": "<align=left><size=36><color=black>Fume Pot isn't actually a flowerpot. \"I used to be just an ordinary Fume-shroom...\" Said Fume Pot. \"Never blindly pop your head out while they're playing Whack-a-Zombie, don't ask me why...\"</color>",
-            "info": "<size=36>Buffs Fume-Shroom fusions on top of it\n\n<color=black>Special: </color><color=#8B0000> Short plant. Everytime a buffable plant on it attacks. All plants of the same type on the lawn gets the same attack buff (stackable).\nBuffable plants:\n<color=black>•</color> Glacier-shroom: 4%\n<color=black>•</color> Brood-shroom: 8%\n<color=black>•</color> Gloom-shroom fusions: 4%\n<color=black>•</color> Fume-Shroom fusions: 1%</color>",
+            "info": "<size=36>Fume Pot buffs Fume-Shroom fusions on top of it\n\n<color=black>Special: </color><color=#8B0000> Short plant. Everytime a buffable plant on it attacks. All plants of the same type on the lawn gets the same attack buff (stackable).\nBuffable plants:\n<color=black>•</color> Glacier-shroom: 4%\n<color=black>•</color> Brood-shroom: 8%\n<color=black>•</color> Gloom-shroom fusions: 4%\n<color=black>•</color> Fume-Shroom fusions: 1%</color>",
             "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Fume-Shroom > Flower Pot</color>"
         },
         {
             "seedType": 1494,
             "name": "Magnet Squash",
             "introduce": "<align=left><size=36><color=black>Magnet Squash is a coach at the martial arts academy, having honed in his skills for twenty years. Countless trainees have learned the ultimate technique under his guidance, \"Mount Tai Pressure Points\". Including the iron weapons on the weapon rack.</color>",
-            "info": "<size=36>Causes metallic objects to crush zombies upon landing.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>0.5 tiles to the left; 1 tile to the right.</color>\n<color=black>Special: </color><color=#8B0000> Attracts metal objects in a 1.5 tile radius upon landing. Attracted objects squash zombies like a Squash.</color>",
+            "info": "<size=36>Magnet Squash causes metallic objects to crush zombies upon landing.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>0.5 tiles to the left; 1 tile to the right.</color>\n<color=black>Special: </color><color=#8B0000> Attracts metal objects in a 1.5 tile radius upon landing. Attracted objects squash zombies like a Squash.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash + Magnet-shroom</color>"
         },
         {
             "seedType": 1495,
             "name": "Umbrella Squash",
             "introduce": "<align=left><size=36><color=black>\"My hair has grown!\" shouted Umbrella Squash excitedly. He was the only squash here with a thick head of hair, but soon, he wouldn't be anymore. \"Give me my hair back!!!!\" the Umbrella Squash roared angrily as he leaped toward the zombie, determined to avenge his hair.</color>",
-            "info": "<size=36>A Squash disguised as an Umbrella Leaf. Once its leaf withers, it'll take the initiative to attack.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Squash)</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Knockbacks deal no damage.\n<color=black>•</color> Deflected projectile targets a random zombie on the lawn, squashing it for 600 damage.\n<color=black>•</color> Able to deflect/knockback 3 times at most. After deflecting/knocking back 3 times, squashes the closest zombie in its lane.</color>",
+            "info": "<size=36>A Squash disguised as an Umbrella Leaf. Once its leaf withers, Umbrella Squash will take the initiative to attack.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Squash)</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Knockbacks deal no damage.\n<color=black>•</color> Deflected projectile targets a random zombie on the lawn, squashing it for 600 damage.\n<color=black>•</color> Able to deflect/knockback 3 times at most. After deflecting/knocking back 3 times, squashes the closest zombie in its lane.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash + Umbrella Leaf</color>"
         },
         {
@@ -4995,14 +4995,14 @@
             "seedType": 1497,
             "name": "Trinity-shroom",
             "introduce": "<align=left><size=36><color=black>Trinity-shroom won first place for the Scaredy team at the 6th Annual Bravery Competition. Although they couldn't pass even a single test level, at least they aren't afraid of the other two heads right next to them.</color>",
-            "info": "<size=36>Fires in three lines while greatly increasing attack speed, releasing a burst of peas when it hides.\n\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Gains 5% attack speed after every attack, up to +150% attack speed. This bonus is reset when fully frightened.\n<color=black>•</color> When there's an additional zombie in its 3×3 surrounding area. Hides the head that targets the bottom lane, the top lane & its own lane, in that order. When all three heads hide, rapidly fires 20 peas down all three lanes.</color>",
+            "info": "<size=36>Trinity-shroom fires in three lines while greatly increasing attack speed, releasing a burst of peas when it hides.\n\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Gains 5% attack speed after every attack, up to +150% attack speed. This bonus is reset when fully frightened.\n<color=black>•</color> When there's an additional zombie in its 3×3 surrounding area. Hides the head that targets the bottom lane, the top lane & its own lane, in that order. When all three heads hide, rapidly fires 20 peas down all three lanes.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Scaredy-shroom + Threepeater</color>"
         },
         {
             "seedType": 1498,
             "name": "Crush-shroom",
             "introduce": "<align=left><size=36><color=black>Although frequently reported for physical force against others, Crush-shroom insists that he has never laid a hand on anyone. He explains that, at most, he merely puffs out some harmless spores; as for the Squashes that's most frequently witnessed leaping from behind him to smash opponents, he claims it is purely a hallucination brought on by inhaling his spores.</color>",
-            "info": "<size=36>Shoots fumes that summons a pair of Squashes to crush targets.\n\n<color=black>Damage: </color><color=#8B0000>40/1.5s</color>\n<color=black>Special: </color><color=#8B0000> brings out a pair of Squashes when it attacks. Dealing ×20 base damage against the left most zombie in its lane. This ability has a 10s CD</color>",
+            "info": "<size=36>Crush-shroom shoots fumes that summons a pair of Squashes to crush targets.\n\n<color=black>Damage: </color><color=#8B0000>40/1.5s</color>\n<color=black>Special: </color><color=#8B0000> brings out a pair of Squashes when it attacks. Dealing ×20 base damage against the left most zombie in its lane. This ability has a 10s CD</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Fume-Shroom + Squash</color>"
         },
         {
@@ -5016,7 +5016,7 @@
             "seedType": 1500,
             "name": "Springy-shroom",
             "introduce": "<align=left><size=36><color=black>\"W-Welcome to my home...\" Springy-shroom cowered behind the sofa while greeting the guest. \"That wall over there has a group photo of our Scaredy-shroom family. Everyone is so shy that we had to take our pictures separately and stitch them together... Please don't touch that gold medal...\" It was the gold medal he had won at the 10th Scaredy-shroom Weightlifting Competition, where he took the championship with a score of half a watermelon.</color>",
-            "info": "<size=36>Greatly boosts attack speed and charges up while frightened.\n\n<color=black>Damage: </color><color=#8B0000>80/3s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Gains 10% attack speed after every attack, up to +200% attack speed. This bonus is reset when fully frightened.\n<color=black>•</color> Charges when it's frightened. Targets the closest zombie when it pops back out.\nMaximum damage: 1800.</color>",
+            "info": "<size=36>Greatly boosts its attack speed and charges up while frightened.\n\n<color=black>Damage: </color><color=#8B0000>80/3s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Gains 10% attack speed after every attack, up to +200% attack speed. This bonus is reset when fully frightened.\n<color=black>•</color> Charges when it's frightened. Targets the closest zombie when it pops back out.\nMaximum damage: 1800.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Scaredy-shroom + Melon-pult</color>"
         },
         {
@@ -5037,22 +5037,22 @@
             "seedType": 1503,
             "name": "Golden Squash",
             "introduce": "<align=left><size=36><color=black>As a rising star on Wall Street, Golden Squash has recently found himself embroiled in controversy after being accused of infringing on Starry Squash and Crush-shroom's patents. \"A zombie must be slandering me!\" fumed Golden Squash angrily, as he decided to offer a hefty reward for other squashes to go squash any suspects flat.</color>",
-            "info": "<size=36>Calls in other Golden Squashes to do the dirty work.\n\n<color=black>Damage: </color><color=#8B0000>3600 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>0.5 tiles to the left; 1 tile to the right</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 3000 Coins, Cooldown: 15s; summons 3 Golden Squashes that targets a random zombie on the lawn. Each dealing ×0.5 damage.",
+            "info": "<size=36>Golden Squash calls in other Golden Squashes to do the dirty work.\n\n<color=black>Damage: </color><color=#8B0000>3600 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>0.5 tiles to the left; 1 tile to the right</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 3000 Coins, Cooldown: 15s; summons 3 Golden Squashes that targets a random zombie on the lawn. Each dealing ×0.5 damage.",
             "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>3000 Coins"
         },
 		{
             "seedType": 1504,
-            "name": "魅惑地刺",
-            "introduce": "<color=#3D1400>近来，魅惑地刺的咨询电台引发了在驾车上班的僵尸中的热潮，听完她的电台的僵尸似乎都会不顾一切地掉头往家奔去。“其实我只是给了他们放假通知。”她淡淡地说。</color>",
-            "info": "能魅惑车辆并将其变成大运。\n\n<color=#3D1400>融合配方：</color><color=red>地刺+魅惑菇</color>\n<color=#3D1400>伤害：</color><color=red>40/1秒</color>\n<color=#3D1400>特点：</color><color=red>魅惑攻击到的车辆，成功时为其大幅加速，秒杀<sup>[1]</sup>沿途血量低于2400（60倍攻击力）的僵尸</color>\n<color=#3D1400>[1]</color><color=red>：目标不能是巨型、载具、领袖僵尸</color>",
-            "cost": ""
+            "name": "Hypnoweed",
+            "introduce": "<align=left><size=36><color=black>\"Fun fact, the stuff Hypno-shrooms contain is actually a great replacement for nitrous oxide!\" Hypnoweed remarks. Nitrous oxide is the stuff they use for boosting cars, and it works extraordinarily well on Zombonis too!</color>",
+            "info": "Hypnoweed turns vehicles on\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Hypnotizes the vehicle that rides over it, granting it a giant speed boost. </color><color=#8B0000>\n<color=black>•</color> This sped up vehicle knocks away zombies with less than 2400 toughness, not including other vehicles, gargantuars, or bosses.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom + Spikeweed</color>"
 		},
 		{
 			"seedType": 1505,
-            "name": "窝瓜花盆",
-            "introduce": "<color=#3D1400> “人外有人，天外有天。”这是窝瓜花盆根据自己经历悟出的道理。曾经他也是一株不可一世的窝瓜，到处找人比试，从未失败，直到他遇到了液压机。</color>",
-            "info": "窝瓜的软糯小榻，能使壳内的特定植物召唤迷你窝瓜。\n\n<color=#3D1400>融合配方：</color><color=red>花盆<sub>[底座]</sub>+窝瓜</color>\n<color=#3D1400>韧性：</color><color=red>4000</color>\n<color=#3D1400>特点：</color><color=red>上方有窝瓜南瓜时，使其召唤迷你窝瓜间隔降低1/3；若没有，自身拥有窝瓜南瓜特点</color>\n<color=#3D1400>窝瓜南瓜：①</color><color=red>本格的窝瓜类植物不会索敌</color>\n<color=#3D1400>②</color><color=red>每9秒使本格特定植物生产迷你窝瓜，壳内为究极植物时生产速度×3</color>\n<color=#3D1400>迷你窝瓜：①</color><color=red>索敌半径1.5格优先右侧，落地6次后消失</color>\n<color=#3D1400>②</color><color=red>根据生成者的品种，落地时造成不同的伤害和效果：</color>\n<color=#A86A44>·窝瓜类或窝瓜坚果类植物：</color><color=red>攻击力为生成者的1/8\n·樱桃窝瓜：第3、6次落地时，释放小型樱桃爆炸，伤害225\n·魅惑窝瓜：伤害后，魅惑血量低于15%的僵尸\n·杨桃窝瓜：落地时，发射5发星星子弹，每发伤害60\n·核爆窝瓜：落地时，释放樱桃炸弹效果，第6次额外释放一圈（12个）核能爆破子弹</color>\n<color=#A86A44>·西瓜窝窝投手：</color><color=red>攻击力等于生成者，落地时生成一个西瓜</color>\n<color=#A86A44>·玉米窝窝投手：</color><color=red>攻击力等于生成者，落地时有25%概率生成一个黄油</color>\n<color=#A86A44>·窝瓜火炬树桩：</color><color=red>伤害为225</color>\n<color=#A86A44>·究极火爆窝炬：</color><color=red>落地时释放火爆辣椒效果，伤害均1800</color>",
-            "cost": ""
+            "name": "Squash Pot",
+            "introduce": "<align=left><size=36><color=black> “Squash Pot used to be just an incredibly arrogant Squash, constantly seeking out opponents to challenge. He never tasted defeat, until he met the Hydraulic Press.</color>",
+            "info": "Squash Pot lets Squash plants on top of it create Mini-Squashes!\n\n<color=black>Toughness：</color><color=#8B0000>4000</color>\n<color=black>Special： </color><color=#8B0000>\n<color=black>•</color> When a Squash Pumpkin is placed above this, the interval at which Squash Pumpkin summons Mini-Squashes is reduced by 33%. If there isn't a Squash Pumpkin on the same tile, this aquires Squash Pumpkin's traits for itself. (See Squash Pumpkin for specifics.)</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash > Flower Pot</color>"
 		},
 		{
 			"seedType": 1506,
