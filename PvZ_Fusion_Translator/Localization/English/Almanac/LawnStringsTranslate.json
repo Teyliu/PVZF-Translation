@@ -5063,10 +5063,10 @@
 		},
 		{
 			"seedType": 1507,
-            "name": "保护伞地刺",
-            "introduce": "<color=#3D1400>“我还是只有这么点高！”无论是给自己做了蓬松的发型，还是戴上高高的发卡，保护伞地刺依然对自己的身高很不满意。但是，即便身材低矮，也不能阻止保护伞地刺为周围的植物撑起高高的防护，和其他高大的伞一样。</color>",
-            "info": "装胎我让你飞起来！\n\n<color=#3D1400>融合配方：</color><color=red>地刺+叶子保护伞</color>\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>伤害：</color><color=red>20/1秒</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>接触车辆时将其弹飞秒杀，落地时造成2400范围压扁伤害。每弹飞一辆车需要流失500血量</color>",
-            "cost": ""
+            "name": "TEMP",
+            "introduce": "<align=left><size=36><color=black>Even with a tall hat or a big hairstyle, TEMP still finds themselves disatified with their height. However their short stature won't stop them from deflecting things in the sky for those around it!</color>",
+            "info": "<size=36>Sends vehicals that roll over it flying!\n\n<color=black>Toughness: </color><color=#8B0000>1000<color=black>Damage: </color><color=#8B0000>20/1s</color>\n<color=black>Special：</color><color=#8B0000>\n<color=black>•</color> Short Plant. </color><color=#8B0000>\n<color=black>•</color> Upon coming into contact with vehicles, it launches them up, instantly destroying them upon landing. </color><color=#8B0000>\n<color=black>•</color> Falling vehicals deal 2400 crushing damage in a small area. </color><color=#8B0000>\n<color=black>•</color> Takes 500 self-damage for each vehical destroyed.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Spikeweed + Umbrella Leaf</color>"
 		},
 		{
 			"seedType": 1508,
