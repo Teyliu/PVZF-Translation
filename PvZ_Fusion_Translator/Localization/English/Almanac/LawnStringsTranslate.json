@@ -5056,10 +5056,10 @@
 		},
 		{
 			"seedType": 1506,
-            "name": "毁灭地刺",
-            "introduce": "<color=#3D1400>毁灭地刺是融合植物里面知名的作家，他的《十日融合》《我不是融合神》很受欢迎，因为他总是及时填坑。</color>",
-            "info": "能填平坑洞并增强攻击力。攻击会施加余烬或扎爆车辆。\n\n<color=#3D1400>融合配方：</color><color=red>地刺+毁灭菇</color>\n<color=#3D1400>伤害：</color><color=red>30/1秒</color>\n<color=#3D1400>特点：①</color><color=red>攻击会施加余烬状态</color>\n<color=#3D1400>②</color><color=red>因扎胎而死亡时，释放毁灭菇效果，伤害为攻击力的60倍</color>\n<color=#3D1400>③</color><color=red>可以种植在坑洞<sup>[1]</sup>上并将其填平，随后永久增加自身攻击力。增幅初始为10点，每填平一次，该增幅衰减1点，至多衰减至1点</color>\n<color=#3D1400>[1]</color><color=red>：坑洞在本格产生时，自身仍会被其摧毁</color>",
-            "cost": ""
+            "name": "Doomweed",
+            "introduce": "<align=left><size=36><color=black>\"Destructive Earth Spikes\" is a well-known author within the floriculture genre. His works \"Ten Days of Fusion\" and \"You Are Not the Fusion God\" are highly popular. This is largely because he is always diligent about tying up loose ends and completing his storylines.</color>",
+            "info": "Doomweed applys Irridiated to zombies and eats craters for breakfast!\n\nn\n<color=black>Damage: </color><color=#8B0000>30/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Attacks apply Irradiated to zombies.  </color><color=#8B0000>\n<color=black>•</color> Upon being destroyed via popping a vechicals tire, it causes a Doom-shroom explosion dealing 1800 (60xATK) damage </color><color=#8B0000>\n<color=black>•</color> Can be planted in a craters to fill said crater, permanently increasing the that Doomweed's Damage. The initial bonus is +10; this bonus decreases by 1 for each pit filled, down to a minimum of +1. </color><color=#8B0000>\n<color=black>•</color> When a crater is created on the same tile as a Doomweed, that Doomweed will still be destroyed.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Doom-shroom + Spikeweed</color>"
 		},
 		{
 			"seedType": 1507,
