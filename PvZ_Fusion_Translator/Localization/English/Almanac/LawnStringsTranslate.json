@@ -796,7 +796,7 @@
             "name": "Gatling Icicle-shroom",
             "introduce": "<align=left><size=36><color=black>The little puff-shrooms who once shouted, \"We are going to join the army!\" have matured into veterans with resolute eyes. Wherever and whenever, the Gatling Icicle-shroom Company is committed to ensuring that the mission is accomplished.</color></size>",
             "info": "<size=36>Gatling Icicle-shroom shoots 4 freezing icicles on its own, combine 3 of them on 1 tile to get 12 icicles!\n\n<color=#4A2900>Usage Condition: Odyssey Mode</color>\n<color=black>Damage: </color><color=#8B0000>20×4×3/1.5s</color>\n<color=#0077b6>Cryo System: </color><color=#8B0000>Each hit adds 5 Cryo points. Icicles deal 4 times more damage to frozen enemies. Each icicle can pierce 2 times.</color>\n<color=black>Odyssey Modifiers:\n</color><color=#8B0000>1. Increased penetration to infinite times, the first 5 hits of horizontal shots each split into 2 new bullets at ±15°, dealing (20 × split count)% more damage\n2. Increased damage to Frozen and chill-immune zombies by 12× | Gatling Sunburst-shroom Subspecies Unlocked</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Gatling Snow > Puff-shroom×3</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Gatling Snow > Puff-shroom(s)</color>"
         },
         {
             "seedType": 909,
@@ -1643,14 +1643,14 @@
             "name": "Pea-shroom",
             "introduce": "<align=left><size=36><color=black>\"Don't let my size fool you; even a small body can contain a lot of energy,\" Pea-shroom cautions those who underestimate him. \"We all began as tiny mushrooms, making progress a little at a time. With dedication to a sunny breakfast, you can become just like me.\"</color></size>",
             "info": "<size=36>Pea-shroom shoots further than Puff-shroom.\n\n<color=black>Damage: </color><color=#8B0000>20/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Peashooter > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Peashooter > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1019,
             "name": "Repeat-shroom",
             "introduce": "<align=left><size=36><color=black>\"Who am I? The double-shot holds the answer!\" exclaims the little Repeat-shroom, proudly flaunting the twin leaves atop its head. With double the firing rate and double the cheer, these spirited beings thrive in groups, eagerly pouring their firepower onto the battlefield, showcasing that size doesn't define their strength.</color></size>",
             "info": "<size=36>Repeat-shroom can fire two small peas from afar.\n\n<color=black>Damage: </color><color=#8B0000>20×2/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Repeater > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Repeater > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1020,
@@ -1664,14 +1664,14 @@
             "name": "Nut-shroom",
             "introduce": "<align=left><size=36><color=black>Nut or mushroom? Why worry about labels? Nut-shroom isn't about to tell you it's actually a matsutake in disguise anyway.</color></size>",
             "info": "<size=36>Nut-shroom can be your stalwart defender despite its size.\n\n<color=black>Toughness: </color><color=#8B0000>2000</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Wall-nut > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Wall-nut > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1022,
             "name": "Gnome-shroom",
             "introduce": "<align=left><size=36><color=black>\"As a kid, I believed zombies were nothing more than fairy tale monsters,\" Gnome-shroom said softly. \"Now, don't get it twisted—I'm just restoring them to the fairy tale form they were always supposed to have.\"</color></size>",
             "info": "<size=36>Gnome-shroom shrinks a zombie and makes it fight for you!\n\n<color=black>Special: </color><color=#8B0000>Short plant. Makes a zombie smaller (cuts Toughness to 70%) and fight for you.</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1023,
@@ -1734,7 +1734,7 @@
             "name": "Sun-shroom",
             "introduce": "<align=left><size=36><color=black>Sun-shroom hates sun. He hates it so much that when it builds up in his system, he spits it out as fast as he can. He just won't abide it. To him, sun is crass.</color></size>",
             "info": "<size=36>Sun-shrooms give small sun at first and normal sun later.\n\n<color=black>Sun Output: </color><color=#8B0000>15→25/25s\n<color=black>Growth Time: </color><color=#8B0000>120s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Sunflower > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Sunflower > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1032,
@@ -1762,14 +1762,14 @@
             "name": "Icicle-shroom",
             "introduce": "<align=left><size=36><color=black>The Icicle-shrooms didn't set out to master refrigeration technology. During a hiking trip, they forgot their quilts and spent an entire night frozen atop a mountain, frost forming on their heads. Later, Snow Pea, captivated by their frosty appearance, gifted them some icicles to complement their new look.</color></size>",
             "info": "<size=36>Icicle-shroom fires icicles that slow down and pierce enemies.\n\n<color=black>Damage: </color><color=#8B0000>20/1.5s</color>\n<color=#0077b6>Cryo System: </color><color=#8B0000>Inflicts chill and adds 5 Cryo points for every icicle hit. Pierce 2 times. Deals ×4 damage to frozen and chill-immune zombies.</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Snow Pea > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Snow Pea > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1036,
             "name": "Hail-shroom",
             "introduce": "<align=left><size=36><color=black>\"Smaller in size, same big abilities!\" Hail-shroom's signature poker face never cracks as he delivers his jokes, and that might just be why zombies freeze on the spot.</color></size>",
             "info": "<size=36>Hail-shroom can temporarily freeze zombies they come into contact with.\n\n<color=black>Special: </color><color=#8B0000>Short plant. Freezes zombies that eat it in place.</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Ice-shroom > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Ice-shroom > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1037,
@@ -1825,7 +1825,7 @@
             "name": "Boom-shroom",
             "introduce": "<align=left><size=36><color=black>Boom-shroom may be small, but his temper is explosive. Disagree with him, and he might blow up—no eye contact needed. It's best to admire him from afar—just don't get too close, or things might get messy.</color></size>",
             "info": "<size=36>Boom-shroom will explode when it comes into contact with a zombie.\n\n<color=black>Damage: </color><color=#8B0000>1800 (Cremator)</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Will explode when zombies get close.</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Doom-shroom > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Doom-shroom > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1045,
@@ -1972,7 +1972,7 @@
             "name": "Gatling Pea-shroom",
             "introduce": "<align=left><size=36><color=black>\"We're off to join the army!\" the three little mushrooms shouted with joy. Although their heights didn't meet the requirements and locating small helmets was a struggle, these challenges couldn't hold back the Gatling Pea-shrooms. United as one, they set their sights on becoming the top trio in the army.</color></size>",
             "info": "<size=36>Gatling Pea-shroom fires 4 small peas at once, with the added benefit of being able to be stacked!\n\n<color=black>Damage: </color><color=#8B0000>20×4/2.25s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Gatling Pea > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Gatling Pea > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1066,
@@ -2588,7 +2588,7 @@
             "name": "Split Pea-shroom",
             "introduce": "<align=left><size=36><color=black>The front head declares, 'My turn to use the eyebrow!' The back head replies, 'Guess we'll have to split it.' Born just two minutes apart, their eternal battle over the eyebrow shows no signs of stopping.</color>",
             "info": "<size=36>Split Pea-shroom shoots small peas both forward and backward.\n\n<color=black>Damage: </color><color=#8B0000>20×3/2.25s</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Backward peas rebound if no zombie is hit.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Split Pea > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Split Pea > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1154,
@@ -2707,7 +2707,7 @@
             "name": "Nugget-shroom",
             "introduce": "<align=left><size=36><color=black>Some plants asked: \"Why is the top of Nugget-shroom red?\", to which he replied, \"Well, let me ask you first...\"</color>",
             "info": "<size=36>Nugget-shroom can reproduce itself onto the same tile!\n\n<color=black>Damage: </color><color=#8B0000>20/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Spawns a new Nugget-shroom in the same tile after 20 Seconds. Each Nugget-shroom can only reproduce once. Upon death, it deals 300 damage to nearby zombies</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Potato Mine > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Potato Mine > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1171,
@@ -2798,7 +2798,7 @@
             "name": "Twinkle-shroom",
             "introduce": "<align=left><size=36><color=black>Twinkle-shroom would be all over Dave's house, on the floor, on the table, on the dinner plate - Dave always forgot about the Doc's reminder - who cares, Daisy loved the gummy vitamins anyway!</color>",
             "info": "<size=36>Twinkle-shroom is a small mushroom that shoots mini-stars.\n\n<color=black>Damage: </color><color=#8B0000>20×5/2.25 Seconds (Equivalent to the DPS of 10 Peashooters) </color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color>",
-            "cost": "<size=36>\nFusion Recipe: <color=#8B0000>Starfruit > Puff-shroom</color>"
+            "cost": "<size=36>\nFusion Recipe: <color=#8B0000>Starfruit > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1184,
@@ -2938,7 +2938,7 @@
             "name": "Baby Corn",
             "introduce": "<align=left><size=36><color=black>\"The results of this experiment: dense planting is not conducive to plant growth, and the corn ears have obviously shrunk.\" Dave bent down, took out a magnifying glass, and looked at the Baby Corn, \"Not suitable for making corn rolls anymore.\" Baby Corn said angrily, \"The results of this experiment show that the concentrated ones are all the essence!\"</color>",
             "info": "<size=36>Baby Corn has a chance to throw a small butter that shrinks zombies.\n\n<color=black>Damage: </color><color=#8B0000>20/3s</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Has a 25% chance to throw a small butter that deals 40 damage, which shrinks the size and health of non-shrunken zombies by a factor of 0.7, otherwise it will be stunned for 1.5s, while Imps are killed instantly. Prioritizes zombies that are not shrunken.</color>",
-            "cost": "<size=36>\nFusion Recipe: <color=#8B0000>Kernel-pult > Puff-shroom</color>"
+            "cost": "<size=36>\nFusion Recipe: <color=#8B0000>Kernel-pult > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1204,
@@ -3477,14 +3477,14 @@
             "name": "Slice-pult",
             "introduce": "<align=left><size=36><color=black>Slice-pults love to share, even with zombies. They chop their melons into small slices and toss them over. Strangely, zombies are terrible at catching them…</color>",
             "info": "<size=36>Slice-pult trades its splash damage for a smaller size, and its projectiles are twice as effective against shrunken zombies!\n\n<color=black>Damage: </color><color=#8B0000>80/3s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Melon slices no longer do splash damage but deal double the damage to shrunken zombies.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Melon-pult > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Melon-pult > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1281,
             "name": "Sprout-pult",
             "introduce": "<align=left><size=36><color=black>People say Sprout-pult holds the magical power to shrink zombies. And the secret, they claim, is in the bounce. But only Baby Corn knows the real reason: there's a tiny pat of butter hidden inside. The cabbage leaves are just too thick for it to pop out… so of course it needs to bounce first to shrink a zombie.</color>",
             "info": "<size=36>Sprout-pult can pass the shrunken effect of a zombie to other zombies by using its bouncing sprouts.\n\n<color=black>Damage: </color><color=#8B0000>40/3s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Shots bounce twice. If a shot hits a shrunken zombie, it gains the ability to shrink the next zombies hit.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Cabbage-pult > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Cabbage-pult > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1282,
@@ -3624,7 +3624,7 @@
             "name": "Umbrella Cap",
             "introduce": "<align=left><size=36><color=black>Like other Umbrellas, Umbrella Caps have great ambitions and are willing to sacrifice themselves to protect the world. Though not tall enough to protect other plants, they have found something else to protect, the land they live on and love so deeply.</color>",
             "info": "<size=36>Umbrella Caps can reproduce themselves onto their tile, but don't do well against regular sized zombies.\n\n<color=black>Toughness: </color><color=#8B0000>300</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-firing projectiles).\n<color=black>•</color> Repels the first zombie on contact, then vanishes.\n<color=black>•</color> Against shrunken zombies, repels them and loses 50 HP instead.\n<color=black>•</color> Spawns a new Umbrella Cap in his tile every 30s.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Umbrella Leaf > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Umbrella Leaf > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1302,
@@ -4107,7 +4107,7 @@
             "name": "Squish",
             "introduce": "<align=left><size=36><color=black>They're just three kids pestering you for candy. The only unusual thing is that if you refuse their request, you might feel a bit of \"pressure.\"</color>",
             "info": "<size=36>Squish can target and deal damage to zombies nearby by squashing them multiple times.\n\n<color=black>Damage: </color><color=#8B0000>300 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>1 tile to the left and right</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant. Can be planted 3 times in one tile.\n<color=black>•</color> Smashes once every 1s and does not disappear after smashing; when not targeting, jumps back to its original tile.\n<color=black>•</color> Vulnerable to zombie attack for 0.6s after each smash.\n<color=black>•</color> Immune to crush. When crushed, takes 500 damage every 0.02s. When smashed, takes damage equal to the corresponding damage a hypnotized zombie would take when smashed.\n<color=black>•</color> Drowns when jumping into water tiles without Lily Pads.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Squash > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Squash > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1371,
@@ -4205,7 +4205,7 @@
             "name": "Bell Pepper",
             "introduce": "<align=left><size=36><color=black>Each little Bell Pepper may be small and insignificant on its own, but together they pack serious heat. That's why they like to stick in groups. Other plants even rate them by size: mild, medium, and extra hot.</color>",
             "info": "<size=36>Bell Pepper explodes into small lane-wide damage when zombies get close to it.\n\n<color=black>Damage: </color><color=#8B0000>600 (Cremator)</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Explodes when non-flying zombies get close, triggering a Jalapeno effect with less damage.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Jalapeno > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Jalapeno > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1385,
@@ -4289,14 +4289,14 @@
             "name": "Puff-shroom Spreading: Fume-shroom",
             "introduce": "<align=left><size=36><color=black></color>",
             "info": "<size=36>Spreading Puff-shrooms using Fume-shroom will spread them out on the tiles ahead, and will create extra Puff-shrooms in the process!\n\n<color=black>Special: </color><color=#8B0000>Plants down a Fume-shroom in place of the Puff-shroom and spawns Puff-shrooms in equal intervals ahead (decreasing per tile). The more Puff-shrooms consumed in fusion, the more will be spawned.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Fume-shroom > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Fume-shroom > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1397,
             "name": "Puff-shroom Spreading: Scaredy-shroom",
             "introduce": "<align=left><size=36><color=black></color>",
             "info": "<size=36>Spreading Puff-shrooms using Scaredy-shroom will spread them out on ajacent tiles, and will create extra Puff-shrooms in the process!\n\n<color=black>Special: </color><color=#8B0000>Plants down a Scaredy-shroom in place of the Puff-shroom and spawns Puff-shrooms evenly across front, upper, and lower adjacent tiles (prioritizing front). The more Puff-shrooms consumed in fusion, the more will be spawned.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Scaredy-shroom > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Scaredy-shroom > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1398,
@@ -4401,7 +4401,7 @@
             "name": "Starshooter",
             "introduce": "<align=left><size=36><color=black>Starshooter is very proud of itself and believes it shines like a star in the sky. Although others tell it that it does not actually emit light capable of piercing fog or darkness, this does not affect its good mood, and it even helps decorate a city hall ceiling with a starry sky design.</color>",
             "info": "<size=36>Starshooter fires star peas that split into multiple stars before impact.\n\n<color=black>Damage: </color><color=#8B0000>20/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Projectiles split into 5 star projectiles in all directions every 0.5s (first at 0.2s), up to 5 times.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Peashooter +Starfruit</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Peashooter + Starfruit</color>"
         },
         {
             "seedType": 1413,
@@ -4639,7 +4639,7 @@
             "name": "Penny-shroom",
             "introduce": "<align=left><size=36><color=black>Penny Shroom is an amazing listener. She loves talking to others, listening to gossip, listening to other's stories, listening to others talk in general. You can read about how much she loves listening in her book, A Penny For Your Thoughts. Only audiobook format as of current.\n\n- Written by Doot</color>",
             "info": "<size=36>Penny-shroom produces a small amount of money, then produces more after growing up.\n\n<color=black>Coin Production: </color><color=#8B0000>100→300/25s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant. Can be stacked.\n<color=black>•</color> At first, produces 100 Coins each time. Grows up 120s after being planted, increasing its production to 300 each time.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Marigold > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Marigold > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1447,
@@ -4674,7 +4674,7 @@
             "name": "Cherry Pop",
             "introduce": "<align=left><size=36><color=black>Cherry Pops are mischievous and cheerful. They love parties and games, and whenever someone has a birthday, they jump onto the birthday cake to give the birthday boy or girl a fright. They're very confident in their own flavor and texture: definitely crispier and juicier than the cherries that normally go on cakes.</color>",
             "info": "<size=36>Cherry Pop attaches a half-ripe cherry to zombies, which produces a stronger explosion after a delay.\n\n<color=black>Damage: </color><color=#8B0000>900 (Cremator)</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant, can be stacked.\n<color=black>•</color> Upon contact with a non-flying Zombie or dying, attaches a half-ripe cherry with base damage equal to its own attack power to a random Zombie within 1.5 tiles, then deals Cherry explosion damage in a 1.5-tile radius (same effect as Cherry Bomb explosion).</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Cherry Bomb > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Cherry Bomb > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1452,
@@ -4730,7 +4730,7 @@
             "name": "Nibble-shroom",
             "introduce": "<align=left><size=36><color=black>Nibble-shrooms come from the jungle. They're fierce, hot-tempered, and have no interest in enjoying plant life or savoring the satisfaction of digestion. All they know is bite and advance. But we're not Nibble-shrooms, so who knows? Maybe biting is their idea of a good time.</color>",
             "info": "<size=36>Nibble-shroom charges forward, consuming and swallowing prey along the way.\n\n<color=black>Damage: </color><color=#8B0000>200</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant, can be stacked.\n<color=black>•</color> Immune to freeze and crush. When a zombie is one tile ahead, starts to hop forward, becoming immune to damage during the attack. Advances approximately 0.4 tiles each hop, swallowing Imps or zombies below 1/3 HP within a small area; otherwise deals damage. Drowns when advancing into water tiles without Lily Pads.</color>",
-            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Chomper > Puff-shroom</color>"
+            "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Chomper > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1460,
@@ -4933,7 +4933,7 @@
             "name": "Ball Cactus",
             "introduce": "<align=left><size=36><color=black>As a frequent visitor to the amusement park. Ball Cactus has been practicing her accuracy hard to win the grand prize in the dart-throwing mini-game. However, She can't even reach the bullseye considering her height. She seems much better suited for popping balloons instead...</color>",
             "info": "<size=36>Ball Cactus projectiles shrink flying zombies!\n\n<color=black>Damage: </color><color=#8B0000>30/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Can attack both land and flying zombies in a full lane. Prioritizes and shrinks flying zombies.</color>",
-            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Cactus > Puff-shroom</color>"
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Cactus > Puff-shroom(s)</color>"
         },
         {
             "seedType": 1489,
@@ -5041,88 +5041,85 @@
             "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>3000 Coins"
         },
 		{
-            "seedType": 1504,
-            "name": "魅惑地刺",
-            "introduce": "<color=#3D1400>近来，魅惑地刺的咨询电台引发了在驾车上班的僵尸中的热潮，听完她的电台的僵尸似乎都会不顾一切地掉头往家奔去。“其实我只是给了他们放假通知。”她淡淡地说。</color>",
-            "info": "能魅惑车辆并将其变成大运。\n\n<color=#3D1400>融合配方：</color><color=red>地刺+魅惑菇</color>\n<color=#3D1400>伤害：</color><color=red>40/1秒</color>\n<color=#3D1400>特点：</color><color=red>魅惑攻击到的车辆，成功时为其大幅加速，秒杀<sup>[1]</sup>沿途血量低于2400（60倍攻击力）的僵尸</color>\n<color=#3D1400>[1]</color><color=red>：目标不能是巨型、载具、领袖僵尸</color>",
-            "cost": ""
+             "name": "Hypnoweed",
+            "introduce": "<align=left><size=36><color=black>\"Fun fact, the stuff Hypno-shrooms contain is actually a great replacement for nitrous oxide!\" Hypnoweed remarks. Nitrous oxide is the stuff they use for boosting cars, and it works extraordinarily well on Zombonis too!</color>",
+            "info": "Hypnoweed turns vehicles on\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Hypnotizes the vehicle that rides over it, granting it a giant speed boost. </color><color=#8B0000>\n<color=black>•</color> This sped up vehicle knocks away zombies with less than 2400 toughness, not including other vehicles, gargantuars, or bosses.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom + Spikeweed</color>"
 		},
 		{
-			"seedType": 1505,
-            "name": "窝瓜花盆",
-            "introduce": "<color=#3D1400> “人外有人，天外有天。”这是窝瓜花盆根据自己经历悟出的道理。曾经他也是一株不可一世的窝瓜，到处找人比试，从未失败，直到他遇到了液压机。</color>",
-            "info": "窝瓜的软糯小榻，能使壳内的特定植物召唤迷你窝瓜。\n\n<color=#3D1400>融合配方：</color><color=red>花盆<sub>[底座]</sub>+窝瓜</color>\n<color=#3D1400>韧性：</color><color=red>4000</color>\n<color=#3D1400>特点：</color><color=red>上方有窝瓜南瓜时，使其召唤迷你窝瓜间隔降低1/3；若没有，自身拥有窝瓜南瓜特点</color>\n<color=#3D1400>窝瓜南瓜：①</color><color=red>本格的窝瓜类植物不会索敌</color>\n<color=#3D1400>②</color><color=red>每9秒使本格特定植物生产迷你窝瓜，壳内为究极植物时生产速度×3</color>\n<color=#3D1400>迷你窝瓜：①</color><color=red>索敌半径1.5格优先右侧，落地6次后消失</color>\n<color=#3D1400>②</color><color=red>根据生成者的品种，落地时造成不同的伤害和效果：</color>\n<color=#A86A44>·窝瓜类或窝瓜坚果类植物：</color><color=red>攻击力为生成者的1/8\n·樱桃窝瓜：第3、6次落地时，释放小型樱桃爆炸，伤害225\n·魅惑窝瓜：伤害后，魅惑血量低于15%的僵尸\n·杨桃窝瓜：落地时，发射5发星星子弹，每发伤害60\n·核爆窝瓜：落地时，释放樱桃炸弹效果，第6次额外释放一圈（12个）核能爆破子弹</color>\n<color=#A86A44>·西瓜窝窝投手：</color><color=red>攻击力等于生成者，落地时生成一个西瓜</color>\n<color=#A86A44>·玉米窝窝投手：</color><color=red>攻击力等于生成者，落地时有25%概率生成一个黄油</color>\n<color=#A86A44>·窝瓜火炬树桩：</color><color=red>伤害为225</color>\n<color=#A86A44>·究极火爆窝炬：</color><color=red>落地时释放火爆辣椒效果，伤害均1800</color>",
-            "cost": ""
+			"Squash Pot",
+            "introduce": "<align=left><size=36><color=black> Squash Pot used to be just an incredibly arrogant Squash, constantly seeking out opponents to challenge. He never tasted defeat, until he met the Hydraulic Press.</color>",
+            "info": "Squash Pot lets Squash plants on top of it create Mini-Squashes!\n\n<color=black>Toughness：</color><color=#8B0000>4000</color>\n<color=black>Special： </color><color=#8B0000>\n<color=black>•</color> When a Squash Pumpkin is placed above this, the interval at which Squash Pumpkin summons Mini-Squashes is reduced by 33%. If there isn't a Squash Pumpkin on the same tile, this aquires Squash Pumpkin's traits for itself. (See Squash Pumpkin for specifics.)</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash > Flower Pot</color>"
 		},
 		{
-			"seedType": 1506,
-            "name": "毁灭地刺",
-            "introduce": "<color=#3D1400>毁灭地刺是融合植物里面知名的作家，他的《十日融合》《我不是融合神》很受欢迎，因为他总是及时填坑。</color>",
-            "info": "能填平坑洞并增强攻击力。攻击会施加余烬或扎爆车辆。\n\n<color=#3D1400>融合配方：</color><color=red>地刺+毁灭菇</color>\n<color=#3D1400>伤害：</color><color=red>30/1秒</color>\n<color=#3D1400>特点：①</color><color=red>攻击会施加余烬状态</color>\n<color=#3D1400>②</color><color=red>因扎胎而死亡时，释放毁灭菇效果，伤害为攻击力的60倍</color>\n<color=#3D1400>③</color><color=red>可以种植在坑洞<sup>[1]</sup>上并将其填平，随后永久增加自身攻击力。增幅初始为10点，每填平一次，该增幅衰减1点，至多衰减至1点</color>\n<color=#3D1400>[1]</color><color=red>：坑洞在本格产生时，自身仍会被其摧毁</color>",
-            "cost": ""
+			"name": "Doomweed",
+            "introduce": "<align=left><size=36><color=black> Doomweed is a well-known author within the floriculture genre. His works \"Ten Days of Fusion\" and \"You Are Not the Fusion God\" are highly popular. This is largely because he is always diligent about tying up loose ends and completing his storylines.</color>",
+            "info": "Doomweed applys Irridiated to zombies and eats craters for breakfast!\n\n<color=black>Damage: </color><color=#8B0000>30/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Attacks apply Irradiated to zombies.  </color><color=#8B0000>\n<color=black>•</color> Upon being destroyed via popping a vechicals tire, it causes a Doom-shroom explosion dealing 1800 (60xATK) damage </color><color=#8B0000>\n<color=black>•</color> Can be planted in a craters to fill said crater, permanently increasing the that Doomweed's Damage. The initial bonus is +10; this bonus decreases by 1 for each pit filled, down to a minimum of +1. </color><color=#8B0000>\n<color=black>•</color> When a crater is created on the same tile as a Doomweed, that Doomweed will still be destroyed.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Doom-shroom + Spikeweed</color>"
 		},
 		{
 			"seedType": 1507,
-            "name": "保护伞地刺",
-            "introduce": "<color=#3D1400>“我还是只有这么点高！”无论是给自己做了蓬松的发型，还是戴上高高的发卡，保护伞地刺依然对自己的身高很不满意。但是，即便身材低矮，也不能阻止保护伞地刺为周围的植物撑起高高的防护，和其他高大的伞一样。</color>",
-            "info": "装胎我让你飞起来！\n\n<color=#3D1400>融合配方：</color><color=red>地刺+叶子保护伞</color>\n<color=#3D1400>韧性：</color><color=red>1000</color>\n<color=#3D1400>伤害：</color><color=red>20/1秒</color>\n<color=#3D1400>特性：</color><color=red>低矮</color>\n<color=#3D1400>特点：</color><color=red>接触车辆时将其弹飞秒杀，落地时造成2400范围压扁伤害。每弹飞一辆车需要流失500血量</color>",
-            "cost": ""
+            "name": "Spikeweed Umbrella (TEMP)",
+            "introduce": "<align=left><size=36><color=black>Even with a tall hat or a big hairstyle, TEMP still finds themselves disatified with their height. However their short stature won't stop them from deflecting things in the sky for those around it!</color>",
+            "info": "<size=36>Sends vehicals that roll over it flying!\n\n<color=black>Toughness: </color><color=#8B0000>1000<color=black>Damage: </color><color=#8B0000>20/1s</color>\n<color=black>Special：</color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-flying projectiles) </color><color=#8B0000>\n<color=black>•</color> Upon coming into contact with vehicles, it launches them up, instantly destroying them upon landing. </color><color=#8B0000>\n<color=black>•</color> Falling vehicals deal 2400 crushing damage in a small area. </color><color=#8B0000>\n<color=black>•</color> Takes 500 self-damage for each vehical destroyed.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Spikeweed + Umbrella Leaf</color>"
 		},
 		{
 			"seedType": 1508,
-            "name": "银地刺",
-            "introduce": "<color=#3D1400>“银是驱逐僵尸的上好材料，我妈妈以前是这么教我的，”银地刺说道，“当然，也有人说水银的驱逐效果更好，但是我实在不会游泳。”</color>",
-            "info": "伤害更高的地刺。\n\n<color=#3D1400>融合配方：</color><color=red>地刺+金盏花</color>\n<color=#3D1400>伤害：</color><color=red>30/1秒</color>\n<color=#3D1400>特点：</color><color=red>可消耗1000金钱，升级为金地刺</color>",
-            "cost": ""
+            "name": "Silverweed",
+            "introduce": "<align=left><size=36><color=black> \"Silver is great for zombie defense, that's what my mama's told me!\" Silverweed quotes, \"I've heard liquid mercury is even better! But the thing is...I can't swim.\"</color>",
+            "info": "Silverweed deals a bit more damage with its silver-plated thorns.\n\n<color=black>Damage：</color><color=#8B0000>30/1s,</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Spikeweed + Marigold</color>"
 		},
 		{
 			"seedType": 1509,
-            "name": "金地刺",
-            "introduce": "<color=#3D1400>金地刺毕业于爱金堡大学材料系，作为那里唯一一株地刺，他比任何植物都更努力地研究如何更好地扎伤僵尸。总有人问他是怎么用柔软的黄金扎伤僵尸的，而这就是材料学的平易近人之处——那层黄金下面其实是乐高积木。</color>",
-            "info": "伤害更高的地刺。大招会吸引僵尸，疯狂造成伤害。\n\n<color=#3D1400>伤害：</color><color=red>40/1秒</color>\n<color=#3D1400>特点：</color><color=red>由银地刺升级而来时，免费释放一次大招</color>\n<color=#3D1400>大招：</color><color=red>消耗1000金钱，冷却3.5秒。3秒内将右侧2格的非飞行僵尸牵引至本格，期间伤害×4，攻速增加3倍，触发扎胎或被手套挪动后立即结束大招效果，并使自身免受本次扎胎即死</color>",
-            "cost": ""
+            "name": "Goldweed",
+            "introduce": "<align=left><size=36><color=black> People often ask how Goldweed manages to pierce zombies using just soft gold, but that’s the beauty of materials science: beneath that layer of gold, he’s actually made of a very spefic brand of plastic bricks.</color>",
+            "info": "Goldweed can pull in zombies for a price and quickly stab them to death.\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
+            "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>1000 Coins"
 		},
 		{
 			"seedType": 1510,
-            "name": "阳光三线射手",
-            "introduce": "<color=#3D1400>阳光三线射手最近正在筹划参演一部大剧，他将在最新的科幻电影中扮演三体系统的三个恒星，为此他正在努力练习如何改变自己的射击速度，以模拟三体系统不规则运行的乱纪元。</color>",
-            "info": "向三行发射子弹来生产阳光，阳光短缺时会大幅提升效率。\n\n<color=#3D1400>融合配方：</color><color=red>三线射手+向日葵</color>\n<color=#3D1400>伤害：</color><color=red>10×3/1秒</color>\n<color=#3D1400>特点：①</color><color=red>每发子弹命中时，有1/3概率掉落5阳光</color>\n<color=#3D1400>②</color><color=red>持有阳光低于500时，获得40%攻速加成</color>\n<color=#3D1400>③</color><color=red>持有阳光高于500时，获得200%攻击力加成</color>",
-            "cost": ""
+            "name": "Sunflower Threepeater (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Sunflower Threepeater is currently preparing for a major role in an upcoming sci-fi film, the studio found his ability to change their firerate almost at will super useful for their chaotic monster of the week.\"It's kinda crazy coming up in the world from a social outcast from just have YELLOW I was!\" they remark.</color>",
+            "info": "Sunflower Threepeater shoots suns faster the shorter supply of sun you have.\n\n<color=black>Damage：</color><color=#8B0000>10×3x2/1s</color>\n<color=black>Special：</color><color=#8B0000>\n<color=black>•</color> Each shot has a 1/3 chance to give 5 sun. </color><color=#8B0000>\n<color=black>•</color> When you have 500 Sun, this gains a 40% attack speed boost. </color><color=#8B0000>\n<color=black>•</color> When below 500 sun, this fires in bursts of 2.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Sunflower + Threepeater</color>"
 		},
 		{
 			"seedType": 1511,
-            "name": "三相磁力菇",
-            "introduce": "<color=#3D1400>“三相交流电的效率更高，是的，我依靠电流的磁效应来抓取铁器。”三相磁力菇这样说道，他将自己的成功归结于耳边另外两个磁铁，这样他就能名正言顺地带着这两个耳机在战场上听自己喜欢的音乐。</color>",
-            "info": "不仅能消化铁器，两侧的副手还能快速利用铁器进行反击。\n\n<color=#3D1400>融合配方：</color><color=red>磁力菇+三线射手</color>\n<color=#3D1400>吸引范围：</color><color=red>半径3格</color>\n<color=#3D1400>特点：①</color><color=red>拥有1个主磁铁和2个副磁铁</color>\n<color=#A86A44>主磁铁：</color><color=red>吸引后进入15秒<u>消化</u>冷却</color>\n<color=#A86A44>副磁铁：</color><color=red>吸引后将铁器扔向右侧最近的僵尸，冷却10秒。若铁器为防具，造成[防具剩余血量]的伤害；否则造成720伤害</color>\n<color=#3D1400>②</color><color=red>被计入磁力植物数量时，会计入3次</color>",
-            "cost": ""
+            "name": "Threepeater Magnet (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Threepeater Magnet's extra flanking magnet's on the side are super helpful in clearing up zombie debris, but they also serve a more personal use too. The way they're worn allows Threepeater Magnet to wear them like headphones and listen to his favorite music on the battlefield!</color>",
+            "info": "Threepeater Magnet can take metal objects and use them for counter-attack.\n\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Features a main magnet and two additional magnets. </color><color=#8B0000>\n<color=black>-</color> Main Magnet：Has a 15s cooldown. </color><color=#8B0000>\n<color=black>•</color> Additional Magnets：After pulling an object, that object is thrown at the nearest zombie to the right. This has a 10s CD. If the item is a piece of armor, it deals damage equal to the armor's remaining HP; otherwise, it deals 720 damage.</color><color=#8B0000>4000</color>\n<color=#666699>Magnetic System: </color><color=#8B0000>This contributes to the magnetic system thrice instead of once.",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Magnet-shroom</color>"
 		},
 		{
 			"seedType": 1512,
-            "name": "三线小喷菇",
-            "introduce": "<color=#3D1400>三线小喷菇无论到哪里都会带着那顶塞得鼓鼓的帽子，里面装满了随时准备和朋友们分享的美食。令人惊喜的是，他的朋友也同样准备了想和他分享的帽子。</color>",
-            "info": "在本行输出三线火力。可以在邻行自我繁殖。\n\n<color=#3D1400>融合配方：</color><color=red>小喷菇<sub>[底座]</sub>+三线射手</color>\n<color=#3D1400>伤害：</color><color=red>20×3/1.5秒</color>\n<color=#3D1400>特性：</color><color=red>低矮，可密植</color>\n<color=#3D1400>特点：</color><color=red>每1秒有1%概率，在上格或下格繁殖一株三线小喷菇</color>",
-            "cost": ""
+            "name": "Threepeater Puff (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Wherever he goes, Threepeater Puff wears a cap stuffed to the brim with tasty treats, ready to share with friends. And to his delight, his friends come prepared with their own caps, filled with goodies they want to share with him too!</color>",
+            "info": "Threepeater Puff fires 3 shots at once and can reproduce into other rows!\n\n<color=black>Damage：</color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-flying projectiles) </color><color=#8B0000>\n<color=black>•</color> Has a 1% chance every 1s to create a Threepeater Puff on the tile above or below.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater > Puff-shroom(s)</color>"
 		},
 		{
 			"seedType": 1513,
-            "name": "银三线射手",
-            "introduce": "<color=#3D1400>银三线射手曾经是银行的优秀保镖，他可以同时盯住三个方向，无论谁都休想逃过他的眼睛。但最后他还是从银行辞职了，比起当保镖，他更喜欢去钓鱼，同时观察三个钓竿的银鱼漂在水中起伏、让他感到无比宁静。</color>",
-            "info": "伤害更高的三线射手。\n\n<color=#3D1400>融合配方：</color><color=red>三线射手+金盏花</color>\n<color=#3D1400>伤害：</color><color=red>30×3/1.5秒</color>\n<color=#3D1400>特点：</color><color=red>可消耗1000金钱，升级为金三线射手</color>",
-            "cost": ""
+            "name": "Silver Threepeater",
+            "introduce": "<align=left><size=36><color=black> Silver Threepeater was once an elite bodyguard for a bank. Capable of monitoring three directions simultaneously, thhe ensured that nothing and no one could ever escape their watchful gaze. Eventually, however, they resigned from the bank. They found that he preferred fishing to working as a bodyguard; watching the silver-colored floats of their three fishing lines bobbing in the water brought them a profound sense of tranquility.</color>",
+            "info": "Silver Threepeater deals slightly more damage with their silver-coated peas!\n\n<color=black>Damage：</color><color=#8B0000>30×3/1.5s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 5s; Upgrading from Silver Threepeater to Golden Threepeater triggers this 5 times over: Fires 10 bullets in a straight line within 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Marigold</color>"
 		},
 		{
 			"seedType": 1514,
-            "name": "金三线射手",
-            "introduce": "<color=#3D1400>金三线射手在股市上简直如鱼得水，他可以同时观察三支股票的走势，可以用三个账号购入、抛售、再购入同一批股票。但是他的保险柜却有四个，其中三个装着三堆金豌豆，第四个用来装前三个保险柜的钥匙。</color>",
-            "info": "伤害更高的三线射手。大招会持续散射大量豌豆。\n\n<color=#3D1400>伤害：</color><color=red>40×3/1.5秒</color>\n<color=#3D1400>特点：</color><color=red>由银三线射手升级而来时，免费释放一次特殊大招，持续5秒</color>\n<color=#3D1400>大招：</color><color=red>消耗500金钱，冷却5秒。1秒内在本行发射10发子弹，并在±45°散射20发子弹</color>",
-            "cost": ""
+            "name": "Golden Threepeater",
+            "introduce": "<align=left><size=36><color=black> Golden Threepeater is truly in their element in the stock market; they can monitor the price movements of three stocks simultaneously, using three separate accounts to buy, sell, and re-buy the very same batch of shares. Yet, he possesses four safes: three are filled with piles of golden peas, while the fourth holds the keys to the other three.</color>",
+            "info": "Golden Threepeater shoots even higher damage golden peas, and its ultimate scatters them accross the screen!\n\n<color=black>Damage：</color><color=#8B0000>40×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When upgraded from Silver Threepeater, its ultimate attack lasts 5 seconds instead of 1.</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 500 Coins, 5-second cooldown. Fires 10 bullets in a straight line for 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
+            "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>1000 Coins"
 		},
 		{
 			"seedType": 1515,
-            "name": "三线魅惑菇",
-            "introduce": "<color=#3D1400>三线魅惑菇是强大的幻觉大师，尤为擅长令他人陷入三重幻影的幻境。什么？你看到了三个头的魅惑菇？三个头的豌豆？一个格子里居然同时存在三只小喷菇？魅惑的僵尸一分为三？……你为什么会觉得，自己没有陷入幻境之中呢？</color>",
-            "info": "能魅惑三次僵尸，并将魅惑的僵尸复制至三行。\n\n<color=#3D1400>融合配方：</color><color=red>魅惑菇+三线射手</color>\n<color=#3D1400>特点：</color><color=red>被啃咬时，免疫该伤害并魅惑该僵尸，触发3次后消失。魅惑后生成2个与被魅惑者同种的僵尸，然后使其换行至对应邻行</color>",
-            "cost": ""
+            "name": "Threepeater Hypno (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Threepeater Hypno is a formidable master of illusion, possessing a unique talent for ensnaring others within a realm of triple-layered phantasms. \"What’s that? You see a three-headed Hypno-shroom? A three-headed Peashooter? Three Puff-shrooms occupying the very same tile? A hypnotized zombie splitting into triple offspring? Tell me...what makes you so certain that *you* aren't the one trapped in an illusion?\"</color>",
+            "info": "Threepeater Hypno can hypnotize zombies thrice and copy zombies into three lanes.\n\n</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When bitten, gain immunity to the damage and Hypnotize the zombie; this plant vanishes after triggering 3 times. Upon Hypnotizing, Threepeater Hypno spawns 2 zombies of the same type as the Hypnotized target, then moves those target into adjacent lanes, if there is not a lane above or below to put a Hypnotized zombie in, it will be placed in the same row as Threepeater Hypno.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom + Threepeater</color>"
 		},
 		{
 			"seedType": 1516,
