@@ -1,0 +1,4652 @@
+{
+    "schemaVersion": 4,
+    "sourceHash": "1BCFBF3EB4F7E2FB86DDFED76C93E710D2C3D60CE2B549EFCACD0685DA62FBE5",
+    "roots": [
+        "Peashooter",
+        "WallNut",
+        "PotatoMine",
+        "Chomper",
+        "SmallPuff",
+        "FumeShroom",
+        "ScaredyShroom",
+        "Squash",
+        "HypnoShroom",
+        "Jalapeno",
+        "Magnetshroom",
+        "ThreePeater",
+        "Caltrop",
+        "Cactus",
+        "StarFruit",
+        "Cabbagepult",
+        "Melonpult",
+        "Cornpult",
+        "Umbrellaleaf",
+        "Bamboo",
+        "SpruceShooter"
+    ],
+    "plants": [
+        {
+            "plant": "Peashooter",
+            "configType": "GameLevel.RogueShooting.Peashooter",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "LanternSplit"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "SniperPea"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "CherryGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "HelmetGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "SnowPeaShooter"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Peashooter",
+                        "JalaGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "WallNut",
+            "configType": "GameLevel.RogueShooting.WallNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "SuperChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "TallNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "CabbageNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "MagnetNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "MachineNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WallNut",
+                        "DoomNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "PotatoMine",
+            "configType": "GameLevel.RogueShooting.PotatoMine",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "PotatoMine",
+                        "PeaMine"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Chomper",
+            "configType": "GameLevel.RogueShooting.Chomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Chomper",
+                        "CherryChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Chomper",
+                        "BigChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SmallPuff",
+            "configType": "GameLevel.RogueShooting.SmallPuff",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SmallPuff",
+                        "IcePuff"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SmallPuff",
+                        "IronPuff"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "FumeShroom",
+            "configType": "GameLevel.RogueShooting.FumeShroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "FumeShroom",
+                        "IceFumeShroom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "FumeShroom",
+                        "GloomShroom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "FumeShroom",
+                        "GarlicFume"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "HypnoShroom",
+            "configType": "GameLevel.RogueShooting.HypnoShroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "HypnoShroom",
+                        "HypnoNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "HypnoShroom",
+                        "HypnoDoom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ScaredyShroom",
+            "configType": "GameLevel.RogueShooting.ScaredyShroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ScaredyShroom",
+                        "SuperHypno"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ScaredyShroom",
+                        "ScaredyDoom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Squash",
+            "configType": "GameLevel.RogueShooting.Squash",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Squash",
+                        "Squalour"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Squash",
+                        "CherrySquash"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ThreePeater",
+            "configType": "GameLevel.RogueShooting.ThreePeater",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ThreePeater",
+                        "ThreeSquash"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ThreePeater",
+                        "BigGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Jalapeno",
+            "configType": "GameLevel.RogueShooting.Jalapeno",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Jalapeno",
+                        "Firecracker"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Caltrop",
+            "configType": "GameLevel.RogueShooting.Caltrop",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Caltrop",
+                        "SpikeRock"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Caltrop",
+                        "CaltropNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Cactus",
+            "configType": "GameLevel.RogueShooting.Cactus",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Cactus",
+                        "DoomCactus"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "StarFruit",
+            "configType": "GameLevel.RogueShooting.StarFruit",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "StarFruit",
+                        "SuperStar"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "StarFruit",
+                        "SwordStar"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Magnetshroom",
+            "configType": "GameLevel.RogueShooting.Magnetshroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Magnetshroom",
+                        "CherryMagnet"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Cabbagepult",
+            "configType": "GameLevel.RogueShooting.Cabbagepult",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Cabbagepult",
+                        "GoldCabbage"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Cabbagepult",
+                        "CabbageCannon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Cornpult",
+            "configType": "GameLevel.RogueShooting.Cornpult",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Cornpult",
+                        "PortalCorn"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Umbrellaleaf",
+            "configType": "GameLevel.RogueShooting.Umbrellaleaf",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Umbrellaleaf",
+                        "LanternUmbrella"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Melonpult",
+            "configType": "GameLevel.RogueShooting.Melonpult",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Melonpult",
+                        "SuperMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Melonpult",
+                        "FireMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Melonpult",
+                        "WinterMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Melonpult",
+                        "SilverMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SpruceShooter",
+            "configType": "GameLevel.RogueShooting.SpruceShooter",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SpruceShooter",
+                        "SuperSpruce"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Bamboo",
+            "configType": "GameLevel.RogueShooting.Bamboo",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Bamboo",
+                        "LotusBamboo"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Firecracker",
+            "configType": "GameLevel.RogueShooting.Firecracker",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Firecracker",
+                        "BambooDragon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Firecracker",
+                        "FearlessCattail"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "Squalour",
+            "configType": "GameLevel.RogueShooting.Squalour",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "Squalour",
+                        "CattailLour"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SwordStar",
+            "configType": "GameLevel.RogueShooting.SwordStar",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SwordStar",
+                        "AbyssSwordStar"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "AbyssSwordStar",
+            "configType": "GameLevel.RogueShooting.AbyssSwordStar",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "AbyssSwordStar"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "AbyssSwordStar"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.AbyssSwordStar+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.AbyssSwordStar+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Тысяча мечей: за каждые 2 больших меча Мудрец меча Звездофрукт при каждой атаке выпускает 1 дополнительный вращающийся малый меч"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateMinigun",
+            "configType": "GameLevel.RogueShooting.UltimateMinigun",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateMinigun"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateMinigun"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMinigun+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateHypnoDoom",
+            "configType": "GameLevel.RogueShooting.UltimateHypnoDoom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "Synergy_魅惑僵尸"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateHypnoDoom"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHypnoDoom+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHypnoDoom+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Один дома: при ударе загипнотизированный Обсидиановый гаргантюа призывает загипнотизированного Обсидианового чертёнка"
+                }
+            ]
+        },
+        {
+            "plant": "UltimatePoisonFume",
+            "configType": "GameLevel.RogueShooting.UltimatePoisonFume",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimatePoisonFume"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimatePoisonFume"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimatePoisonFume+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimatePoisonFume+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateSniperGatling",
+            "configType": "GameLevel.RogueShooting.UltimateSniperGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateSniperGatling"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateSniperGatling"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateSniperGatling+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateJalaGatling",
+            "configType": "GameLevel.RogueShooting.UltimateJalaGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateJalaGatling"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateJalaGatling"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateJalaGatling+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateJalaGatling+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Сфокусированный ствол: сильно уменьшает разброс выстрелов, заметно увеличивает дальность драконьих снарядов, их стоимость энергии -2"
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateJalaGatling+SuperUpgrade2",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Девять драконов: у драконьих снарядов всегда 9 траекторий, дальность немного меньше, урон +1300%"
+                }
+            ]
+        },
+        {
+            "plant": "BlackHoleTorch",
+            "configType": "GameLevel.RogueShooting.BlackHoleTorch",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.BlackHoleTorch+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "FearlessCattail",
+            "configType": "GameLevel.RogueShooting.FearlessCattail",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "FearlessCattail"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "FearlessCattail"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FearlessCattail+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FearlessCattail+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Мини-ядерка: ракеты Кошки-дредноута сильно усилены и после попадания вызывают дополнительный супервзрыв"
+                }
+            ]
+        },
+        {
+            "plant": "HypnoEmperor",
+            "configType": "GameLevel.RogueShooting.HypnoEmperor",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "Synergy_魅惑僵尸"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "HypnoEmperor"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.HypnoEmperor+CountBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.HypnoEmperor+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Элита: зомби, которых призывает Императрица-гриб, становятся намного сильнее"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateGatling",
+            "configType": "GameLevel.RogueShooting.UltimateGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateGatling"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateGatling"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateGatling+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateGatling+SuperForceUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateGatling+CherryCurse",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "<color=#FFD700>Проклятие — Дух соперничества</color>: урон снарядов Гатлинг-Вишнебомбера уменьшен вдвое; проклятие обращается после 300 млн нанесённого урона\n<color=#7FFFD4>Обращённый эффект</color>: при каждой атаке Гатлинг-Вишнебомбер дополнительно выпускает с левого края экрана несколько вишнёвых снарядов, их сила атаки равна 0.0001% урона, уже нанесённого другими растениями"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateChomper",
+            "configType": "GameLevel.RogueShooting.UltimateChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateChomper"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateChomper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateChomper+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateChomper+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Армия поглощённых: съев зомби, Черризилла создаёт в каждом ряду призрачного зомби-Черризиллу, который сражается за вас"
+                },
+                {
+                    "type": "GameLevel.RogueShooting.StarUpBuff",
+                    "arguments": [
+                        "UltimateChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateFume",
+            "configType": "GameLevel.RogueShooting.UltimateFume",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateFume"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateFume"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.StarUpBuff",
+                    "arguments": [
+                        "UltimateFume"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateFume+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateFume+BuffUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ObsidianSpike",
+            "configType": "GameLevel.RogueShooting.ObsidianSpike",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "ObsidianSpike"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "ObsidianSpike"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ObsidianSpike+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ObsidianSpike+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Кровотечение: зомби, в которого попала любая Каменная колючка, в течение 2 с теряет здоровье, равное 400% нанесённого урона"
+                }
+            ]
+        },
+        {
+            "plant": "SnowGatlingPuff",
+            "configType": "GameLevel.RogueShooting.SnowGatlingPuff",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SnowGatlingPuff+SlowBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SnowGatlingPuff+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Вместе с другом: «другом» считается тот, кто первый в общем рейтинге урона. Если друг — растение и он на поле, Гатлинг-Сосулькогриб при каждой атаке дополнительно бьёт с позиции друга"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateStar",
+            "configType": "GameLevel.RogueShooting.UltimateStar",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateStar"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateStar"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateStar+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.StarUpBuff",
+                    "arguments": [
+                        "UltimateStar"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateStar+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateStar+StarCurse",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "<color=#FFD700>Проклятие — 1437</color>: интервал атаки Магнетара удваивается; проклятие обращается после 1437 атак (каждая очередь засчитывается за 5)\n<color=#7FFFD4>Обращённый эффект</color>: многофункциональные снаряды Магнетара получают +1437 к базовому урону"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateGloom",
+            "configType": "GameLevel.RogueShooting.UltimateGloom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateGloom"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateGloom"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateGloom+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateGloom+DoomBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.StarUpBuff",
+                    "arguments": [
+                        "UltimateGloom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateTallNut",
+            "configType": "GameLevel.RogueShooting.UltimateTallNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateTallNut"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateTallNut+HolographicBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateTallNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Призрачный обсидиан: Обсидиановый высокий орех и его копии получают намного больший размер хитбокса и иммунитет к раздавливанию боссами\nИнтервал восстановления здоровья 15 → 10 с"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateMelon",
+            "configType": "GameLevel.RogueShooting.UltimateMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateMelon"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateMelon"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMelon+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMelon+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.StarUpBuff",
+                    "arguments": [
+                        "UltimateMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "EmeraldUmbrella",
+            "configType": "GameLevel.RogueShooting.EmeraleBlover",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "EmeraldUmbrella"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperThreePeater",
+            "configType": "GameLevel.RogueShooting.SuperThreePeater",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SuperThreePeater+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperThreePeater+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateBlover",
+            "configType": "GameLevel.RogueShooting.UltimateBlover",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBlover+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateHypno",
+            "configType": "GameLevel.RogueShooting.UltimateHypno",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateHypno"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateHypno"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHypno+MindContolledBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHypno+HypnoEffect",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHypno+BombEffect",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CattailLour",
+            "configType": "GameLevel.RogueShooting.CattailLour",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "CattailLour"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "CattailLour"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.CattailLour+FlySupply",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.CattailLour+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateBigGatling",
+            "configType": "GameLevel.RogueShooting.UltimateBigGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateBigGatling"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigGatling+HealthUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigGatling+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigGatling+PierceBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ObsidianWallNut",
+            "configType": "GameLevel.RogueShooting.ObsidianWallNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "ObsidianWallNut"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "ObsidianWallNut"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ObsidianWallNut+ShootCountBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ObsidianWallNut+ShootBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateCactus",
+            "configType": "GameLevel.RogueShooting.UltimateCactus",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateCactus"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateCactus"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCactus+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateCabbage",
+            "configType": "GameLevel.RogueShooting.UltimateCabbage",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateCabbage"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateCabbage"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbage+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbage+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Точечный удар: метеоры Гелиос Капусты всегда падают туда, где стоит зомби под курсором; урон по одной цели ×2, по группе ×6"
+                }
+            ]
+        },
+        {
+            "plant": "LaserUmbrella",
+            "configType": "GameLevel.RogueShooting.LaserUmbrella",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "LaserUmbrella"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "LaserUmbrella"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.LaserUmbrella+ExplodeBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.LaserUmbrella+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Световой щит: Зонт-Маяк тратит энергию, чтобы отбрасывать зомби в области 3×3; число целей обычной атаки ×3"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateSpring",
+            "configType": "GameLevel.RogueShooting.UltimateSpring",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateSpring"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateSpring"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateSpring+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateSpring+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "IFVIronPuff",
+            "configType": "GameLevel.RogueShooting.IFVIronPuff",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "IFVIronPuff"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "IFVIronPuff"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.IFVIronPuff+PierceBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.IFVIronPuff+HeadShotBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Рикошет: выстрелы Отряда Бак-грибов больше не попадают в голову, зато отскакивают от краёв поля; число отскоков равно пробиванию +2"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateCorn",
+            "configType": "GameLevel.RogueShooting.UltimateCorn",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateCorn"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCorn+ExtraDamageBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCorn+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Гравитация: чёрная дыра притягивает зомби с здоровьем ниже 50%"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateMagnet",
+            "configType": "GameLevel.RogueShooting.UltimateMagnet",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateMagnet"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateMagnet"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMagnet+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateMagnet+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Повелитель магнитов: каждое притяжение забирает у зомби металл, даже если металла у него нет"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateBigSniper",
+            "configType": "GameLevel.RogueShooting.UltimateBigSniper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateBigSniper"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateBigSniper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigSniper+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigSniper+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Лазерная пушка: Рельсотрон Обезьянопокалипсиса стреляет непрерывным лазерным лучом"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateSpruce",
+            "configType": "GameLevel.RogueShooting.UltimateSpruce",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateSpruce"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateSpruce"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateSpruce+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateSpruce+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Броня и натиск: снаряды Ели Жизнекрада получают дополнительную силу атаки, равную 0.6% текущего щита, но не больше 300% базовой силы атаки"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateStarTorch",
+            "configType": "GameLevel.RogueShooting.UltimateStarTorch",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UltimateStarTorch+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateBigChomper",
+            "configType": "GameLevel.RogueShooting.UltimateBigChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateBigChomper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigChomper+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBigChomper+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Поглощение: после глотка Тираннофлора Люкс притягивает зомби с намного большего расстояния"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateWinterMelon",
+            "configType": "GameLevel.RogueShooting.UltimateWinterMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateWinterMelon"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateWinterMelon"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateWinterMelon+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateWinterMelon+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Вечная мерзлота: когда Мейлонстром 10 раз попадает прямым попаданием по одному зомби, он выпускает ледяную ударную волну, которая наносит большой урон зомби рядом"
+                }
+            ]
+        },
+        {
+            "plant": "NuclearSquash",
+            "configType": "GameLevel.RogueShooting.NuclearSquash",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "NuclearSquash"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "SquashPumpkin"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.NuclearSquash+DuringBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.NuclearSquash+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "UltimateCabbageCannon",
+            "configType": "GameLevel.RogueShooting.UltimateCabbageCannon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateCabbageCannon"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateCabbageCannon"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbageCannon+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbageCannon+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Залповый огонь: Вулканопушка ищет цели на 1 ряд выше и ниже, время полёта снарядов уменьшено вдвое. По каждой цели выпускается минимум 1 снаряд; если целей меньше максимального разброса, оставшиеся снаряды делятся между ними поровну"
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateCabbageCannon+CannonCurse",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "<color=#FFD700>Проклятие — Всем поровну</color>: за каждую цель урон снарядов Вулканопушки снижается на 1%, но не ниже 30% от исходного; проклятие обращается, когда суммарное снижение достигнет 50000%\n<color=#7FFFD4>Обращённый эффект</color>: за каждую цель урон снарядов Вулканопушки увеличивается на 1%"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateDoomScaredy",
+            "configType": "GameLevel.RogueShooting.UltimateDoomScared",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateDoomScaredy"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateDoomScared+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "[<nobr>Настоящий Гриб Судьбы</nobr>]: при попадании снаряды Гриба Судьбы вызывают взрыв Гриба Судьбы (без воронки)"
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateDoomScared+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "BambooDragon",
+            "configType": "GameLevel.RogueShooting.BambooDragon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "BambooDragon"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "BambooDragon"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BambooDragon+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BambooDragon+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Степной пожар: выдыхая пламя, Драконодышащий факел дополнительно применяет эффект Халапеньо на всё поле"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateBamboo",
+            "configType": "GameLevel.RogueShooting.UltimateBamboo",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateBamboo"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBamboo+DefenceBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBamboo+HealthBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateBamboo+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Большегруз: Душегубный бамбук следует за курсором, ускоряется вслед за ним и при встрече с зомби обязательно таранит его"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateLanternSplit",
+            "configType": "GameLevel.RogueShooting.UltimateLanternSplit",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateLanternSplit"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateLanternSplit"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateLanternSplit+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateLanternSplit+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Ядро аннигиляции: между двумя соседними лучами Небесной сети периодически происходят взрывы мини-чёрных дыр"
+                }
+            ]
+        },
+        {
+            "plant": "UltimateHelmetGatling",
+            "configType": "GameLevel.RogueShooting.UltimateHelmetGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "UltimateHelmetGatling"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "UltimateHelmetGatling"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHelmetGatling+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UltimateHelmetGatling+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Плотный заряд: суперспособность Картечного коммандо выпускает гигантский снаряд, который пробивает 9 целей и, исчезая, распадается на множество мелких снарядов"
+                }
+            ]
+        },
+        {
+            "plant": "SuperThreePeater_sp",
+            "configType": "GameLevel.RogueShooting.SuperThreePeater_sp",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "SuperThreePeater_sp"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "SuperThreePeater_sp"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperThreePeater_sp+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "PeaMine",
+            "configType": "GameLevel.RogueShooting.PeaMine",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "PeaMine",
+                        "ThreeMine"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperChomper",
+            "configType": "GameLevel.RogueShooting.SuperChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SuperChomper",
+                        "UltimateChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CherryChomper",
+            "configType": "GameLevel.RogueShooting.CherryChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CherryChomper",
+                        "DoomChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CherryGatling",
+            "configType": "GameLevel.RogueShooting.CherryGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CherryGatling",
+                        "UltimateGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperHypno",
+            "configType": "GameLevel.RogueShooting.SuperHypno",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SuperHypno",
+                        "UltimateHypno"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "TallNut",
+            "configType": "GameLevel.RogueShooting.TallNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "TallNut",
+                        "UltimateTallNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SnowPeaShooter",
+            "configType": "GameLevel.RogueShooting.SnowPeaShooter",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SnowPeaShooter",
+                        "MagicSnowPea2"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "IcePuff",
+            "configType": "GameLevel.RogueShooting.IcePuff",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "IcePuff",
+                        "SnowGatlingPuff"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "IceFumeShroom",
+            "configType": "GameLevel.RogueShooting.IceFumeShroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "IceFumeShroom",
+                        "UltimateFume"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ScaredyDoom",
+            "configType": "GameLevel.RogueShooting.ScaredyDoom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ScaredyDoom",
+                        "UltimateDoomScaredy"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "HypnoDoom",
+            "configType": "GameLevel.RogueShooting.HypnoDoom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "HypnoDoom",
+                        "UltimateHypnoDoom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ThreeSquash",
+            "configType": "GameLevel.RogueShooting.ThreeSquash",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "ThreeSquash",
+                        "SuperThreePeater"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CaltropNut",
+            "configType": "GameLevel.RogueShooting.CaltropNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CaltropNut",
+                        "ObsidianWallNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SpikeRock",
+            "configType": "GameLevel.RogueShooting.SpikeRock",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SpikeRock",
+                        "ObsidianSpike"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "GloomShroom",
+            "configType": "GameLevel.RogueShooting.GloomShroom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "GloomShroom",
+                        "UltimateGloom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "GloomShroom",
+                        "SuperGatlingGloom"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperStar",
+            "configType": "GameLevel.RogueShooting.SuperStar",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SuperStar",
+                        "UltimateStar"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SniperPea",
+            "configType": "GameLevel.RogueShooting.SniperPea",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SniperPea",
+                        "DoomSniper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SniperPea",
+                        "FireSniper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SniperPea",
+                        "UltimateBigSniper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "WinterMelon",
+            "configType": "GameLevel.RogueShooting.WinterMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "WinterMelon",
+                        "UltimateWinterMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperMelon",
+            "configType": "GameLevel.RogueShooting.SuperMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SuperMelon",
+                        "UltimateMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "MachineNut",
+            "configType": "GameLevel.RogueShooting.MachineNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "MachineNut",
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "GoldCabbage",
+            "configType": "GameLevel.RogueShooting.GoldCabbage",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "GoldCabbage",
+                        "UltimateCabbage"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SilverMelon",
+            "configType": "GameLevel.RogueShooting.SilverMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SilverMelon",
+                        "GoldMelon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "GoldMelon",
+            "configType": "GameLevel.RogueShooting.GoldMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "GoldMelon"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "GoldMelon"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.GoldMelon+UniqueUpgrage",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.GoldMelon+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Каждому по арбузу: суперспособность Золотого арбуза дополнительно бросает арбуз в каждого зомби на поле, а число осколков суперспособности ×2"
+                }
+            ]
+        },
+        {
+            "plant": "HypnoNut",
+            "configType": "GameLevel.RogueShooting.HypnoNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "HypnoNut",
+                        "HypnoEmperor"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "FireMelon",
+            "configType": "GameLevel.RogueShooting.FireMelon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "FireMelon",
+                        "UltimateSpring"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperMachineNut",
+            "configType": "GameLevel.RogueShooting.SuperMachineNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "SuperMachineNut"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperMachineNut+UniqueBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperMachineNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Цепной взрыв: после взрыва большой Гига Меха-орех распадается на множество маленьких взрывных снарядов"
+                }
+            ]
+        },
+        {
+            "plant": "IronPuff",
+            "configType": "GameLevel.RogueShooting.IronPuff",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "IronPuff",
+                        "IFVIronPuff"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "BigGatling",
+            "configType": "GameLevel.RogueShooting.BigGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "BigGatling",
+                        "UltimateBigGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CherryMagnet",
+            "configType": "GameLevel.RogueShooting.CherryMagnet",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CherryMagnet",
+                        "UltimateMagnet"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "FireSniper",
+            "configType": "GameLevel.RogueShooting.FireSniper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "FireSniper"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "FireSniper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FireSniper+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.FireSniper+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "GarlicFume",
+            "configType": "GameLevel.RogueShooting.GarlicFume",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "GarlicFume",
+                        "UltimatePoisonFume"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "BigChomper",
+            "configType": "GameLevel.RogueShooting.BigChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "BigChomper",
+                        "UltimateBigChomper"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "LanternUmbrella",
+            "configType": "GameLevel.RogueShooting.LanternUmbrella",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "LanternUmbrella",
+                        "LaserUmbrella"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "DoomCactus",
+            "configType": "GameLevel.RogueShooting.DoomCactus",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "DoomCactus",
+                        "UltimateCactus"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "DoomChomper",
+            "configType": "GameLevel.RogueShooting.DoomChomper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "DoomChomper"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "DoomChomper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.DoomChomper+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.DoomChomper+ChompBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "PortalCorn",
+            "configType": "GameLevel.RogueShooting.PortalCorn",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "PortalCorn",
+                        "UltimateCorn"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperSpruce",
+            "configType": "GameLevel.RogueShooting.SuperSpruce",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "SuperSpruce",
+                        "UltimateSpruce"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "DoomNut",
+            "configType": "GameLevel.RogueShooting.DoomNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "DoomNut",
+                        "BigDoomNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "ThreeMine",
+            "configType": "GameLevel.RogueShooting.ThreeMine",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "ThreeMine"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "ThreeMine"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ThreeMine+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.ThreeMine+ExplodeBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "LotusBamboo",
+            "configType": "GameLevel.RogueShooting.LotusBamboo",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "LotusBamboo",
+                        "UltimateBamboo"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "MelonNut",
+            "configType": "GameLevel.RogueShooting.MelonNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "MelonNut"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MelonNut+HealthBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MelonNut+SaveDamageBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MelonNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Кто расколол мой арбуз: арбуз Арбузоореха в верхней точке полёта мгновенно лопается и разлетается несколькими маленькими арбузами по всем зомби на поле"
+                }
+            ]
+        },
+        {
+            "plant": "CabbageNut",
+            "configType": "GameLevel.RogueShooting.CabbageNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CabbageNut",
+                        "MelonNut"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "DoomSniper",
+            "configType": "GameLevel.RogueShooting.DoomSniper",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "DoomSniper"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "DoomSniper"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.DoomSniper+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.DoomSniper+HeartUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "MagnetNut",
+            "configType": "GameLevel.RogueShooting.MagnetNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.MagnetNut+BaseUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "MagnetNut"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "MagnetNut"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagnetNut+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagnetNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Аура убийства: снаряды Магнитоореха пробивают бесконечно, но живут всего 10 с"
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagnetNut+BulletCurse",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "<color=#FFD700>Проклятие — Закалка</color>: Магнитоорех больше не стреляет; проклятие обращается после того, как он притянет в сумме 5000 снарядов\n<color=#7FFFD4>Обращённый эффект</color>: при каждой атаке Магнитоорех дополнительно выпускает снаряд того типа, которого он притянул больше всего"
+                }
+            ]
+        },
+        {
+            "plant": "HelmetGatling",
+            "configType": "GameLevel.RogueShooting.HelmetGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "HelmetGatling",
+                        "UltimateHelmetGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "JalaGatling",
+            "configType": "GameLevel.RogueShooting.JalaGatling",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "JalaGatling",
+                        "UltimateJalaGatling"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CabbageCannon",
+            "configType": "GameLevel.RogueShooting.CabbageCannon",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CabbageCannon",
+                        "UltimateCabbageCannon"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "CherrySquash",
+            "configType": "GameLevel.RogueShooting.CherrySquash",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "CherrySquash",
+                        "NuclearSquash"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "LanternSplit",
+            "configType": "GameLevel.RogueShooting.LanternSplit",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.UpgradeBuff",
+                    "arguments": [
+                        "LanternSplit",
+                        "UltimateLanternSplit"
+                    ],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        },
+        {
+            "plant": "SuperGatlingGloom",
+            "configType": "GameLevel.RogueShooting.SuperGatlingGloom",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "SuperGatlingGloom"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "SuperGatlingGloom"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperGatlingGloom+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SuperGatlingGloom+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Вспышка ярости: Меланхоличный коммандо при каждой атаке обязательно применяет суперспособность, но число её снарядов уменьшено вдвое"
+                }
+            ]
+        },
+        {
+            "plant": "MagicSnowPea2",
+            "configType": "GameLevel.RogueShooting.MagicSnowPea2",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.DamageBuff",
+                    "arguments": [
+                        "MagicSnowPea2"
+                    ],
+                    "maxCount": 1000,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.SpeedBuff",
+                    "arguments": [
+                        "MagicSnowPea2"
+                    ],
+                    "maxCount": 50,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagicSnowPea2+UniqueUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagicSnowPea2+SuperUpgrade",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.MagicSnowPea2+SuperUpgrade2",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": "Скачок — Давай сюда: шанс наложить «Расшифровку» обычной атакой удваивается. Когда враг вступает в бой, Криомант-горох накладывает на него 3 слоя «Расшифровки». В начале каждой волны зомби с наибольшим здоровьем на поле получает 100 слоёв «Расшифровки». Каждый слой увеличивает урон этого удара на 100%; после смерти зомби оставшиеся слои переходят на других зомби"
+                }
+            ]
+        },
+        {
+            "plant": "BigDoomNut",
+            "configType": "GameLevel.RogueShooting.BigDoomNut",
+            "buffs": [
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+InfoBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SpawnStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+MindStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+RealityStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+PowerStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+TimeStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SoulStone",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                },
+                {
+                    "type": "GameLevel.RogueShooting.BigDoomNut+SuperBuff",
+                    "arguments": [],
+                    "maxCount": 0,
+                    "descriptionOverride": ""
+                }
+            ]
+        }
+    ],
+    "portraits": [
+        {
+            "plant": "Peashooter",
+            "resourcePath": "Plants/PeaShooter/Peashooterpreview"
+        },
+        {
+            "plant": "WallNut",
+            "resourcePath": "Plants/WallNut/WallNutpreview"
+        },
+        {
+            "plant": "PotatoMine",
+            "resourcePath": "Plants/PotatoMine/PotatoMinepreview"
+        },
+        {
+            "plant": "Chomper",
+            "resourcePath": "Plants/Chomper/Chomperpreview"
+        },
+        {
+            "plant": "SmallPuff",
+            "resourcePath": "Plants/SmallPuff/SmallPuffpreview"
+        },
+        {
+            "plant": "FumeShroom",
+            "resourcePath": "Plants/FumeShroom/FumeShroompreview"
+        },
+        {
+            "plant": "HypnoShroom",
+            "resourcePath": "Plants/HypnoShroom/HypnoShroompreview"
+        },
+        {
+            "plant": "ScaredyShroom",
+            "resourcePath": "Plants/ScaredyShroom/ScaredyShroompreview"
+        },
+        {
+            "plant": "Squash",
+            "resourcePath": "Plants/Squash/Squashpreview"
+        },
+        {
+            "plant": "ThreePeater",
+            "resourcePath": "Plants/ThreePeater/ThreePeaterpreview"
+        },
+        {
+            "plant": "Jalapeno",
+            "resourcePath": "Plants/Jalapeno/Jalapenopreview"
+        },
+        {
+            "plant": "Caltrop",
+            "resourcePath": "Plants/Caltrop/Caltroppreview"
+        },
+        {
+            "plant": "Cactus",
+            "resourcePath": "Plants/Cactus/Cactuspreview"
+        },
+        {
+            "plant": "StarFruit",
+            "resourcePath": "Plants/Starfruit/Starfruitpreview"
+        },
+        {
+            "plant": "Magnetshroom",
+            "resourcePath": "Plants/Magnetshroom/Magnetshroompreview"
+        },
+        {
+            "plant": "Cabbagepult",
+            "resourcePath": "Plants/Cabbagepult/Cabbagepultpreview"
+        },
+        {
+            "plant": "Cornpult",
+            "resourcePath": "Plants/Cornpult/Cornpultpreview"
+        },
+        {
+            "plant": "Umbrellaleaf",
+            "resourcePath": "Plants/Umbrellaleaf/Umbrellaleafpreview"
+        },
+        {
+            "plant": "Melonpult",
+            "resourcePath": "Plants/Melonpult/Melonpultpreview"
+        },
+        {
+            "plant": "SpruceShooter",
+            "resourcePath": "Plants/SpruceShooter/SpruceShooterpreview"
+        },
+        {
+            "plant": "Bamboo",
+            "resourcePath": "Plants/Bamboo/Bamboopreview"
+        },
+        {
+            "plant": "Firecracker",
+            "resourcePath": "Plants/CherryBomb/CherryJalapeno/CherryJalapeno1preview"
+        },
+        {
+            "plant": "LuckyBlover",
+            "resourcePath": "Plants/Blover/LuckyBlover/LuckyBloverpreview"
+        },
+        {
+            "plant": "Squalour",
+            "resourcePath": "Plants/Squash/Squalour/Squalourpreview"
+        },
+        {
+            "plant": "SwordStar",
+            "resourcePath": "Plants/Starfruit/SwordStar/SwordStarpreview"
+        },
+        {
+            "plant": "EndoFlame",
+            "resourcePath": "Plants/UniquePlants/Endoflame/EndoFlamepreview"
+        },
+        {
+            "plant": "AbyssSwordStar",
+            "resourcePath": "Plants/Starfruit/SwordStar/AbyssSwordStar/AbyssSwordStarpreview"
+        },
+        {
+            "plant": "UltimateMinigun",
+            "resourcePath": "Plants/UltimateGatling/UltimateMinigun/UltimateMinigunpreview"
+        },
+        {
+            "plant": "UltimateHypnoDoom",
+            "resourcePath": "Plants/_Mixer/HypnoDoom/UltimateHypnoDoom/UltimateHypnoDoompreview"
+        },
+        {
+            "plant": "UltimatePoisonFume",
+            "resourcePath": "Plants/_Mixer/IceDoomFume/UltimatePoisonFume/UltimatePoisonFumepreview"
+        },
+        {
+            "plant": "UltimateSniperGatling",
+            "resourcePath": "Plants/_Mixer/SuperChomper/UltimateSniperGatling/UltimateSniperGatlingpreview"
+        },
+        {
+            "plant": "UltimateJalaGatling",
+            "resourcePath": "Plants/PeaShooter/JalaPeashooter/UltimateJalaGatling/UltimateJalaGatlingpreview"
+        },
+        {
+            "plant": "BlackHoleTorch",
+            "resourcePath": "Plants/_Mixer/ThreeTorch/GoldThreeTorch/BlackHoleTorch/BlackHoleTorchpreview"
+        },
+        {
+            "plant": "FearlessCattail",
+            "resourcePath": "Plants/CattailPlant/FearlessCattail/FearlessCattailPreview"
+        },
+        {
+            "plant": "HypnoEmperor",
+            "resourcePath": "Plants/Travel/HyponoT/HypnoEmperorpreview"
+        },
+        {
+            "plant": "UltimateGatling",
+            "resourcePath": "Plants/UltimateGatling/UltimateGatlingpreview"
+        },
+        {
+            "plant": "UltimateChomper",
+            "resourcePath": "Plants/_Mixer/SuperChomper/UltimateChomperpreview"
+        },
+        {
+            "plant": "UltimateFume",
+            "resourcePath": "Plants/_Mixer/IceDoomFume/FinalFumepreview"
+        },
+        {
+            "plant": "ObsidianSpike",
+            "resourcePath": "Plants/Travel/ObsidianSpike/ObsidianSpikepreview"
+        },
+        {
+            "plant": "SnowGatlingPuff",
+            "resourcePath": "Plants/_Mixer/DoublePuff/SnowGatlingPuff/SnowGatlingPuffpreview"
+        },
+        {
+            "plant": "UltimateStar",
+            "resourcePath": "Plants/Travel/UltimateStar/UltimateStarpreview"
+        },
+        {
+            "plant": "UltimateGloom",
+            "resourcePath": "Plants/Travel/UltimateGloom/UltimateGloompreview"
+        },
+        {
+            "plant": "UltimateTallNut",
+            "resourcePath": "Plants/TallNut/UltimateTallNut/UltimateTallNutpreview"
+        },
+        {
+            "plant": "UltimateMelon",
+            "resourcePath": "Plants/Melonpult/UltimateMelon/UltimateMelonpreview"
+        },
+        {
+            "plant": "EmeraldUmbrella",
+            "resourcePath": "Plants/Umbrellaleaf/EmeraldUmbrella/EmeraldUmbrellapreview"
+        },
+        {
+            "plant": "SuperThreePeater",
+            "resourcePath": "Plants/ThreePeater/SuperThreePeater/SuperThreePeaterpreview"
+        },
+        {
+            "plant": "UltimateBlover",
+            "resourcePath": "Plants/Blover/UltimateBlover/UltimateBloverpreview"
+        },
+        {
+            "plant": "UltimateHypno",
+            "resourcePath": "Plants/_Mixer/SuperHypno/UltimateHypno/UltimateHypnopreview"
+        },
+        {
+            "plant": "CattailLour",
+            "resourcePath": "Plants/CattailPlant/CattailLour/CattailLourpreview"
+        },
+        {
+            "plant": "UltimateBigGatling",
+            "resourcePath": "Plants/GatlingPea/UltimateBigGatling/UltimateBigGatlingpreview"
+        },
+        {
+            "plant": "ObsidianWallNut",
+            "resourcePath": "Plants/WallNut/ObsidianWallNut/ObsidianWallNutpreview"
+        },
+        {
+            "plant": "UltimateCactus",
+            "resourcePath": "Plants/Cactus/UltimateCactus/UltimateCactuspreview"
+        },
+        {
+            "plant": "UltimateCabbage",
+            "resourcePath": "Plants/Cabbagepult/SolarCabbage/SolarCabbagepreview"
+        },
+        {
+            "plant": "LaserUmbrella",
+            "resourcePath": "Plants/Umbrellaleaf/LaserUmbrella/LaserUmbrellapreview"
+        },
+        {
+            "plant": "UltimateSpring",
+            "resourcePath": "Plants/FumeShroom/UltimateSpring/UltimateSpringpreview"
+        },
+        {
+            "plant": "IFVIronPuff",
+            "resourcePath": "Plants/IFVIronPuff/IFVIronPuffpreview"
+        },
+        {
+            "plant": "UltimateCorn",
+            "resourcePath": "Plants/Cornpult/UltimateCorn/UltimateCornpreview"
+        },
+        {
+            "plant": "UltimateMagnet",
+            "resourcePath": "Plants/Magnetshroom/UltimateMagnet/UltimateMagnetpreview"
+        },
+        {
+            "plant": "UltimateBigSniper",
+            "resourcePath": "Plants/GatlingPea/UltimateBigGatling/UltimateBigSniper/UltimateBigSniperpreview"
+        },
+        {
+            "plant": "UltimateSpruce",
+            "resourcePath": "Plants/SpruceShooter/UltimateSpruce/UltimateSprucepreview"
+        },
+        {
+            "plant": "UltimateStarTorch",
+            "resourcePath": "Plants/Starfruit/UltimateStarTorch/UltimateStarTorchpreview"
+        },
+        {
+            "plant": "UltimateBigChomper",
+            "resourcePath": "Plants/Chomper/BigChomper/UltimateBigChomperpreview"
+        },
+        {
+            "plant": "UltimateWinterMelon",
+            "resourcePath": "Plants/Melonpult/UltimateWinterMelon/UlimateWinterMelonpreview"
+        },
+        {
+            "plant": "NuclearSquash",
+            "resourcePath": "Plants/Squash/NuclearSquash/NuclearSquashpreview"
+        },
+        {
+            "plant": "UltimateCabbageCannon",
+            "resourcePath": "Plants/CobCannon/CabbageCannon/UltimateCabbageCannon/UltimateCabbageCannonpreview"
+        },
+        {
+            "plant": "UltimateJalaNut",
+            "resourcePath": "Plants/Travel/SuperSunNut/UltimateJalaNut/UltimateSunNutpreview"
+        },
+        {
+            "plant": "UltimateDoomScaredy",
+            "resourcePath": "Plants/ScaredyShroom/SuperDoomScaredy/UltimateDoomScared/UltimateDoomScaredpreview"
+        },
+        {
+            "plant": "BambooDragon",
+            "resourcePath": "Plants/CherryBomb/CherryJalapeno/BambooDragon/BambooDragonpreview"
+        },
+        {
+            "plant": "UltimateBamboo",
+            "resourcePath": "Plants/Bamboo/UltimateBamboo/UltimateBamboopreview"
+        },
+        {
+            "plant": "UltimateLanternSplit",
+            "resourcePath": "Plants/PeaShooter/LanternPea/UltimateLanternSplit/UltimateLanternSplitpreview"
+        },
+        {
+            "plant": "UltimateHelmetGatling",
+            "resourcePath": "Plants/GatlingPea/SuperGatling/UltimateHelmetGatling/UltimateHelmetGatlingpreview"
+        },
+        {
+            "plant": "SuperThreePeater_sp",
+            "resourcePath": "Plants/ThreePeater/SuperThreePeater/SuperThreePeater_sp/SuperThreePeater_sppreview"
+        },
+        {
+            "plant": "PeaMine",
+            "resourcePath": "Plants/_Mixer/PeaMine/PeaMinepreview"
+        },
+        {
+            "plant": "SuperChomper",
+            "resourcePath": "Plants/_Mixer/SuperChomper/SuperChomperpreview"
+        },
+        {
+            "plant": "CherryChomper",
+            "resourcePath": "Plants/_Mixer/CherryChomper/CherryChomperpreview"
+        },
+        {
+            "plant": "CherryGatling",
+            "resourcePath": "Plants/_Mixer/CherryGatlingPea/CherryGatlingpreview"
+        },
+        {
+            "plant": "SuperHypno",
+            "resourcePath": "Plants/_Mixer/SuperHypno/SuperHypnopreview"
+        },
+        {
+            "plant": "TallNut",
+            "resourcePath": "Plants/TallNut/TallNutpreview"
+        },
+        {
+            "plant": "SnowPeaShooter",
+            "resourcePath": "Plants/ShowPeaShooter/SnowPeaShooterpreview"
+        },
+        {
+            "plant": "IcePuff",
+            "resourcePath": "Plants/_Mixer/IcePuff/IcePuffpreview"
+        },
+        {
+            "plant": "IceFumeShroom",
+            "resourcePath": "Plants/_Mixer/IceFumeShroom/IceFumeShroompreview"
+        },
+        {
+            "plant": "ScaredyDoom",
+            "resourcePath": "Plants/_Mixer/ScaredyDoom/ScaredyDoompreview"
+        },
+        {
+            "plant": "HypnoDoom",
+            "resourcePath": "Plants/_Mixer/HypnoDoom/HypnoDoompreview"
+        },
+        {
+            "plant": "ThreeSquash",
+            "resourcePath": "Plants/_Mixer/ThreeSquash/ThreeSquashpreview"
+        },
+        {
+            "plant": "CaltropNut",
+            "resourcePath": "Plants/WallNut/CaltropNut/CaltropNutpreview"
+        },
+        {
+            "plant": "SpikeRock",
+            "resourcePath": "Plants/Caltrop/SpikeRock/Spikerockpreview"
+        },
+        {
+            "plant": "GloomShroom",
+            "resourcePath": "Plants/GloomShroom/GloomShroompreview"
+        },
+        {
+            "plant": "SuperStar",
+            "resourcePath": "Plants/Starfruit/SuperStar/SuperStarpreview"
+        },
+        {
+            "plant": "SniperPea",
+            "resourcePath": "Plants/Travel/SniperPea/SniperPeapreview"
+        },
+        {
+            "plant": "WinterMelon",
+            "resourcePath": "Plants/Melonpult/WinterMelon/WinterMelonpreview"
+        },
+        {
+            "plant": "SuperMelon",
+            "resourcePath": "Plants/Melonpult/SuperMelon/SuperMelonpreview"
+        },
+        {
+            "plant": "MachineNut",
+            "resourcePath": "Plants/WallNut/MachineNut/MachineNutpreview"
+        },
+        {
+            "plant": "GoldCabbage",
+            "resourcePath": "Plants/Cabbagepult/MoneyCabbage/GoldCabbagepreview"
+        },
+        {
+            "plant": "SilverMelon",
+            "resourcePath": "Plants/Melonpult/MoneyMelon/SilverMelonpreview"
+        },
+        {
+            "plant": "GoldMelon",
+            "resourcePath": "Plants/Melonpult/MoneyMelon/GoldMelonpreview"
+        },
+        {
+            "plant": "HypnoNut",
+            "resourcePath": "Plants/WallNut/HypnoNut/HypnoNutpreview"
+        },
+        {
+            "plant": "FireMelon",
+            "resourcePath": "Plants/Melonpult/FireMelon/FireMelonpreview"
+        },
+        {
+            "plant": "SuperMachineNut",
+            "resourcePath": "Plants/WallNut/MachineNut/SuperMachineNutpreview"
+        },
+        {
+            "plant": "IronPuff",
+            "resourcePath": "Plants/SmallPuff/IronPuff/IronPuffpreview"
+        },
+        {
+            "plant": "BigGatling",
+            "resourcePath": "Plants/GatlingPea/BigGatlingPea/BigGatlingPeapreview"
+        },
+        {
+            "plant": "CherryMagnet",
+            "resourcePath": "Plants/Magnetshroom/CherryMagnet/CherryMagnetpreview"
+        },
+        {
+            "plant": "FireSniper",
+            "resourcePath": "Plants/Travel/SniperPea/FireSniper/FireSniperpreview"
+        },
+        {
+            "plant": "GarlicFume",
+            "resourcePath": "Plants/FumeShroom/GarlicFume/Garlicfumepreview"
+        },
+        {
+            "plant": "BigChomper",
+            "resourcePath": "Plants/Chomper/BigChomper/BigChomperpreview"
+        },
+        {
+            "plant": "LanternUmbrella",
+            "resourcePath": "Plants/Umbrellaleaf/LanternUmbrella/LanternUmbrellaleafpreview"
+        },
+        {
+            "plant": "DoomCactus",
+            "resourcePath": "Plants/Cactus/DoomCactus/DoomCactuspreview"
+        },
+        {
+            "plant": "DoomChomper",
+            "resourcePath": "Plants/Chomper/DoomChomper/DoomChomperpreview"
+        },
+        {
+            "plant": "SquashPumpkin",
+            "resourcePath": "Plants/Pumpkin/SquashPumpkin/SquashPumpkinpreview"
+        },
+        {
+            "plant": "PortalCorn",
+            "resourcePath": "Plants/Cornpult/PortalCorn/PortalCornpreview"
+        },
+        {
+            "plant": "SuperSpruce",
+            "resourcePath": "Plants/SpruceShooter/SuperSpruce/SuperSprucepreview"
+        },
+        {
+            "plant": "DoomNut",
+            "resourcePath": "Plants/WallNut/DoomNut/DoomNutpreview"
+        },
+        {
+            "plant": "ThreeMine",
+            "resourcePath": "Plants/PotatoMine/ThreeMine/ThreeMinepreview"
+        },
+        {
+            "plant": "LotusBamboo",
+            "resourcePath": "Plants/Bamboo/LotusBamboo/LotusBamboopreview"
+        },
+        {
+            "plant": "MelonNut",
+            "resourcePath": "Plants/WallNut/MelonNut/MelonNutpreview"
+        },
+        {
+            "plant": "CabbageNut",
+            "resourcePath": "Plants/WallNut/CabbageNut/CabbageNutpreview"
+        },
+        {
+            "plant": "DoomSniper",
+            "resourcePath": "Plants/Travel/SniperPea/DoomSniper/DoomSniperpreview"
+        },
+        {
+            "plant": "MagnetNut",
+            "resourcePath": "Plants/WallNut/MagnetNut/MagnetNutpreview"
+        },
+        {
+            "plant": "HelmetGatling",
+            "resourcePath": "Plants/GatlingPea/HelmetGatling/HelmetGatlingpreview"
+        },
+        {
+            "plant": "JalaGatling",
+            "resourcePath": "Plants/PeaShooter/JalaPeashooter/Gatling/GatlingPeapreview"
+        },
+        {
+            "plant": "CabbageCannon",
+            "resourcePath": "Plants/CobCannon/CabbageCannon/CabbageCannonpreview"
+        },
+        {
+            "plant": "CherrySquash",
+            "resourcePath": "Plants/Squash/CherrySquash/CherrySquashpreview"
+        },
+        {
+            "plant": "LanternSplit",
+            "resourcePath": "Plants/PeaShooter/LanternPea/LanternSplit/LanternSplitpreview"
+        },
+        {
+            "plant": "SuperGatlingGloom",
+            "resourcePath": "Plants/GloomShroom/SuperGatlingGloom/SuperGatlingGloompreview"
+        },
+        {
+            "plant": "MagicSnowPea2",
+            "resourcePath": "Plants/ShowPeaShooter/MagicSnow/MagicSnowpreview"
+        },
+        {
+            "plant": "EndPumpiner",
+            "resourcePath": "Plants/Pumpkin/Pumpiner/EnderPumpiner/EndPumpinerpreview"
+        },
+        {
+            "plant": "BigDoomNut",
+            "resourcePath": "Plants/Travel/BigDoomNut/BigDoomNutpreview"
+        }
+    ],
+    "entries": [
+        {
+            "id": "Other:幸运:0",
+            "category": "Other",
+            "title": "Удача",
+            "description": "Удача +25. Удача повышает шанс выпадения хороших модификаторов\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока удача не достигла предела.\nМожет выпасть, пока не получен модификатор «Торг — Ва-банк».",
+            "quality": "Default",
+            "relatedPlant": "LuckyBlover",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:伤害增幅:0",
+            "category": "Other",
+            "title": "Усиление урона",
+            "description": "Все растения получают 10% усиления урона\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.",
+            "quality": "Default",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:合理投资:0",
+            "category": "Other",
+            "title": "Разумное вложение",
+            "description": "Даёт 1 возможность обновить модификаторы\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока не получен модификатор «Торг — Ва-банк».",
+            "quality": "Default",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:保护:0",
+            "category": "Other",
+            "title": "Защита",
+            "description": "Все растения получают 5000 щита, эффект сохраняется после возрождения\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.\nДействует, если тип зомби не Зомби-горохострел.",
+            "quality": "Default",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:保护:0:variant:0",
+            "category": "Other",
+            "title": "Защита",
+            "description": "Все растения получают 50000 щита, эффект сохраняется после возрождения\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.\nДействует, если тип зомби Зомби-горохострел.",
+            "quality": "Default",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:复活:0",
+            "category": "Other",
+            "title": "Возрождение",
+            "description": "Время возрождения снижено на 99%",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, если получен «Суперскачок — Всё выше и выше».",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:复活:1",
+            "category": "Other",
+            "title": "Возрождение",
+            "description": "Время возрождения снижено на 10%\nЗначения для обычного качества, реальный эффект зависит от качества и текущей сборки.",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока не получен «Суперскачок — Всё выше и выше».",
+            "quality": "Default",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:碾压保护:0",
+            "category": "Other",
+            "title": "Защита от давки",
+            "description": "Все растения получают устойчивость к давке, эффект сохраняется после возрождения, и сразу получают 3000 щита",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока у вас нет защиты от давки.",
+            "quality": "silver",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:爆炸保护:0",
+            "category": "Other",
+            "title": "Защита от взрывов",
+            "description": "Урон от взрывов зомби-клоунов снижается до 1000, и вы сразу получаете 3000 щита",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока не получена «Защита от взрывов».",
+            "quality": "silver",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:护盾保护:0",
+            "category": "Other",
+            "title": "Защита щитом",
+            "description": "Растения со щитом каждую секунду восстанавливают здоровье в размере 0.1% от щита и сразу получают 6000 щита",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока не получена «Защита щитом».",
+            "quality": "silver",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Other:三叉戟保护:0",
+            "category": "Other",
+            "title": "Защита от трезубца",
+            "description": "Урон трезубца снижается до 50",
+            "condition": "Шанс выпадения зависит от удачи.\nМожет выпасть, пока не получена «Защита от вилки».",
+            "quality": "silver",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "SuperUpgrade:超质变：腐化:0",
+            "category": "SuperUpgrade",
+            "title": "Суперскачок — Порча",
+            "description": "Даёт модификатор: Порча",
+            "condition": "При каждой проверке есть 0.01% шанс перейти к выбору суперскачка.",
+            "quality": "iridescent",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "SuperUpgrade:超质变：步步高升:0",
+            "category": "SuperUpgrade",
+            "title": "Суперскачок — Всё выше и выше",
+            "description": "Все модификаторы всегда высшего качества, а бонус алмазных модификаторов x5\nВнимание: если некоторые растения атакуют слишком быстро, анимация теряется, и они не могут атаковать или атакуют медленнее",
+            "condition": "При каждой проверке есть 0.01% шанс перейти к выбору суперскачка.",
+            "quality": "iridescent",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "SuperUpgrade:超质变：力量会给予希望:0",
+            "category": "SuperUpgrade",
+            "title": "Суперскачок — Сила даёт надежду",
+            "description": "Даёт модификатор: Сила даёт надежду\nДаёт растение: [[plant:UltimateJalaNut]]\nДаёт растение: [[plant:UltimateExplodeCannon]]\n[[plant:UltimateExplodeCannon]] получает +600% к силе атаки",
+            "condition": "При каждой проверке есть 0.01% шанс перейти к выбору суперскачка.",
+            "quality": "iridescent",
+            "relatedPlant": "UltimateJalaNut",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "SuperUpgrade:超质变：神秘大炮:0",
+            "category": "SuperUpgrade",
+            "title": "Суперскачок — Таинственная пушка",
+            "description": "Даёт Таинственную пушку",
+            "condition": "При каждой проверке есть 0.01% шанс перейти к выбору суперскачка.",
+            "quality": "iridescent",
+            "relatedPlant": "WallNut",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:invitation:专家邀请",
+            "category": "Expert",
+            "title": "Приглашение эксперта",
+            "description": "Выберите одно растение-эксперта из нескольких вариантов",
+            "condition": "Может выпасть, пока остаются неполученные растения-эксперты; шанс зависит от удачи.",
+            "quality": "diamond",
+            "relatedPlant": "EndPumpiner",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:UltimateMinigun",
+            "category": "Expert",
+            "title": "[[plant:UltimateMinigun]]",
+            "description": "Даёт новое растение: [[plant:UltimateMinigun]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "iridescent",
+            "relatedPlant": "UltimateMinigun",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:UltimateBlover",
+            "category": "Expert",
+            "title": "[[plant:UltimateBlover]]",
+            "description": "Даёт новое растение: [[plant:UltimateBlover]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "diamond",
+            "relatedPlant": "UltimateBlover",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:EmeraldUmbrella",
+            "category": "Expert",
+            "title": "[[plant:EmeraldUmbrella]]",
+            "description": "Даёт новое растение: [[plant:EmeraldUmbrella]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "diamond",
+            "relatedPlant": "EmeraldUmbrella",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:UltimateStarTorch",
+            "category": "Expert",
+            "title": "[[plant:UltimateStarTorch]]",
+            "description": "Даёт новое растение: [[plant:UltimateStarTorch]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "diamond",
+            "relatedPlant": "UltimateStarTorch",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:UltimateSniperGatling",
+            "category": "Expert",
+            "title": "[[plant:UltimateSniperGatling]]",
+            "description": "Даёт новое растение: [[plant:UltimateSniperGatling]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "iridescent",
+            "relatedPlant": "UltimateSniperGatling",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:SuperThreePeater_sp",
+            "category": "Expert",
+            "title": "[[plant:SuperThreePeater_sp]]",
+            "description": "Даёт новое растение: [[plant:SuperThreePeater_sp]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "diamond",
+            "relatedPlant": "SuperThreePeater_sp",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Expert:plant:BlackHoleTorch",
+            "category": "Expert",
+            "title": "[[plant:BlackHoleTorch]]",
+            "description": "Даёт новое растение: [[plant:BlackHoleTorch]]\nМожно просмотреть все его эксклюзивные модификаторы.",
+            "condition": "Можно выбрать, пока вы не получили это растение-эксперта.",
+            "quality": "iridescent",
+            "relatedPlant": "BlackHoleTorch",
+            "showPlantBuffs": true,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Tactics:invitation:通用战术",
+            "category": "Tactics",
+            "title": "Общая тактика",
+            "description": "Выберите один тактический модификатор из нескольких вариантов",
+            "condition": "Может выпасть при выборе общей тактики, шанс зависит от удачи; можно выбрать любую тактику, у которой ещё есть неполученные уровни.",
+            "quality": "diamond",
+            "relatedPlant": "EndoFlame",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Tactics:Shooting_木桩1",
+            "category": "Tactics",
+            "title": "Групповая атака — Манекен",
+            "description": "Создаёт на поле Тренировочного манекена: он поровну распределяет 60% полученного урона между всеми зомби на поле. Манекена можно двигать Зомби-перчаткой\nМанекен мгновенно убивает задевших его загипнотизированных зомби",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "木桩",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_木桩2",
+            "category": "Tactics",
+            "title": "Групповая атака — Манекен",
+            "description": "Доля урона, которую распределяет манекен, повышается до 100%",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "木桩",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_木桩3",
+            "category": "Tactics",
+            "title": "Групповая атака — Манекен",
+            "description": "Создаёт на поле ещё одного Тренировочного манекена",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "木桩",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_木桩Max",
+            "category": "Tactics",
+            "title": "Манекен — Нащупать слабое место",
+            "description": "Когда манекен получает урон, он дополнительно наносит 100% урона зомби с наибольшим здоровьем на поле",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "木桩",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_烈阳1",
+            "category": "Tactics",
+            "title": "Групповая атака — Палящее солнце",
+            "description": "Создаёт на поле солнечный реактор, который периодически наносит урон всем зомби на поле",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "烈阳",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_烈阳2",
+            "category": "Tactics",
+            "title": "Групповая атака — Палящее солнце",
+            "description": "Интервал атаки солнечного реактора снижен на 50%",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "烈阳",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_烈阳3",
+            "category": "Tactics",
+            "title": "Групповая атака — Палящее солнце",
+            "description": "Урон солнечного реактора увеличен на 100%",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "烈阳",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_烈阳Max",
+            "category": "Tactics",
+            "title": "Палящее солнце — Разрывая небеса",
+            "description": "При атаке солнечного реактора дополнительно падает метеор бога солнца",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "烈阳",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_战锤1",
+            "category": "Tactics",
+            "title": "Бессмертие — Боевой молот",
+            "description": "Урон молота снижен, но перезарядка сокращена до 3 с",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "战锤",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_战锤2",
+            "category": "Tactics",
+            "title": "Бессмертие — Боевой молот",
+            "description": "Зона атаки молота значительно увеличена",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "战锤",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_战锤3",
+            "category": "Tactics",
+            "title": "Бессмертие — Боевой молот",
+            "description": "Перезарядка молота снижена ещё сильнее",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "战锤",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_战锤Max",
+            "category": "Tactics",
+            "title": "Боевой молот — Тысячекратная ковка",
+            "description": "После попадания молота по зомби на этом месте появляется большой молот, который постоянно наносит зомби урон и исчезает через некоторое время",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "战锤",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_裂空1",
+            "category": "Tactics",
+            "title": "Поддержка — Дирижабль",
+            "description": "Даёт мини-меху Небоход рыбьей формы",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "裂空",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_裂空2",
+            "category": "Tactics",
+            "title": "Поддержка — Небоход",
+            "description": "Число атак для залпа мини-мехи Небоход -1",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "裂空",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_裂空3",
+            "category": "Tactics",
+            "title": "Поддержка — Небоход",
+            "description": "Интервал атаки мини-мехи Небоход снижен",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "裂空",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_裂空Max",
+            "category": "Tactics",
+            "title": "Небоход — Прыжок в небесную твердь",
+            "description": "Снаряды залпа мини-мехи Небоход продолжают разделяться в воздухе",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "裂空",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_明月1",
+            "category": "Tactics",
+            "title": "Железный занавес — Луна",
+            "description": "Создаёт на поле лунный реактор, который периодически восстанавливает здоровье всем растениям на поле",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "明月",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_明月2",
+            "category": "Tactics",
+            "title": "Железный занавес — Луна",
+            "description": "Восстановление лунного реактора значительно увеличено",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "明月",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_明月3",
+            "category": "Tactics",
+            "title": "Железный занавес — Луна",
+            "description": "При срабатывании лунного реактора все растения на поле получают 1000 щита",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "明月",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_明月Max",
+            "category": "Tactics",
+            "title": "Луна — Свет над тысячей рек",
+            "description": "При срабатывании лунного реактора на каждое растение на поле опускается лунное сияние\nЛунное сияние мгновенно убивает обычных зомби в области 3x3 и делает растение неуязвимым на некоторое время",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "明月",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_硬化1",
+            "category": "Tactics",
+            "title": "Железный занавес — Затвердение",
+            "description": "Все растения получают на 20% меньше урона",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "硬化",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_硬化2",
+            "category": "Tactics",
+            "title": "Железный занавес — Затвердение",
+            "description": "Все растения получают на 40% меньше урона",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "硬化",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_硬化3",
+            "category": "Tactics",
+            "title": "Железный занавес — Затвердение",
+            "description": "Все растения получают на 60% меньше урона",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "硬化",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_硬化Max",
+            "category": "Tactics",
+            "title": "Затвердение — Несокрушимость",
+            "description": "Все растения получают на 90% меньше урона; при потере здоровья на месте выпускают горошину с уроном, равным их максимальному здоровью\nЕсли у вас есть зомби-модификатор «Самооборона», вместо этого урон снижается на 99%",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "硬化",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_交易1",
+            "category": "Tactics",
+            "title": "Удача — Торг",
+            "description": "Даёт одну попытку выбора модификатора с 500 удачи, после чего у вас вычитается 25 удачи",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "交易",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_交易2",
+            "category": "Tactics",
+            "title": "Удача — Торг",
+            "description": "Даёт одну попытку выбора модификатора с 1000 удачи, после чего у вас вычитается 50 удачи",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "交易",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_交易3",
+            "category": "Tactics",
+            "title": "Удача — Торг",
+            "description": "Даёт одну попытку выбора модификатора с 1500 удачи, после чего у вас вычитается 75 удачи",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "交易",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_交易Max",
+            "category": "Tactics",
+            "title": "Торг — Ва-банк",
+            "description": "Сразу устанавливает вашу удачу на 250, число перебросов на 5, увеличивает предел удачи в 3 раза (x3), и с этого момента модификаторы «Удача» и «Разумное вложение» больше не выпадают\nПри каждом выборе модификатора вы получаете 25 удачи и дополнительно 20% от текущей удачи (максимум 100); выбор Дерева, Серебра, Золота / Случайного, Алмаза / Призмы / Проклятия вычитает соответственно 20 / 40 / 60 / 100 удачи; каждый переброс стоит 50 удачи",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "交易",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_宝藏1",
+            "category": "Tactics",
+            "title": "Удача — Сокровище",
+            "description": "Сразу создаёт волну зомби с удвоенным здоровьем и скоростью; после их уничтожения даёт одну попытку выбора модификатора с 500 удачи",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "宝藏",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_宝藏2",
+            "category": "Tactics",
+            "title": "Удача — Сокровище",
+            "description": "Сразу создаёт волну зомби с утроенным здоровьем и скоростью; после их уничтожения даёт одну попытку выбора модификатора с 1000 удачи",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "宝藏",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_宝藏3",
+            "category": "Tactics",
+            "title": "Удача — Сокровище",
+            "description": "Сразу создаёт волну зомби с учетверённым здоровьем и скоростью; после их уничтожения даёт одну попытку выбора модификатора с 1500 удачи",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "宝藏",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_宝藏Max",
+            "category": "Tactics",
+            "title": "Сокровище — Двойная удача",
+            "description": "Сразу удваивает вашу текущую удачу и предел удачи\nЕсли значение отрицательное, берётся модуль и затем удваивается, например при -50 удачи: -50→100",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "宝藏",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_业火1",
+            "category": "Tactics",
+            "title": "Бессмертие — Адское пламя",
+            "description": "При щелчке в любом месте в этой точке происходит взрыв адского пламени; у способности перезарядка 10 с, а если она убила зомби, перезарядка снижается до 1 с",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "业火",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_业火2",
+            "category": "Tactics",
+            "title": "Бессмертие — Адское пламя",
+            "description": "Адское пламя получает +100% урона",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "业火",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_业火3",
+            "category": "Tactics",
+            "title": "Бессмертие — Адское пламя",
+            "description": "Перезарядка адского пламени и перезарядка после убийства снижены на 50%",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "业火",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_业火Max",
+            "category": "Tactics",
+            "title": "Адское пламя — Сгореть дотла",
+            "description": "Адское пламя может наносить урон растениям; убив растение, оно вызывает по всему полю эффект Халапеньо и обновляет перезарядку; урон растёт в зависимости от общего числа модификаторов этого растения",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "业火",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_光棱1",
+            "category": "Tactics",
+            "title": "Поддержка — Призма",
+            "description": "Даёт механический корабль, который постоянно наводится на самого левого зомби и атакует его",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "光棱",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_光棱2",
+            "category": "Tactics",
+            "title": "Поддержка — Призма",
+            "description": "Число преломлений механического корабля +1",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "光棱",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_光棱3",
+            "category": "Tactics",
+            "title": "Поддержка — Призма",
+            "description": "Число преломлений механического корабля +2",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "光棱",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_光棱Max",
+            "category": "Tactics",
+            "title": "Призма — Выстрел сквозь облака",
+            "description": "Луч призмы получает бесконечное пробитие, а преломления могут повторно попадать в одну цель",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "光棱",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_天罚1",
+            "category": "Tactics",
+            "title": "Сопровождение — Кара небес",
+            "description": "Молнии сражаются за вас и с перерывами наносят урон зомби на поле",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "天罚",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_天罚2",
+            "category": "Tactics",
+            "title": "Сопровождение — Кара небес",
+            "description": "Длительность молний +100%",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "天罚",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_天罚3",
+            "category": "Tactics",
+            "title": "Сопровождение — Кара небес",
+            "description": "Частота атак молний +100%",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "天罚",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_天罚Max",
+            "category": "Tactics",
+            "title": "Кара небес — Грозовой шторм",
+            "description": "Грозовой шторм атакует без перерыва",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "天罚",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_全能1",
+            "category": "Tactics",
+            "title": "Накопление — Универсал",
+            "description": "Удача +25, усиление урона всех растений +10%, 1 переброс, время возрождения -10%",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "全能",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_全能2",
+            "category": "Tactics",
+            "title": "Накопление — Универсал",
+            "description": "Удача +50, усиление урона всех растений +20%, 2 переброса, время возрождения -20%",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "全能",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_全能3",
+            "category": "Tactics",
+            "title": "Накопление — Универсал",
+            "description": "Удача +75, усиление урона всех растений +30%, 3 переброса, время возрождения -30%",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "全能",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_全能Max",
+            "category": "Tactics",
+            "title": "Универсал — Безупречность",
+            "description": "Все растения на поле получают +500% к здоровью, +300% независимого усиления урона, +200% к скорости, 60% шанса удачного удара и 150% урона удачного удара",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "全能",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_铁卫1",
+            "category": "Tactics",
+            "title": "Берсерк — Железный страж",
+            "description": "Растения в 4 правых столбцах наносят зомби на 30% больше урона",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "铁卫",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_铁卫2",
+            "category": "Tactics",
+            "title": "Берсерк — Железный страж",
+            "description": "Растения в 4 правых столбцах наносят зомби на 100% больше урона",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "铁卫",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_铁卫3",
+            "category": "Tactics",
+            "title": "Берсерк — Железный страж",
+            "description": "Сразу даёт защиту от давки и защиту от взрывов, а все растения сразу получают 25000 щита",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "铁卫",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_铁卫Max",
+            "category": "Tactics",
+            "title": "Железный страж — Нетленное тело",
+            "description": "Когда растение наносит урон в пределах 3 клеток, оно восстанавливает здоровье и щит (есть предел)",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "铁卫",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_慎行1",
+            "category": "Tactics",
+            "title": "Правила — Осторожность",
+            "description": "При появлении каждой волны зомби не появляются в 1-м ряду",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_慎行2",
+            "category": "Tactics",
+            "title": "Правила — Осторожность",
+            "description": "При появлении каждой волны зомби не появляются в 5-м ряду",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_慎行3",
+            "category": "Tactics",
+            "title": "Правила — Осторожность",
+            "description": "При появлении каждой волны зомби не появляются во 2-м ряду",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_慎行Max",
+            "category": "Tactics",
+            "title": "Осторожность — Проход закрыт",
+            "description": "При появлении каждой волны зомби появляются только в 3-м ряду\nЗомби, не являющиеся боссами, мгновенно стираются, если оказываются вне 3-го ряда",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "慎行",
+            "tier": 4
+        },
+        {
+            "id": "Tactics:Shooting_系统1",
+            "category": "Tactics",
+            "title": "Сопровождение — Система",
+            "description": "Обнаружена аура главного героя. Включить систему?",
+            "condition": "Может выпасть, пока не получена тактика этой группы. Этот уровень ещё не получен.\nОтключено в бесконечном режиме «Боги: Эволюция».",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 1
+        },
+        {
+            "id": "Tactics:Shooting_系统2",
+            "category": "Tactics",
+            "title": "Сопровождение — Система",
+            "description": "Опыт системы достиг предела. Прорвать уровень системы?",
+            "condition": "Может выпасть после получения первого уровня этой группы. Этот уровень ещё не получен.\nОтключено в бесконечном режиме «Боги: Эволюция».",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 2
+        },
+        {
+            "id": "Tactics:Shooting_系统3",
+            "category": "Tactics",
+            "title": "Сопровождение — Система",
+            "description": "Обнаружено, что систему взломал доктор Зомбосс. Ваша удача немедленно устанавливается на -250",
+            "condition": "Может выпасть после получения первых 2 уровней этой группы. Этот уровень ещё не получен.\nОтключено в бесконечном режиме «Боги: Эволюция».",
+            "quality": "gold",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 3
+        },
+        {
+            "id": "Tactics:Shooting_系统Max",
+            "category": "Tactics",
+            "title": "Система — Теперь я геймдизайнер",
+            "description": "Обнаружен сбой системы. Перезапустить систему?",
+            "condition": "Может выпасть после получения первых 3 уровней этой группы. Этот уровень ещё не получен. Появляется только после покупки максимального уровня этой тактики в Альманахе за 300 монет Богов.\nОтключено в бесконечном режиме «Боги: Эволюция».",
+            "quality": "diamond",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "系统",
+            "tier": 4
+        },
+        {
+            "id": "Trials:Shooting_不破不立",
+            "category": "Trials",
+            "title": "Испытание: Ломать, чтобы строить",
+            "description": "Убивает все ваши растения и вдвое уменьшает независимое усиление урона и усиление скорости всех растений на поле\nЧерез 20 волн операция повторяется, но усиление удваивается",
+            "condition": "Выпадает только в режиме Чистилища; этот модификатор испытания ещё не получен.\nСтадия перерождения не выше 1; выпадает только на 20 / 40 / 60 / 80 волне.",
+            "quality": "curse",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Trials:Shooting_两极分化",
+            "category": "Trials",
+            "title": "Испытание: Поляризация",
+            "description": "Если ваша удача ниже 75, она сразу устанавливается на 75. Если выбор не гарантированный, ваши серебряные и золотые модификаторы понижаются до качества Дерево, но алмазные повышаются до качества Призма",
+            "condition": "Выпадает только в режиме Чистилища; этот модификатор испытания ещё не получен.",
+            "quality": "curse",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Trials:Shooting_傲慢之罚",
+            "category": "Trials",
+            "title": "Испытание: Гордыня",
+            "description": "Когда ваше растение выше зомби, оно наносит на 30% больше урона, когда ниже на 30% меньше; положение определяется по экрану (верх или низ)",
+            "condition": "Выпадает только в режиме Чистилища; этот модификатор испытания ещё не получен.",
+            "quality": "curse",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        },
+        {
+            "id": "Trials:Shooting_嫉妒之惩",
+            "category": "Trials",
+            "title": "Испытание: Зависть",
+            "description": "Когда у зомби больше 50% здоровья, наносится на 30% больше урона, когда меньше 50% на 30% меньше",
+            "condition": "Выпадает только в режиме Чистилища; этот модификатор испытания ещё не получен.",
+            "quality": "curse",
+            "relatedPlant": "",
+            "showPlantBuffs": false,
+            "group": "",
+            "tier": 0
+        }
+    ]
+}
