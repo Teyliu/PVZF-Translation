@@ -1971,7 +1971,7 @@
             "seedType": 1065,
             "name": "Gatling Pea-shroom",
             "introduce": "<align=left><size=36><color=black>\"We're off to join the army!\" the three little mushrooms shouted with joy. Although their heights didn't meet the requirements and locating small helmets was a struggle, these challenges couldn't hold back the Gatling Pea-shrooms. United as one, they set their sights on becoming the top trio in the army.</color></size>",
-            "info": "<size=36>Gatling Pea-shroom fires 4 small peas at once, with the added benefit of being able to be stacked!\n\n<color=black>Damage: </color><color=#8B0000>20×4/2.25s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
+            "info": "<size=36>Gatling Pea-shroom fires 4 small peas at once, with the added benefit of being able to be stacked!\n\n<color=black>Damage: </color><color=#8B0000>20×4/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Short plant (evades straight-firing projectiles).</color></size>",
             "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Gatling Pea > Puff-shroom(s)</color>"
         },
         {
@@ -2587,7 +2587,7 @@
             "seedType": 1153,
             "name": "Split Pea-shroom",
             "introduce": "<align=left><size=36><color=black>The front head declares, 'My turn to use the eyebrow!' The back head replies, 'Guess we'll have to split it.' Born just two minutes apart, their eternal battle over the eyebrow shows no signs of stopping.</color>",
-            "info": "<size=36>Split Pea-shroom shoots small peas both forward and backward.\n\n<color=black>Damage: </color><color=#8B0000>20×3/2.25s</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Backward peas rebound if no zombie is hit.</color>",
+            "info": "<size=36>Split Pea-shroom shoots small peas both forward and backward.\n\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Short plant. Backward peas rebound if no zombie is hit.</color>",
             "cost": "\n<size=36>Fusion Recipe: <color=#8B0000>Split Pea > Puff-shroom(s)</color>"
         },
         {
