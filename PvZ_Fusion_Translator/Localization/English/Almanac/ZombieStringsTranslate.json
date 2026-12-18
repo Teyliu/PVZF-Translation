@@ -818,9 +818,9 @@
 		},
         {
             "theZombieType": 136,
-            "name": "铁桶撑杆僵尸",
-            "introduce": "<color=#3D1400>铁桶撑杆僵尸在僵尸运动会上取得了超越世界记录的成绩，他使用更长更坚韧的撑杆、更加专业的头部护具，终于越过了过去一直被认为无法越过的高坚果。也许未来，高坚果也会长出更高大的身躯来抵挡他，但是铁桶撑杆僵尸不在乎，挑战极限正是他的追求。\n</color>",
-            "info": "手中的长杆使他连高墙也能跨越。\n\n<color=#3D1400>韧性：</color><color=red>720+1100<sup>[一类]</sup></color>\n<color=#3D1400>移速：</color><color=red>中等，跳跃后变为极慢</color>\n<color=#3D1400>特点：</color><color=red>越过遇到的首个植物（不会被高大植物阻挡），然后失去撑杆</color>"
+            "name": "Buckethead Vaulting Zombie",
+            "introduce": "<align=left><size=36><color=black>Buckethead Vaulting Zombie achieved a record-breaking result at the Zombie Sports Day. Using a longer, tougher pole and more professional headgear. He finally cleared the Tall-nut that had long been considered impossible to leap over. Tall-nut may grow an even taller body in the future to block him. But Buckethead Vaulting Zombie doesn't care, because pursuing and pushing limits is his exact goal.</color>",
+            "info": "<size=36>The long pole in his hand allows him to even vault over high walls.\n\n<color=black>Toughness: </color><color=#4B0082>720+1100 (Type 1)</color>\n<color=black>Traits: </color><color=#4B0082> Cannot be blocked by tall plants.</color>"
         },
         {
             "theZombieType": 200,
@@ -1438,25 +1438,25 @@
             "theZombieType": 339,
             "name": "<u><i>Channeler Pozeidon</i></u>",
             "introduce": "<align=left><size=36><color=red>After a long and arduous training, Pozeidon has finally won the recognition of the sea, completing its metamorphosis from a mear tool into the wielder of the storm, casting aside the base instincts of biting and destruction. At this very moment, both it and the trident represent the will of the ancient abyss; before absolute lightning, no matter how fierce the struggle, it is nothing more than a fleeting splash in the eternal waves.</color>",
-            "info": "<color=red>Descending amid the storm, the raging waves of the trident shall plunge everything into the abyss.</color>\n\n<color=black>Toughness: </color>90000\n<color=black>Traits:</color>\n<color=black>•</color> Boss. Immune to freeze, stuns, and knockbacks.\n<color=black>•</color> Switches between channeling & casting lightning:\n\t<color=black>•</color> Channeling: throws his giant trident at a random plant. Then summons 2 Giga Trident-nut Captain Zombies on every lane. After 9 seconds, retrieves his giant trident and gains electric charge.\n\t<color=black>•</color> Casting: 50% chance to guide the electicity to a random plant, dealing 120 × 12 damage. Otherwise, turns into a ball of lightning and zaps around the lawn. frying any plants in the way.</color>"
+            "info": "<color=red>Descending amid the storm, the raging waves of the trident shall plunge everything into the abyss.</color>\n\n<color=black>Toughness: </color>90000\n<color=black>Traits:</color>\n<color=black>•</color> Boss. Immune to freeze, stuns, and knockback.\n<color=black>•</color> Switches between channeling & casting lightning:\n\t<color=black>•</color> Channeling: throws his giant trident at a random plant. Then summons 2 Giga Trident-nut Captain Zombies on every lane. After 9 seconds, retrieves his giant trident and gains electric charge.\n\t<color=black>•</color> Casting: 50% chance to guide the electicity to a random plant, dealing 120 × 12 damage. Otherwise, turns into a ball of lightning and zaps around the lawn. frying any plants in the way.</color>"
         },
         {
             "theZombieType": 340,
-            "name": "舞装花车",
-            "introduce": "<color=#3D1400>舞王僵尸将他辛苦赚来的周边商品版税投入到研发高科技自动驾驶冰车中，打算让它们在自己的巡演中作伴。然而，粉丝们常会质疑：一台既不能吃人脑，甚至连人也无法驾驶的冰车到底有什么用呢？不过，至少它们还能充当不错的便携式音箱。\n</color>",
-            "info": "无人驾驶的游行表演车。\n\n<color=#3D1400>韧性：</color><color=red>300000</color>\n<color=#3D1400>移速：</color><color=red>中等偏快</color>\n<color=#3D1400>特性：</color><color=red>碾压</color>\n<color=#3D1400>特点：</color><color=red>免疫击退、寒冷、冻结、定身、换行。不会触发小推车和游戏失败。血量高于1/3时，受到扎胎效果时变为1/3倍韧性的伤害</color>"
+            "name": "Roadie Zomboni",
+            "introduce": "<align=left><size=36><color=black>Michael Zombie poured his hard-earned merchandise royalties into developing high-tech self-driving Zombonis, planning to have them tag along on his tour. However, fans often wonder: what's the point of a Zomboni that doesn't eat brains or can't be driven? Still, at least they double as decent portable speakers.</color>",
+            "info": "<size=36>A self-driving parade float.\n\n<color=black>Toughness: </color><color=#4B0082>300000</color>\n<color=black>Movement Speed: </color><color=#4B0082>Medium Fast</color>\n<color=black>Traits: </color><color=#4B0082>Immune to chill, freeze, stuns, and knockback. Does not trigger Lawn-mowers or game overs. When toughness is more than 100k, Takes a maximum of 100k damage when affected by spikeweed-like attacks.</color>"
         },
 		{
 			"theZombieType": 400,
-            "name": "海豚巨人僵尸",
-            "introduce": "<color=#3D1400>“看来学生已经青出于蓝，超过老师了！”海豚骑士感叹道——此时，他的宠物海豚体型已长到他本人的近三倍大！海豚骑士因此感到有些被冷落，但心地善良的海豚想出了一个法子，让海豚骑士依然能发挥作用。\n</color>",
-            "info": "与海豚骑士“共同出击”，重伤后海豚还会掩护自身撤退。\n\n<color=#3D1400>韧性：</color><color=red>3000</color>\n<color=#3D1400>特性：</color><color=red>巨型</color>\n<color=#3D1400>特点：</color><color=red>本体半血后扔出韧性600的僵尸海豚，随后掉转方向无视植物前进，在右侧离场后，取得新的僵尸海豚并恢复至满状态重新入场。因魅惑而离场不会触发该效果</color>\n<color=#3D1400>僵尸海豚：</color><color=red>不会移动，免疫击退。为半径1格内的植物施加潮湿状态</color>"
+            "name": "Dolphinhead Gargantuar",
+            "introduce": "<align=left><size=36><color=black>\"It looks like the student has surpassed the master!\" Dolphin Rider Zombie sighed. By this point, his pet dolphin had grown to nearly three times his own size! Because of this, Dolphin Rider Zombie felt a little left out, but the kind-hearted dolphin came up with a way so that the Dolphin Rider Zombie could still play a part.</color>",
+            "info": "<size=36>The dolphin on his back will cover his retreat after he takes heavy damage.\n\n<color=black>Toughness: </color><color=#4B0082>3000</color>\n<color=black>Traits: </color><color=#4B0082>Giant zombie. Throws a Dolphin Zombie upon reaching half health, then reverses direction. Upon exiting on the right, spawns a brand new Dolphinhead Gargantuar. This does not trigger if he's hypnotized.\n• Dolphin Zombie: Doesn't move and is immune to knockback. Applies drenched to plants in a 1 tile radius.</color>"
         },
 		{
 			"theZombieType": 401,
-            "name": "僵尸海豚",
+            "name": "Dolphin Zombie",
             "introduce": "<color=#3D1400>\n</color>",
-            "info": "被投到地里无法挣脱，但潮湿的气息证明其仍存活。\n\n<color=#3D1400>韧性：</color><color=red>600</color>\n<color=#3D1400>移速：</color><color=red>不会移动</color>\n<color=#3D1400>特点：</color><color=red>免疫击退。为半径1格内的植物施加潮湿状态</color>"
+            "info": "<size=36>Pinned into the ground with no way to break free, yet the dampness proves that it's still alive.\n\n<color=black>Toughness: </color><color=#4B0082>600</color>\n<color=black>Traits: </color><color=#4B0082>Doesn't move and is immune to knockback. Applies drenched to plants in a 1 tile radius.</color>"
         }
     ]
 }
