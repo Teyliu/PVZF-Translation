@@ -201,12 +201,12 @@
             "desc": "Gravi-nut: Now attracts 30 projectiles before attacking"
         },
         "50": {
-            "name": "超质量体",
-            "desc": "◆<color=red>泰坦毁灭坚果</color>：伤害翻倍，受伤减半\n◆<color=red>泰坦毁灭地刺</color>：共享以上效果"
+            "name": "Supermassive body",
+            "desc": "Thanutos & Bowling Spikerack: Attack damage is doubled while self-damage is halfed"
         },
         "51": {
-            "name": "余烬之灵",
-            "desc": "<nobr>·解锁<color=red>泰坦毁灭地刺</color></nobr>\n◆<color=red>泰坦毁灭坚果</color>：可以驻场并每25秒增殖滚动的泰坦毁灭坚果，本行有余烬状态的僵尸死亡时加速0.5秒\n◆<color=red>泰坦毁灭地刺</color>：本行有余烬状态的僵尸死亡时，有5%概率获得1次成长"
+            "name": "Rise from ember",
+            "desc": "Bowling Spikerack Subspecies Unlocked | Thanutos: Now is stationary and generates a rolling Thanutos every 25s. Every Irradiated zombie death in its lane reduces generation by 0.5s | Bowling Spikerack: Has a 5% chance to grow once whenever an Irradiated zombie dies in its lane"
         },
         "1000": {
             "name": "Quick Hands",
