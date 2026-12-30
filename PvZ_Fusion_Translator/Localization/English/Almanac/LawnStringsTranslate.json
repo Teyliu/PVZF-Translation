@@ -5044,20 +5044,20 @@
             "seedType": 1504,
             "name": "Hypnoweed",
             "introduce": "<align=left><size=36><color=black>\"Fun fact, the stuff Hypno-shrooms contain is actually a great replacement for nitrous oxide!\" Hypnoweed remarks. Nitrous oxide is the stuff they use for boosting cars, and it works extraordinarily well on Zombonis too!</color>",
-            "info": "Hypnoweed turns vehicles on\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Hypnotizes the vehicle that rides over it, granting it a giant speed boost. </color><color=#8B0000>\n<color=black>•</color> This sped up vehicle knocks away zombies with less than 2400 toughness, not including other vehicles, gargantuars, or bosses.</color>",
+            "info": "<size=36>Hypnoweed turns vehicles on\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Hypnotizes the vehicle that rides over it, granting it a giant speed boost. </color><color=#8B0000>\n<color=black>•</color> This sped up vehicle knocks away zombies with less than 2400 toughness, not including other vehicles, gargantuars, or bosses.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom + Spikeweed</color>"
 		},
 		{
 			"seedType": 1505,
             "name": "Squash Pot",
-            "introduce": "<align=left><size=36><color=black> “Squash Pot used to be just an incredibly arrogant Squash, constantly seeking out opponents to challenge. He never tasted defeat, until he met the Hydraulic Press.</color>",
-            "info": "Squash Pot lets Squash plants on top of it create Mini-Squashes!\n\n<color=black>Toughness：</color><color=#8B0000>4000</color>\n<color=black>Special： </color><color=#8B0000>\n<color=black>•</color> When a Squash Pumpkin is placed above this, the interval at which Squash Pumpkin summons Mini-Squashes is reduced by 33%. If there isn't a Squash Pumpkin on the same tile, this aquires Squash Pumpkin's traits for itself. (See Squash Pumpkin for specifics.)</color>",
+            "introduce": "<align=left><size=36><color=black> Squash Pot used to be just an incredibly arrogant Squash, constantly seeking out opponents to challenge. He never tasted defeat, until he met the Hydraulic Press.</color>",
+            "info": "<size=36>Squash Pot lets Squash plants on top of it create Mini-Squashes!\n\n<color=black>Toughness：</color><color=#8B0000>4000</color>\n<color=black>Special： </color><color=#8B0000>\n<color=black>•</color> When a Squash Pumpkin is placed above this, the interval at which Squash Pumpkin summons Mini-Squashes is reduced by 33%. If there isn't a Squash Pumpkin on the same tile, this aquires Squash Pumpkin's traits for itself. (See Squash Pumpkin for specifics.)</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash > Flower Pot</color>"
 		},
 		{
 			"name": "Doomweed",
             "introduce": "<align=left><size=36><color=black> Doomweed is a well-known author within the floriculture genre. His works \"Ten Days of Fusion\" and \"You Are Not the Fusion God\" are highly popular. This is largely because he is always diligent about tying up loose ends and completing his storylines.</color>",
-            "info": "Doomweed applys Irridiated to zombies and eats craters for breakfast!\n\n<color=black>Damage: </color><color=#8B0000>30/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Attacks apply Irradiated to zombies.  </color><color=#8B0000>\n<color=black>•</color> Upon being destroyed via popping a vechicals tire, it causes a Doom-shroom explosion dealing 1800 (60xATK) damage </color><color=#8B0000>\n<color=black>•</color> Can be planted in a craters to fill said crater, permanently increasing the that Doomweed's Damage. The initial bonus is +10; this bonus decreases by 1 for each pit filled, down to a minimum of +1. </color><color=#8B0000>\n<color=black>•</color> When a crater is created on the same tile as a Doomweed, that Doomweed will still be destroyed.</color>",
+            "info": "<size=36>Doomweed applys Irridiated to zombies and eats craters for breakfast!\n\n<color=black>Damage: </color><color=#8B0000>30/1s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Attacks apply Irradiated to zombies.  </color><color=#8B0000>\n<color=black>•</color> Upon being destroyed via popping a vechicals tire, it causes a Doom-shroom explosion dealing 1800 (60xATK) damage </color><color=#8B0000>\n<color=black>•</color> Can be planted in a craters to fill said crater, permanently increasing the that Doomweed's Damage. The initial bonus is +10; this bonus decreases by 1 for each pit filled, down to a minimum of +1. </color><color=#8B0000>\n<color=black>•</color> When a crater is created on the same tile as a Doomweed, that Doomweed will still be destroyed.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Doom-shroom + Spikeweed</color>"
 		},
 		{
@@ -5071,92 +5071,92 @@
 			"seedType": 1508,
             "name": "Silverweed",
             "introduce": "<align=left><size=36><color=black> \"Silver is great for zombie defense, that's what my mama's told me!\" Silverweed quotes, \"I've heard liquid mercury is even better! But the thing is...I can't swim.\"</color>",
-            "info": "Silverweed deals a bit more damage with its silver-plated thorns.\n\n<color=black>Damage：</color><color=#8B0000>30/1s,</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
+            "info": "<size=36>Silverweed deals a bit more damage with its silver-plated thorns.\n\n<color=black>Damage：</color><color=#8B0000>30/1s,</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Spikeweed + Marigold</color>"
 		},
 		{
 			"seedType": 1509,
             "name": "Goldweed",
             "introduce": "<align=left><size=36><color=black> People often ask how Goldweed manages to pierce zombies using just soft gold, but that’s the beauty of materials science: beneath that layer of gold, he’s actually made of a very spefic brand of plastic bricks.</color>",
-            "info": "Goldweed can pull in zombies for a price and quickly stab them to death.\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
+            "info": "<size=36>Goldweed can pull in zombies for a price and quickly stab them to death.\n\n<color=black>Damage：</color><color=#8B0000>40/1s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 3.5s; Starts attacking for 3s, during this it pulls non-flying zombies from the 2.5 tiles to the right onto the current tile. Also during this attack, its damage is multiplied by 4 and its attack speed increases threefold. The effect ends immediately if the plant attacks a vechical or is moved by a glove. If it does hit a vehical during the attack, it will survive that hit.</color>",
             "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>1000 Coins"
 		},
 		{
 			"seedType": 1510,
-            "name": "Sunflower Threepeater (TEMP)",
-            "introduce": "<align=left><size=36><color=black> Sunflower Threepeater is currently preparing for a major role in an upcoming sci-fi film, the studio found his ability to change their firerate almost at will super useful for their chaotic monster of the week.\"It's kinda crazy coming up in the world from a social outcast from just have YELLOW I was!\" they remark.</color>",
-            "info": "Sunflower Threepeater shoots suns faster the shorter supply of sun you have.\n\n<color=black>Damage：</color><color=#8B0000>10×3x2/1s</color>\n<color=black>Special：</color><color=#8B0000>\n<color=black>•</color> Each shot has a 1/3 chance to give 5 sun. </color><color=#8B0000>\n<color=black>•</color> When you have 500 Sun, this gains a 40% attack speed boost. </color><color=#8B0000>\n<color=black>•</color> When below 500 sun, this fires in bursts of 2.</color>",
+            "name": "Solar Spreader",
+            "introduce": "<align=left><size=36><color=black> Solar Spreader is currently preparing for a major role in an upcoming sci-fi film, the studio found his ability to change their firerate almost at will super useful for their chaotic monster of the week.\"It's kinda crazy coming up in the world from a social outcast from just have YELLOW I was!\" they remark.</color>",
+            "info": "<size=36>Solar Spreader shoots suns faster the shorter supply of sun you have.\n\n<color=black>Damage：</color><color=#8B0000>10×3x2/1s</color>\n<color=black>Special：</color><color=#8B0000>\n<color=black>•</color> Each shot has a 1/3 chance to give 5 sun. </color><color=#8B0000>\n<color=black>•</color> When you have 500 Sun, this gains a 40% attack speed boost. </color><color=#8B0000>\n<color=black>•</color> When below 500 sun, this fires in bursts of 2.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Sunflower + Threepeater</color>"
 		},
 		{
 			"seedType": 1511,
-            "name": "Threepeater Magnet (TEMP)",
-            "introduce": "<align=left><size=36><color=black> Threepeater Magnet's extra flanking magnet's on the side are super helpful in clearing up zombie debris, but they also serve a more personal use too. The way they're worn allows Threepeater Magnet to wear them like headphones and listen to his favorite music on the battlefield!</color>",
-            "info": "Threepeater Magnet can take metal objects and use them for counter-attack.\n\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Features a main magnet and two additional magnets. </color><color=#8B0000>\n<color=black>-</color> Main Magnet：Has a 15s cooldown. </color><color=#8B0000>\n<color=black>•</color> Additional Magnets：After pulling an object, that object is thrown at the nearest zombie to the right. This has a 10s CD. If the item is a piece of armor, it deals damage equal to the armor's remaining HP; otherwise, it deals 720 damage.</color><color=#8B0000>4000</color>\n<color=#666699>Magnetic System: </color><color=#8B0000>This contributes to the magnetic system thrice instead of once.",
+            "name": "Magnet Coil",
+            "introduce": "<align=left><size=36><color=black> Magnet Coil's extra flanking magnet's on the side are super helpful in clearing up zombie debris, but they also serve a more personal use too. The way they're worn allows Magnet Coil to wear them like headphones and listen to his favorite music on the battlefield!</color>",
+            "info": "<size=36>Magnet Coil can take metal objects and use them for counter-attack.\n\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Features a main magnet and two additional magnets. </color><color=#8B0000>\n<color=black>-</color> Main Magnet：Has a 15s cooldown. </color><color=#8B0000>\n<color=black>•</color> Additional Magnets：After pulling an object, that object is thrown at the nearest zombie to the right. This has a 10s CD. If the item is a piece of armor, it deals damage equal to the armor's remaining HP; otherwise, it deals 720 damage.</color><color=#8B0000>4000</color>\n<color=#666699>Magnetic System: </color><color=#8B0000>This contributes to the magnetic system thrice instead of once.",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Magnet-shroom</color>"
 		},
 		{
 			"seedType": 1512,
-            "name": "Threepeater Puff (TEMP)",
-            "introduce": "<align=left><size=36><color=black> Wherever he goes, Threepeater Puff wears a cap stuffed to the brim with tasty treats, ready to share with friends. And to his delight, his friends come prepared with their own caps, filled with goodies they want to share with him too!</color>",
-            "info": "Threepeater Puff fires 3 shots at once and can reproduce into other rows!\n\n<color=black>Damage：</color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-flying projectiles) </color><color=#8B0000>\n<color=black>•</color> Has a 1% chance every 1s to create a Threepeater Puff on the tile above or below.</color>",
+            "name": "Triplet-shroom",
+            "introduce": "<align=left><size=36><color=black> Wherever he goes, Triplet-shroom wears a cap stuffed to the brim with tasty treats, ready to share with friends. And to his delight, his friends come prepared with their own caps, filled with goodies they want to share with him too!</color>",
+            "info": "<size=36>Triplet-shroom fires 3 shots at once and can reproduce into other rows!\n\n<color=black>Damage：</color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Short plant (evades straight-flying projectiles) </color><color=#8B0000>\n<color=black>•</color> Has a 1% chance every 1s to create a Triplet-shroom on the tile above or below.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater > Puff-shroom(s)</color>"
 		},
 		{
 			"seedType": 1513,
             "name": "Silver Threepeater",
             "introduce": "<align=left><size=36><color=black> Silver Threepeater was once an elite bodyguard for a bank. Capable of monitoring three directions simultaneously, thhe ensured that nothing and no one could ever escape their watchful gaze. Eventually, however, they resigned from the bank. They found that he preferred fishing to working as a bodyguard; watching the silver-colored floats of their three fishing lines bobbing in the water brought them a profound sense of tranquility.</color>",
-            "info": "Silver Threepeater deals slightly more damage with their silver-coated peas!\n\n<color=black>Damage：</color><color=#8B0000>30×3/1.5s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 5s; Upgrading from Silver Threepeater to Golden Threepeater triggers this 5 times over: Fires 10 bullets in a straight line within 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
+            "info": "<size=36>Silver Threepeater deals slightly more damage with their silver-coated peas!\n\n<color=black>Damage：</color><color=#8B0000>30×3/1.5s</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 1000 Coins, Cooldown: 5s; Upgrading from Silver Threepeater to Golden Threepeater triggers this 5 times over: Fires 10 bullets in a straight line within 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Marigold</color>"
 		},
 		{
 			"seedType": 1514,
             "name": "Golden Threepeater",
             "introduce": "<align=left><size=36><color=black> Golden Threepeater is truly in their element in the stock market; they can monitor the price movements of three stocks simultaneously, using three separate accounts to buy, sell, and re-buy the very same batch of shares. Yet, he possesses four safes: three are filled with piles of golden peas, while the fourth holds the keys to the other three.</color>",
-            "info": "Golden Threepeater shoots even higher damage golden peas, and its ultimate scatters them accross the screen!\n\n<color=black>Damage：</color><color=#8B0000>40×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When upgraded from Silver Threepeater, its ultimate attack lasts 5 seconds instead of 1.</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 500 Coins, 5-second cooldown. Fires 10 bullets in a straight line for 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
+            "info": "<size=36>Golden Threepeater shoots even higher damage golden peas, and its ultimate scatters them accross the screen!\n\n<color=black>Damage：</color><color=#8B0000>40×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When upgraded from Silver Threepeater, its ultimate attack lasts 5 seconds instead of 1.</color>\n<color=black>Ultimate: </color><color=#8B0000>Costs 500 Coins, 5-second cooldown. Fires 10 bullets in a straight line for 1 second, plus 20 bullets scattered within a ±45° arc.</color>",
             "cost": "<size=36>Upgrade Cost: </color><color=#8B0000>1000 Coins"
 		},
 		{
 			"seedType": 1515,
             "name": "Threepeater Hypno (TEMP)",
             "introduce": "<align=left><size=36><color=black> Threepeater Hypno is a formidable master of illusion, possessing a unique talent for ensnaring others within a realm of triple-layered phantasms. \"What’s that? You see a three-headed Hypno-shroom? A three-headed Peashooter? Three Puff-shrooms occupying the very same tile? A hypnotized zombie splitting into triple offspring? Tell me...what makes you so certain that *you* aren't the one trapped in an illusion?\"</color>",
-            "info": "Threepeater Hypno can hypnotize zombies thrice and copy zombies into three lanes.\n\n</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When bitten, gain immunity to the damage and Hypnotize the zombie; this plant vanishes after triggering 3 times. Upon Hypnotizing, Threepeater Hypno spawns 2 zombies of the same type as the Hypnotized target, then moves those target into adjacent lanes, if there is not a lane above or below to put a Hypnotized zombie in, it will be placed in the same row as Threepeater Hypno.</color>",
+            "info": "<size=36>Threepeater Hypno can hypnotize zombies thrice and copy zombies into three lanes.\n\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> When bitten, gain immunity to the damage and Hypnotize the zombie; this plant vanishes after triggering 3 times. Upon Hypnotizing, Threepeater Hypno spawns 2 zombies of the same type as the Hypnotized target, then moves those target into adjacent lanes, if there is not a lane above or below to put a Hypnotized zombie in, it will be placed in the same row as Threepeater Hypno.</color>",
             "cost": "<size=36>Fusion Recipe: <color=#8B0000>Hypno-shroom + Threepeater</color>"
 		},
 		{
 			"seedType": 1516,
-            "name": "杨桃三线射手",
-            "introduce": "<color=#3D1400>想品尝米其林三星的厨艺？那你算是找对人了。杨桃三线射手与她们的特色菜品星空套餐一直都被大家津津乐道，品尝过的人只有一条忠告：别吃太多，否则会眼冒金星。</color>",
-            "info": "向三行发射散播星星的子弹，在杨桃南瓜内部时还有概率散射漫天星雨。\n\n<color=#3D1400>融合配方：</color><color=red>三线射手+杨桃</color>\n<color=#3D1400>伤害：</color><color=red>20×3/3秒</color>\n<color=#3D1400>特点：①</color><color=red>普攻子弹每0.5秒一次（首次0.2秒），向周围分裂出5个星星子弹，最多分裂5次</color>\n<color=#3D1400>②</color><color=red>本格有杨桃南瓜时，每轮攻击有5%概率在前方±45°发射300发星星子弹，每发伤害100（5倍攻击力）</color>",
-            "cost": ""
+            "name": "Star Threepeater (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Looking to have a taste of Michelin 3-star cooking? You've come to the right place. Star Threepeater and their signature Starry Night set menu are always a hot topic, and everyone who's tried it has just one piece of advice: don't eat too much, or you'll see stars.</color>",
+            "info": "<size=36>Star Threepeater Fires star peas across three rows. Has a chance to shoot a shower of stars while inside a Starry Pumpkin.\n\n<color=black>Damage：</color><color=#8B0000>20×3/3s</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Projectiles split into 5 star projectiles in all directions every 0.5s (first at 0.2s), up to 5 times.\n<color=black>•</color> If Star Threepeater is inside a Starry Pumpkin, each attack has a 5% chance to shoot 300 stars in a ±45° area in front, each star dealing 100 damage (×5 of Attack Damage).</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Starfruit</color>"
 		},
 		{
 			"seedType": 1517,
-            "name": "浮空三线射手",
-            "introduce": "<color=#3D1400>浮空三线射手一直以史上第一株有飞行执照的豌豆空军为榜样。他和他的兄弟浮空豌豆射手同时接受了三叶草的无土栽培训练，虽然他的速度比不上对方，但要说机动性，也许只有浮空超级机枪射手能比得过他。</color>",
-            "info": "在地空来去自如的三线射手。\n\n<color=#3D1400>融合配方：</color><color=red>三线射手+三叶草</color>\n<color=#3D1400>伤害：</color><color=red>20×3/1.5秒</color>\n<color=#3D1400>特性：</color><color=red>飞行</color>\n<color=#3D1400>特点：</color><color=red>索敌范围内无目标时，自身会在本列移动至最近的僵尸所在行（需要有空位）</color>",
-            "cost": ""
+            "name": "Drone Threepeater (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Drone Threepeater has always looked up to the first pea air force unit in history to hold a pilot's license. He and his brother, Pea Drone, underwent Blover's hydroponic training at the same time; while his speed doesn't match his brother's, when it comes to mobility, perhaps only Drone Commando can rival him.</color>",
+            "info": "<size=36>Drone Threepeater can moves freely across sky.\n\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Special: </color><color=#8B0000>Flying plant. When there isn't a zombie in range, move to the closest row that has a zombie in range (requires space).</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater + Blover</color>"
 		},
 		{
 			"seedType": 1518,
-            "name": "三线大嘴花",
-            "introduce": "<color=#3D1400>三线大嘴花高效率地进食、捕猎，三个头分工协作、撕碎一切猎物。他们是如此的贪婪，以至于外界一直在猜测，当食物不足时，三个头会不会互相吞食其他的头。</color>",
-            "info": "三张大嘴会吞食负责区域的僵尸，也能一同吞下巨人。\n\n<color=#3D1400>融合配方：</color><color=red>大嘴花+三线射手</color>\n<color=#3D1400>索敌范围：</color><color=red>三行内前方3格</color>\n<color=#3D1400>消化时间：</color><color=red>30秒(相互独立)</color>\n<color=#3D1400>特点：①</color><color=red>三张嘴均可吞食本行的僵尸，上下两张嘴可吞食对应邻行的僵尸</color>\n<color=#3D1400>②</color><color=red>三张嘴均空闲时，能且优先吞食范围内的巨型僵尸，随后均进入消化冷却</color>",
-            "cost": ""
+            "name": "Cerberus Chomper",
+            "introduce": "<align=left><size=36><color=black> Cerberus Chomper feed and hunt with high efficiency, their three heads coordinating and tearing apart every prey in sight. They are so greedy that outsiders have long wondered whether, when food runs short, the three heads might devour one another.</color>",
+            "info": "<size=36>Cerberus Chomper will devour zombies in their lanes, and can also devour giants whole.\n\n<color=black>Attack Range: </color><color=#8B0000>3 tiles in front of the 3 lanes</color>\n<color=black>Digestion Time: </color><color=#8B0000>30s (separate for each head)</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> The top,middle,bottom heads eats zombies in the top,middle,bottom lane respectively.\n<color=black>•</color> If all three heads aren't digesting. Can eat a giant zombie in range, then all three heads digests.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Chomper + Threepeater</color>"
 		},
 		{
 			"seedType": 1519,
-            "name": "三线海蘑菇",
-            "introduce": "<color=#3D1400>传说在尼斯湖深处生活着三只长颈水怪，他们能发出一种古怪的声音，会让听到的人发疯。然而，没有人会想到，那些水怪其实是一株三线海蘑菇，奇怪的声音是他的三个头没完没了地和人聊天导致的，寂静的湖泊实在是太无聊了。</color>",
-            "info": "向三行发射远距离孢子，成长后更能掀起孢子狂潮。\n\n<color=#3D1400>融合配方：</color><color=red>海蘑菇<sub>[底座]</sub>+三线射手</color>\n<color=#3D1400>伤害：</color><color=red>20×3/1.5秒</color>\n<color=#3D1400>成长时间：</color><color=red>120秒</color>\n<color=#3D1400>特点：①</color><color=red>成长时，立即扫射：在本行发射50发子弹，并在±45°散射100发子弹</color>\n<color=#3D1400>②</color><color=red>成长后，普通攻击次数×4，且每轮攻击有5%概率再次扫射</color>",
-            "cost": ""
+            "name": "Sea-peater (TEMP)",
+            "introduce": "<align=left><size=36><color=black> Legend has it that deep in the Loch Ness, live three long-necked water monsters capable of making a bizarre sound that drives anyone who hears it mad. Yet no one would ever guess that those monsters are actually a single Sea-peater, and the strange noise comes from its three heads chatting endlessly with people. The quiet lake really is just way too boring.</color>",
+            "info": "<size=36>Sea-peater Fires spores across 3 lanes. Once grown, can unleash a spore frenzy.\n\n<color=black>Damage: </color><color=#8B0000>20×3/1.5s</color>\n<color=black>Growth Time: </color><color=#8B0000>120s</color>\n<color=black>Special: </color><color=#8B0000>Unleashes an Ultimate attack When it grows up. After which, shoots 4 regular attacks per volley with a 5% chance of unleashing Ultimate again.\n<color=black>Ultimate: </color><color=#8B0000>Fires 50 spores in its lane and 100 spores at ±45° angle.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Threepeater > Sea-shroom</color>"
 		},
 		{
 			"seedType": 1520,
-            "name": "流光窝瓜",
-            "introduce": "<color=#3D1400>“圣光在指引我！”流光窝瓜总是这样叫着，然后便能精准地砸到僵尸的头顶上。植物们对他这种玄学信仰不屑一顾，因为只要是长了眼睛的植物都能看出来，那道光只是从他自己身上散发的，但他依然固执地认为，那是窝瓜之神对他的偏爱。</color>",
-            "info": "喜光的窝瓜，光照越强，索敌范围、伤害和留场概率越高。\n\n<color=#3D1400>融合配方：</color><color=red>窝瓜+路灯花</color>\n<color=#3D1400>伤害：</color><color=red>1800（压扁）</color>\n<color=#3D1400>索敌范围：</color><color=red>左侧0.5~右侧1格\n1级光照时，左右各延伸2格\n2级及以上光照时，全场索敌</color>\n<color=#3D1400>特点：①</color><color=red>命中时，有2%概率返还自身卡牌。起跳时的每1级光照，使伤害+600、返还概率+2%</color>\n<color=#3D1400>②</color><color=red>未命中时，若光照不为0级，必定返还自身卡牌</color>",
-            "cost": ""
+            "name": "Squashlight",
+            "introduce": "<align=left><size=36><color=black> \"The Light is guiding me!\" Squashlight would always shouts that, before precisely dropping straight onto the top of a zombie's head. The plants dismissed his believes, any plant with eyes could tell that the light was simply radiating from his own body. Yet he still stubbornly believes that it's favoritism from the Squash God.</color>",
+            "info": "<size=36>The stronger the lumos, the better Squashlight's range, damage, and chance to stay gets.\n\n<color=black>Damage: </color><color=#8B0000> 1800 (Squash)</color>\n<color=black>Detection Range: </color><color=#8B0000>Depends on Lumos level:\n<color=black>•</color> level 0 = 0.5 tiles to the left; 1 tile to the right\n<color=black>•</color> Level 1 = 2 tiles to the left and right\n<color=black>•</color> Level 2 = Entire lawn</color>\n<color=black>Special: </color><color=#8B0000>\n<color=black>•</color> Has a 2% chance to return as a card after crushing a zombie. Each lumos level increases Damage by 600 & drop chance by 2%.\n<color=black>•</color> If it doesn't land on a zombie, always returns as a card as long as its Lumos level isn't 0.</color>",
+            "cost": "<size=36>Fusion Recipe: <color=#8B0000>Squash + Plantern</color>"
 		},
         {
 			
