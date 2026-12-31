@@ -1449,7 +1449,7 @@
 		{
 			"theZombieType": 400,
             "name": "Dolphinhead Gargantuar",
-            "introduce": "<align=left><size=36><color=black>\"It looks like the student has surpassed the master!\" Dolphin Rider Zombie sighed. By this point, his pet dolphin had grown to nearly three times his own size! Because of this, Dolphin Rider Zombie felt a little left out, but the kind-hearted dolphin came up with a way so that the Dolphin Rider Zombie could still play a part.</color>",
+            "introduce": "<align=left><size=36><color=black>\"It looks like the student has surpassed the master!\" Dolphin Rider Zombie sighed. By this point, his pet dolphin had grown to nearly three times his own size! Because of this, Dolphin Rider Zombie felt a little left out, but the kind-hearted dolphin came up with a way so that the Dolphin Rider Zombie could still play a part.\n\n-Written by TheXL_Plays</color>",
             "info": "<size=36>The dolphin on his back will cover his retreat after he takes heavy damage.\n\n<color=black>Toughness: </color><color=#4B0082>3000</color>\n<color=black>Traits: </color><color=#4B0082>Giant zombie. Throws a Dolphin Zombie upon reaching half health, then reverses direction. Upon exiting on the right, spawns a brand new Dolphinhead Gargantuar. This does not trigger if he's hypnotized.\n• Dolphin Zombie: Doesn't move and is immune to knockback. Applies drenched to plants in a 1 tile radius.</color>"
         },
 		{
