@@ -457,5 +457,9 @@
   "^([\\s\\S]+)，编号：(\\d+)\n保存时间：([\\s\\S]+)\n版本：": "{0}, ID: {1}\nDisimpan pada: {2}\nVersi: N/A",
   "^，编号：(\\d+)\n保存时间：([\\s\\S]+)\n版本：$": "Tanpa Nama, ID: {0}\nDisimpan pada: {1}\nVersi: N/A",
   "保存成功，编号：(\\d+)": "Progres disimpan dengan ID: {0}",
-  "\n(\\d+)%\n剩余(\\d+)\n还需(\\d+)": "\n{0}%\nSisa Stack: {1}\nButuh Serangan: {2}"
+  "\n(\\d+)%\n剩余(\\d+)\n还需(\\d+)": "\n{0}%\nSisa Stack: {1}\nButuh Serangan: {2}",
+  "(\\d+)币": "{0} Koin",
+  "诸神币：(\\d+)": "Koinmu: {0}",
+  "基础植物 · 输出/([^\\s：]+)": "Tanaman Dasar: Output / {0}",
+  "(\\d+) 条进化路线 · 点击卡牌查看词条": "{0} Jalur Evolusi · Klik kartu buat liat buff"
 }
