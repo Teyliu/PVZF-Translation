@@ -311,6 +311,48 @@
             "introduce": "<size=14><color=black>\"Ada banyak serangga di dalam tanah, mereka lucu sekali, aku tidak tega menusuk mereka...\" Tapi saat musuh benar-benar sampai di depannya, dia tidak sempat memikirkan hal itu lagi.</color></size>",
             "info": "<size=14><color=#0d266b>Diam-diam memunculkan hifa untuk menyerang zombi di sekitarnya.\n\n<color=black>Damage: </color><color=red>20/1 detik</color>\n<color=black>Area Serang: </color><color=red>3×3</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color>\n<color=black>Ciri khas: </color><color=red>Tidak menghalangi zombi.</color></size>\n\n<color=black>Biaya: </color><color=red>125</color>\n<color=black>Cooldown: </color><color=red>7,5 detik</color></size>"
         },
+                {
+            "seedType": 210,
+            "name": "Bunga Matahari Pelukis",
+            "introduce": "<size=14><color=black>Bunga Matahari Pelukis lulus dari jurusan seni Universitas Matahari. Teknik lukisan putih polosnya membuatnya terkenal di seluruh dunia seni abstrak. \"Ruang kosong melambangkan kemungkinan tak terbatas,\" kata Bunga Matahari Pelukis dalam sebuah wawancara, \"Meski esensi lukisan bagi pelukis tetap sama, bagi seribu tanaman ada seribu sulur bunga yang berbeda.\"</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat menghasilkan matahari dan melukis tanaman, serta secara acak mengundang tanaman yang datang untuk dilukis.\n\n<color=black>Produksi Matahari: </color><color=red>25×2/20 detik</color>\n<color=black>Ciri khas: </color>\n<indent=5%><color=red>(1) <color=#800080>Klik</color> untuk mengambil/meletakkan kuas. Saat kuas diambil, <color=#800080>klik</color> tanaman lain untuk melukisnya.\n\n(2) 5 detik setelah muncul, mengundang tanaman acak dengan bentuk tidak jelas<sup>[1]</sup> satu petak di depannya<sup>[2]</sup>. Jika tanaman tersebut belum dilukis dalam 30 detik, tanaman akan ditarik kembali. Undangan memiliki cooldown 90 detik.</color></indent>\n\n<color=black>[1]: </color><color=red>Di [Adu Jangkrik] dan [Level Kustom] akan ditampilkan gambar normal.</color>\n<color=black>[2]: </color><color=red>Tanaman yang bisa keluar dari <color=#6E5500>Kotak Kejutan</color>.</color></size>\n\n<color=black>Biaya: </color><color=red>150</color>\n<color=black>Cooldown: </color><color=red>7,5 detik</color></size>"
+        },
+        {
+            "seedType": 211,
+            "name": "Biji Kopi",
+            "introduce": "<size=14><color=black>\"Hei, kawan-kawan! Hei, ada apa? Siapa itu? Hei! Kalian lihat itu nggak? Apa? Wah! Itu singa!\" Ya, Biji Kopi memang begitu, dan itu membuat dirinya selalu bersemangat.</color></size>",
+            "info": "<size=14><color=#0d266b>Biji Kopi membantu tanaman beradaptasi dengan \"ketidakcocokan lingkungan\".\n\n<color=black>Karakteristik: </color><color=red>Terbang</color>\n<color=black>Ciri khas: </color><color=red>Pada level ini, menghilangkan kenaikan harga kartu untuk semua tanaman dasar akibat scene salju dan scene siang hari di petak ini.</color></size>\n\n<color=black>Biaya: </color><color=red>75</color>\n<color=black>Cooldown: </color><color=red>30 detik</color></size>"
+        },
+        {
+            "seedType": 212,
+            "name": "Kotak Badut",
+            "introduce": "<size=14><color=black>Kejutan, kagetan, kepanikan. Zombi Badut tidak bisa membedakannya, maka lahirlah kotak menyeramkan ini.</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat berfusi dengan tanaman tertentu, sehingga tanaman itu bisa menghasilkan atau bertahan dari ledakan Kotak Badut.\n\n<color=black>HP: </color><color=red>1000</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color>\n<color=black>Tanaman yang bisa berfusi: </color><color=red>Labu Magnet, Bintang Magnet, Jamur Nuklir Magnet</color></size>"
+        },
+        {
+            "seedType": 213,
+            "name": "Beliung Penambang",
+            "introduce": "<size=14><color=black>Beliung besi ini milik seekor zombi penambang yang permohonan izin galiannya ditolak. Ah, dia memang polos dan jujur, sementara rekan-rekannya menggali tanpa izin.</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat berfusi dengan tanaman tertentu, sehingga tanaman itu bisa menghalangi penggalian penambang atau menyerang dari dalam tanah.\n\n<color=black>HP: </color><color=red>1000</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color>\n<color=black>Tanaman yang bisa berfusi: </color><color=red>Labu Magnet, Bintang Magnet</color></size>"
+        },
+        {
+            "seedType": 214,
+            "name": "Pecahan Ruang-Waktu",
+            "introduce": "<size=14><color=black>Jangan, jangan mudah mencoba menyentuhnya. Meski kelihatannya kecil, seperti lubang hitam lainnya, ia juga memiliki cakrawala peristiwa.</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat berfusi dengan tanaman tertentu, sehingga tanaman itu mendapatkan kekuatan \"teleportasi\".\n\n<color=black>HP: </color><color=red>1000</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color>\n<color=black>Tanaman yang bisa berfusi: </color><color=red>Kipli, Kacang, Jagung Magnet, Semangka Magnet, Jamur Nuklir Magnet</color></size>"
+        },
+        {
+            "seedType": 215,
+            "name": "Pecahan Mekanik",
+            "introduce": "<size=14><color=black>Pecahan ini bisa jatuh utuh dan dipakai tanaman karena memang belum terpasang dengan benar. Inilah penyebab utama bowling mekanik sering rusak.</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat berfusi dengan Kacang, sehingga Kacang bisa menanggung kerusakan untuk tanaman di sekitarnya.\n\n<color=black>HP: </color><color=red>1000</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color></size>"
+        },
+        {
+            "seedType": 216,
+            "name": "Pecahan Mekanik Super",
+            "introduce": "<size=14><color=black>Meski pecahan mekanik dari bahan baru ini performanya jauh meningkat, penjualannya tetap buruk. Pesaing terus menyebarkan rumor bahwa itu produk plastik. Masalah ini baru benar-benar selesai setelah perusahaan Ikan Mesin menyatakan bahwa bahannya dibuat dari otak.</color></size>",
+            "info": "<size=14><color=#0d266b>Dapat berfusi dengan Kacang, sehingga Kacang mendapatkan HP yang sangat besar dan bisa menanggung kerusakan untuk tanaman di sekitarnya.\n\n<color=black>HP: </color><color=red>1000</color>\n<color=black>Karakteristik: </color><color=red>Rendah</color></size>"
+        },
         {
             "seedType": 217,
             "name": "Hologram Kacang Obsidian Tinggi",
@@ -2354,7 +2396,7 @@
             "seedType": 1129,
             "name": "Kacang Robot",
             "introduce": "<color=#3D1400>Ada penemu di antara para Kacang. Mereka menciptakan mesin perang sendiri berdasarkan teknologi zombie. “Teknologi zombie akhirnya akan menghancurkan mereka sendiri,” kata Kacang Robot.</color>",
-            "info": "<size=14><color=#0d266b>Menerima damage untuk tanaman sekitar. Bisa menyimpan kekuatan Cabai atau Jamur Es.\n\n<color=black>Ketahanan: </color><color=red>4000 (Batas damage 1x ketahanan)</color>\n<color=black>Fitur: </color>\n<indent=5%><color=red>(1) Tanaman tipe Besi. HP maksimal 4x lipat ketahanan.\n(2) Menanggung damage tanaman di area 3x3 (menerima damage x2).\n(3) Jika terkena efek Es/Cabai, dia berganti mode dan memulihkan 3000 HP. Saat mati, melepaskan ledakan sesuai modenya.</color></indent>\n<color=#3D1400>Resep Fusi: </color><color=red>Kacang + Fragmen Bowling Robot</color></color></size>",
+            "info": "<size=14><color=#0d266b>Menerima damage untuk tanaman sekitar. Bisa menyimpan kekuatan Cabai atau Jamur Es.\n\n<color=black>Ketahanan: </color><color=red>4000 (Batas damage 1x ketahanan)</color>\n<color=black>Fitur: </color>\n<indent=5%><color=red>(1) Tanaman tipe Besi. HP maksimal 4x lipat ketahanan.\n(2) Menanggung damage tanaman di area 3x3 (menerima damage x2).\n(3) Jika terkena efek Es/Cabai, dia berganti mode dan memulihkan 3000 HP. Saat mati, melepaskan ledakan sesuai modenya.</color></indent>\n<color=#3D1400>Resep Fusi: </color><color=red>Kacang + Pecahan Mekanik</color></color></size>",
             "cost": null
         },
         {
@@ -2508,7 +2550,7 @@
             "seedType": 1151,
             "name": "Super Kacang Mekanik",
             "introduce": "<color=#3D1400>Super Kacang Mekanik sebenarnya sangat antusias dengan pelestarian lingkungan. “Aku benci sekaligus cinta pada zombie, karena mereka mencemari lingkungan tapi juga membawakanku kekayaan. Bukankah punya rumah dan karavan adalah simbol kesuksesan? Halaman ini bisa bersih berkat usahaku.”</color>",
-            "info": "<size=14><color=#0d266b>Menanggung damage untuk tanaman sekitar. Bisa menggunakan kartu Kacang untuk memanggil Belut Tanah terhipnotis.\n\n<color=black>Ketahanan: </color><color=red>8000 (Batas damage 1x ketahanan)</color>\n<color=black>Fitur: </color>\n<indent=5%><color=red>(1) Tanaman Besi, imun terhadap gilingan dan bisa memukul mundur. HP bisa melebihi batas (saat muncul HP adalah 80x ketahanan).\n(2) Menanggung damage area 3x3. Mengonsumsi logam pulihkan 0.6x HP.\n(3) Bisa mengonsumsi kartu Kacang untuk memanggil 1 Belut Tanah terhipnotis (di air jadi Lumba-lumba Mekanik), lalu pulihkan 1x HP.</color></indent>\n<color=#3D1400>Resep Fusi: </color><color=red>Kacang + Fragmen Bowling Super Mekanik</color></color></size>",
+            "info": "<size=14><color=#0d266b>Menanggung damage untuk tanaman sekitar. Bisa menggunakan kartu Kacang untuk memanggil Belut Tanah terhipnotis.\n\n<color=black>Ketahanan: </color><color=red>8000 (Batas damage 1x ketahanan)</color>\n<color=black>Fitur: </color>\n<indent=5%><color=red>(1) Tanaman Besi, imun terhadap gilingan dan bisa memukul mundur. HP bisa melebihi batas (saat muncul HP adalah 80x ketahanan).\n(2) Menanggung damage area 3x3. Mengonsumsi logam pulihkan 0.6x HP.\n(3) Bisa mengonsumsi kartu Kacang untuk memanggil 1 Belut Tanah terhipnotis (di air jadi Lumba-lumba Mekanik), lalu pulihkan 1x HP.</color></indent>\n<color=#3D1400>Resep Fusi: </color><color=red>Kacang + Pecahan Mekanik Super</color></color></size>",
             "cost": null
         },
         {
@@ -4425,55 +4467,6 @@
             "name": "Placeholder",
             "introduce": "<size=14><color=#0d266b></color></size>",
             "info": "<size=14><color=#0d266b>Informasi tanaman ini akan diungkap dalam pembaruan mendatang.</color></size>"
-        },
-        {
-            "seedType": 210,
-            "name": "画家向日葵",
-            "introduce": "<color=#3D1400>画家向日葵毕业于阳光大学艺术系, 因她著名的她留白画法闻名于整个抽象派艺术领域. “空白代表着无限的可能, ”画家向日葵在访谈中说道, “即使画在画家眼中的本质不变, 但一千株植物的眼中也有一千条花木蕾藤. ”</color>",
-            "info": "能生产阳光和绘画植物, 还会随机招揽前来约稿的植物. \n\n<color=#3D1400>阳光产量: </color><color=red>25×2/20秒</color>\n<color=#3D1400>Feature: ①</color><color=red><color=#800080>点击</color>可以拿起/放下画笔, 拿起时<color=#800080>点击</color>其他植物即可为其绘制画像</color>\n<color=#3D1400>②</color><color=red>出场5秒后, 在前方一格招揽形象不明<sup>[1]</sup>的随机植物<sup>[2]</sup>, 若30秒后未为该植物绘制画像, 则其会被收回. 揽客有90秒冷却</color>\n<color=#3D1400>[1]: </color><color=red>在[斗蛐蛐]和[自定义关卡]中会显示正常立绘</color>\n<color=#3D1400>[2]: </color><color=red><color=#6E5500>惊喜礼盒</color>能开出的植物</color>",
-            "cost": "花费: <color=red>150</color>\n冷却时间: <color=red>7.5秒</color>"
-        },
-        {
-            "seedType": 211,
-            "name": "咖啡豆",
-            "introduce": "<color=#3D1400>“嘿, 伙计们！嘿, 怎么回事？是谁？嘿！你瞧见那个东西没？什么东西？哇！是狮子！”嗯, 咖啡豆确定, 这样可以让自己很兴奋. </color>",
-            "info": "咖啡豆能帮助植物克服“水土不服”. \n\n<color=#3D1400>特性: </color><color=red>飞行</color>\n<color=#3D1400>Feature: </color><color=red>可以在本轮关卡, 免除本格所有基础植物, 因雪原场景和白天场景而产生的卡牌涨价</color>",
-            "cost": "花费: <color=red>75</color>\n冷却时间: <color=red>30秒</color>"
-        },
-        {
-            "seedType": 212,
-            "name": "玩偶匣",
-            "introduce": "<color=#3D1400>惊喜, 惊吓, 惊慌. 玩偶匣僵尸分不清这些, 于是这个可怕的盒子诞生了. </color>",
-            "info": "能与部分植物融合, 使其能产生或防御玩偶匣爆炸. \n\n<color=#3D1400>HP: </color><color=red>1000</color>\n<color=#3D1400>特性: </color><color=red>低矮</color>\n<color=#3D1400>能融合的植物: </color><color=red>磁性南瓜、磁性杨桃、磁性毁灭菇</color>",
-            "cost": ""
-        },
-        {
-            "seedType": 213,
-            "name": "矿工镐",
-            "introduce": "<color=#3D1400>这把铁镐来自一个申请挖掘许可证没有通过的矿工僵尸. 哦, 没有脑子的老实家伙, 他的同行都在无证挖掘. </color>",
-            "info": "能与部分植物融合, 使其能阻挡矿工挖掘或藏在地下攻击. \n\n<color=#3D1400>HP: </color><color=red>1000</color>\n<color=#3D1400>特性: </color><color=red>低矮</color>\n<color=#3D1400>能融合的植物: </color><color=red>磁性南瓜、磁性杨桃</color>",
-            "cost": ""
-        },
-        {
-            "seedType": 214,
-            "name": "时空碎片",
-            "introduce": "<color=#3D1400>不, 还是不要轻易尝试去触碰它, 虽然它看起来很小, 但是和其他所有黑洞一样, 它也拥有事件视界.                                         </color>",
-            "info": "能与部分植物融合, 使其获得“传送”的力量. \n\n<color=#3D1400>HP: </color><color=red>1000</color>\n<color=#3D1400>特性: </color><color=red>低矮</color>\n<color=#3D1400>能融合的植物: </color><color=red>豌豆射手、坚果、磁性玉米投手、磁性西瓜投手、磁性毁灭菇</color>",
-            "cost": ""
-        },
-        {
-            "seedType": 215,
-            "name": "机械碎片",
-            "introduce": "<color=#3D1400>这个碎片之所以能完好无损地掉下来、为植物所用, 是因为它根本就没安装好. 这也正是机械保龄球容易报废的主要原因. </color>",
-            "info": "能与坚果融合, 使其为周围植物承伤. \n\n<color=#3D1400>HP: </color><color=red>1000</color>\n<color=#3D1400>特性: </color><color=red>低矮</color>",
-            "cost": ""
-        },
-        {
-            "seedType": 216,
-            "name": "超级机械碎片",
-            "introduce": "<color=#3D1400>虽然这种新材料制造的机械碎片各方面性能都大幅提升, 但是它的销量一直不好, 总有友商传播它是塑料制品的谣言. 这个问题直到机鱼公司宣称它是由脑花制成后才被彻底解决. </color>",
-            "info": "能与坚果融合, 使其获得大量血量, 并为周围植物承伤. \n\n<color=#3D1400>HP: </color><color=red>1000</color>\n<color=#3D1400>特性: </color><color=red>低矮</color>",
-            "cost": ""
         },
         {
             "seedType": 309,
